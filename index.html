@@ -117,6 +117,11 @@ p,li,dd{overflow-wrap:break-word}
 .id-rows dt{font-size:12.5px;font-weight:800;color:var(--muted);letter-spacing:.06em;padding-top:2px}
 .id-rows dd{margin:0;font-size:14.5px;line-height:1.6;color:var(--ink2)}
 .id-rows dd b{color:var(--ink);font-weight:800}
+.id-rows dd .dept{display:block;margin-top:3px;padding-left:21px;font-size:13.5px;line-height:1.55;color:var(--ink2);letter-spacing:-.015em}
+.id-rows dd .dept i{display:inline-block;width:21px;margin-left:-21px;font-style:normal;font-weight:800;color:#8593a8}
+.id-rows dd .dept.on i{color:var(--blue)}
+.mbr{display:none}
+@media(max-width:520px){.mbr{display:inline}}
 
 /* ledger */
 .ledger{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:38px;
@@ -326,6 +331,8 @@ p,li,dd{overflow-wrap:break-word}
 .rec-title b{font-size:17.5px;font-weight:800;letter-spacing:-.035em}
 .rec-title em{font-style:normal;font-size:14.5px;font-weight:700;color:var(--blue)}
 .rec-title small{display:block;flex-basis:100%;font-size:13.5px;color:var(--muted);line-height:1.5;margin-top:1px}
+.rec-title small i{font-style:normal;font-weight:800;color:#8593a8}
+.rec-title small i.on{color:var(--blue)}
 .rec-tags{font-size:13px;font-weight:650;color:var(--muted);letter-spacing:-.005em}
 .rec.now .rec-title b::after{content:"NOW";font-size:11.5px;font-weight:800;letter-spacing:.12em;color:#fff;background:var(--blue);
   border-radius:999px;padding:2px 6px;margin-left:7px;vertical-align:2px}
@@ -534,7 +541,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <p class="id-name">서준혁</p>
       <p class="id-role">영업 올라운드 <span>Sales All-round</span></p>
       <dl class="id-rows">
-        <div><dt>현재</dt><dd>KTcs 채널유통·고객서비스사업단<br><b>대리 · 파트장</b> · 전북AX교육센터</dd></div>
+        <div><dt>현재</dt><dd><b>KTcs</b> · 대리, 파트장<span class="dept"><i>전)</i> 채널유통사업단 <br class="mbr">채널영업팀</span><span class="dept on"><i>현)</i> 고객서비스사업단 <br class="mbr">교육사업팀(전북AX교육센터)</span></dd></div>
         <div><dt>기간</dt><dd><b>2015.05 — 현재</b></dd></div>
         <div><dt>범위</dt><dd>B2C 현장영업 · 채널영업/영업관리 · B2B 가맹/입점 · B2G 사업운영</dd></div>
         <div><dt>지역</dt><dd>광주 · 호남 · 제주</dd></div>
@@ -664,7 +671,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="case-meta">
           <span class="case-no">CASE 01</span>
           <span class="case-period">2024.07 — 10</span>
-          <span class="case-org">KTcs · 채널유통사업단 · 파트장<br>호남·제주 대형유통</span>
+          <span class="case-org">KTcs · 전) 채널유통사업단 채널영업팀 · 파트장<br>호남·제주 대형유통</span>
         </div>
         <div class="case-body">
           <h3>채널영업관리 · 부진한 매장 25곳을 다시 돌게 했습니다</h3>
@@ -677,7 +684,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="case-meta">
           <span class="case-no">CASE 02</span>
           <span class="case-period">2017.05 — 2019.12</span>
-          <span class="case-org">KTcs · 대형유통파트<br>광주·전남 권역 파트장</span>
+          <span class="case-org">KTcs · 마케팅부 대형유통파트<br>광주·전남 권역 파트장</span>
         </div>
         <div class="case-body">
           <h3>권역 목표를 170% 이상으로 끌어올렸습니다</h3>
@@ -717,7 +724,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="case-meta">
           <span class="case-no">CASE 05</span>
           <span class="case-period">2025.05 — 현재</span>
-          <span class="case-org">KTcs · 고객서비스사업단<br>전북AX교육센터</span>
+          <span class="case-org">KTcs · 현) 고객서비스사업단 교육사업팀<br>전북AX교육센터</span>
         </div>
         <div class="case-body">
           <h3>기관에 직접 제안해 교육을 열었습니다</h3>
@@ -778,7 +785,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="dom-top"><span class="dom-code">B2G</span><span class="dom-tag">영업 · 사업운영</span></div>
         <h3>기관을 찾아가 사업을 열었습니다</h3>
         <p>과학기술정보통신부 주관 AI디지털배움터 사업을 운영하며 지자체·공공기관을 직접 발굴해 제안했습니다. 사업 규모 약 35억 원의 국가 교육사업으로, 기관 MOU, ESG, 지역축제 부스, 약 8명 교육수요발굴조직까지 사업 단위로 관리했습니다.</p>
-        <p class="dom-rec"><b>기록</b>전북AX교육센터 · 사업 규모 약 35억 원 · 기관 발굴·제안·MOU·보도 연계 · 8명 교육수요발굴조직 운영</p>
+        <p class="dom-rec"><b>기록</b>고객서비스사업단 교육사업팀(전북AX교육센터) · 사업 규모 약 35억 원 · 기관 발굴·제안·MOU·보도 연계 · 8명 교육수요발굴조직 운영</p>
       </article>
     </div>
     <div class="inds-block rv">
@@ -814,13 +821,13 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <article class="rec open now rv">
         <button class="rec-head" aria-expanded="true" aria-controls="rec-01">
           <span class="rec-period">2024.05 — 현재</span>
-          <span class="rec-title"><b>KTcs</b><em>대리 · 파트장</em><small>채널유통사업단 → 고객서비스사업단 전북AX교육센터</small></span>
+          <span class="rec-title"><b>KTcs</b><em>대리, 파트장</em><small><i>전)</i> 채널유통사업단 채널영업팀<br><i class="on">현)</i> 고객서비스사업단 교육사업팀(전북AX교육센터)</small></span>
           <span class="rec-tags">채널영업 · 영업관리 · B2G</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="rec-body" id="rec-01"><div class="rec-inner"><div class="rec-pad">
           <div class="rec-block">
-            <h4>맡은 일 <span>2024.05 — 2025.05 · 호남·제주 권역</span></h4>
+            <h4>맡은 일 <span>2024.05 — 2025.05 · 채널유통사업단 채널영업팀</span></h4>
             <ul>
               <li>삼성스토어·LG베스트샵·하이마트·전자랜드 등 약 35개 매장의 KT 인터넷·모바일 판매 관리</li>
               <li>권역·매장별 KPI와 판매실적·상권 분석, 부진 매장 개선안 수립·현장 적용</li>
@@ -830,7 +837,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
             </ul>
           </div>
           <div class="rec-block">
-            <h4>맡은 일 <span>2025.05 — 현재 · 전북AX교육센터</span></h4>
+            <h4>맡은 일 <span>2025.05 — 현재 · 고객서비스사업단 교육사업팀</span></h4>
             <ul>
               <li>과학기술정보통신부 주관 AI디지털배움터 교육사업 운영 — 사업 규모 약 35억 원</li>
               <li>지자체·공공기관 대상 B2G 교육 수요처 발굴과 직접 제안</li>
@@ -946,7 +953,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <article class="rec rv">
         <button class="rec-head" aria-expanded="false" aria-controls="rec-06">
           <span class="rec-period">2016.05 — 2019.12</span>
-          <span class="rec-title"><b>KTcs</b><em>사원 · 파트장</em><small>마케팅부 대형유통파트 · 광주·전남</small></span>
+          <span class="rec-title"><b>KTcs</b><em>사원, 파트장</em><small>마케팅부 대형유통파트 · 광주·전남</small></span>
           <span class="rec-tags">B2C 현장 → 채널 영업관리</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
