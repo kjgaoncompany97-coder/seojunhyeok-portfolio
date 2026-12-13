@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>서준혁 — 영업 올라운드 아카이브</title>
-<meta name="description" content="영업 올라운드 — B2C 현장영업·영업관리 · 채널영업 · B2B 가맹영업 · B2G 사업운영. 유통사·통신·프랜차이즈·O2O 서비스·국가사업의 기록. 2019년 KPI 170%+ 전 지역 1위, 채널영업관리 부진점 25곳 중 21곳 개선, 직영점 월매출 6,500만·7,800만.">
+<meta name="description" content="영업 올라운드 — B2C 현장영업·영업관리·B2C 영업조직 리딩 · 채널영업·채널 영업관리 · B2B 가맹영업(프랜차이즈)·B2B 영업 · O2O 플랫폼 영업 · B2G 사업운영. 유통사·통신·프랜차이즈·O2O 서비스·국가사업의 기록. 2019년 KPI 170%+ 전 지역 1위, 채널영업관리 부진점 25곳 중 21곳 개선, 직영점 월매출 6,500만·7,800만.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
@@ -254,7 +254,7 @@ p,li,dd{overflow-wrap:break-word}
 .vb em{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
 .vb b{font-size:13.5px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .matrix{margin-top:11px}
-.mx-row{display:grid;grid-template-columns:86px repeat(4,minmax(0,1fr));align-items:center;padding:5px 0;border-top:1px solid var(--line)}
+.mx-row{display:grid;grid-template-columns:86px repeat(5,minmax(0,1fr));align-items:center;padding:5px 0;border-top:1px solid var(--line)}
 .mx-row:first-child{border-top:0;padding-bottom:4px}
 .mx-row>span:first-child{font-size:12.5px;font-weight:750;color:var(--ink2);letter-spacing:-.02em}
 .mx-head>span{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--blue);text-align:center}
@@ -266,6 +266,9 @@ p,li,dd{overflow-wrap:break-word}
 .pos{display:grid;gap:1px;margin:18px 0 0;padding:2px 0 2px 13px;border-left:2px solid var(--blue)}
 .pos b{font-size:15.5px;font-weight:800;letter-spacing:-.01em;color:var(--blue)}
 .pos span{font-size:14.5px;font-weight:650;color:var(--ink2);letter-spacing:-.01em}
+.pos .seg{white-space:nowrap}
+.dbr{display:none}
+@media(min-width:1000px){.dbr{display:inline}.dsep{display:none}}
 .axes{margin-top:24px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line)}
 .axis{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:9px 0;border-top:1px solid var(--line)}
 .axis:first-child{border-top:0}
@@ -275,6 +278,9 @@ p,li,dd{overflow-wrap:break-word}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 26px}
 .chips span{font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2);background:#fff;letter-spacing:-.01em}
 .doms{display:grid;gap:12px}
+@media(min-width:760px){
+  .doms .dom.wide{grid-column:1/-1;display:grid;grid-template-columns:236px minmax(0,1fr);column-gap:34px;align-items:start}
+}
 @media(min-width:760px){.doms{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .dom{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 22px 20px;box-shadow:0 1px 2px #16243a08;transition:border-color .3s,box-shadow .3s,transform .3s}
 .dom:hover{border-color:var(--line2);box-shadow:0 18px 34px -30px #16243a55;transform:translateY(-2px)}
@@ -334,6 +340,8 @@ p,li,dd{overflow-wrap:break-word}
 .rec-title small i{font-style:normal;font-weight:800;color:#8593a8}
 .rec-title small i.on{color:var(--blue)}
 .rec-tags{font-size:13px;font-weight:650;color:var(--muted);letter-spacing:-.005em}
+.rec-tags .nw{white-space:nowrap}
+.nw{white-space:nowrap}
 .rec.now .rec-title b::after{content:"NOW";font-size:11.5px;font-weight:800;letter-spacing:.12em;color:#fff;background:var(--blue);
   border-radius:999px;padding:2px 6px;margin-left:7px;vertical-align:2px}
 .plus{position:relative;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;
@@ -523,10 +531,10 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
     <div>
       <p class="kicker">Sales all-round · Career archive</p>
       <h1 id="hero-title"><span>현장에서 숫자를 만들고,</span><span>조직과 구조로</span><span class="hl">남겼습니다.</span></h1>
-      <p class="pos"><b>영업 올라운드</b><span>B2C 현장영업·영업관리 · 채널영업 · B2B 가맹영업 · B2G 사업운영</span></p>
-      <p class="lead">고객을 직접 만나는 B2C 현장영업·영업관리에서 시작해 채널 영업관리, B2B 가맹영업, B2G 사업운영까지 — 영업의 네 구간을 모두 맡았습니다. 매장별 판매실적과 상권·고객 데이터를 분석해 부진점·판촉·동선의 우선순위를 정하고, 현장에 직접 적용해 개선한 기록입니다.</p>
+      <p class="pos"><b>영업 올라운드</b><span><span class="seg">B2C 현장영업·영업관리</span> · <span class="seg">채널영업</span> · <span class="seg">B2B 가맹영업(프랜차이즈)</span><span class="dsep"> · </span><br class="dbr"><span class="seg">B2B·O2O 플랫폼 영업</span> · <span class="seg">B2G 사업운영</span></span></p>
+      <p class="lead">고객을 직접 만나는 B2C 현장영업·영업관리에서 시작해 채널 영업관리, <span class="nw">B2B 가맹영업(프랜차이즈)</span>, B2B·O2O 플랫폼 영업, B2G 사업운영까지 — 영업의 모든 구간을 맡았습니다. 매장별 판매실적과 상권·고객 데이터를 분석해 부진점·판촉·동선의 우선순위를 정하고, 현장에 직접 적용해 개선한 기록입니다.</p>
       <div class="axes" aria-label="영업 축과 산업">
-        <div class="axis"><span class="axis-k">영업 축</span><span class="axis-v"><b>B2C</b> 현장영업·영업관리</span><span class="axis-v"><b>CHANNEL</b> 채널·영업관리</span><span class="axis-v"><b>B2B</b> 가맹·점포영업</span><span class="axis-v"><b>B2G</b> 사업운영</span></div>
+        <div class="axis"><span class="axis-k">영업 축</span><span class="axis-v"><b>B2C</b> 현장·영업관리</span><span class="axis-v"><b>CHANNEL</b> 채널·영업관리</span><span class="axis-v"><b>B2B</b> 가맹(프랜차이즈)·B2B영업</span><span class="axis-v"><b>O2O</b> 플랫폼 영업</span><span class="axis-v"><b>B2G</b> 사업운영</span></div>
         <div class="axis"><span class="axis-k">산업</span><span class="axis-v">유통사</span><span class="axis-v">통신</span><span class="axis-v">프랜차이즈</span><span class="axis-v">O2O 서비스</span><span class="axis-v">국가사업</span></div>
         <div class="axis"><span class="axis-k">방식</span><span class="axis-v"><b>DATA</b>실적·상권·고객 분석</span><span class="axis-v"><b>PRIORITY</b>부진점·판촉·동선</span><span class="axis-v"><b>FIELD</b>현장 직접 적용·확인</span></div>
       </div>
@@ -543,7 +551,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <dl class="id-rows">
         <div><dt>현재</dt><dd><b>KTcs</b> · 대리, 파트장<span class="dept"><i>전)</i> 채널유통사업단 <br class="mbr">채널영업팀</span><span class="dept on"><i>현)</i> 고객서비스사업단 <br class="mbr">교육사업팀(전북AX교육센터)</span></dd></div>
         <div><dt>기간</dt><dd><b>2015.05 — 현재</b></dd></div>
-        <div><dt>범위</dt><dd>B2C 현장영업 · 채널영업/영업관리 · B2B 가맹/입점 · B2G 사업운영</dd></div>
+        <div><dt>범위</dt><dd><span class="nw">B2C 현장영업·영업관리</span> · <span class="nw">채널영업</span> · <span class="nw">채널 영업관리</span> · <span class="nw">B2B 가맹영업(프랜차이즈)</span> · <span class="nw">B2B·O2O 플랫폼 영업</span> · <span class="nw">B2G 사업운영</span></dd></div>
         <div><dt>지역</dt><dd>광주 · 호남 · 제주</dd></div>
         <div><dt>강점</dt><dd>실적·데이터 기반 영업개선 · 20명 영업조직 팀 리딩 · 유통사 키맨 50명 협업 조율</dd></div>
         <div><dt>근거</dt><dd>KPI 170%↑·1위 · 부진점 21/25(+40%) · 직영 월 7,800만 · B2G 35억</dd></div>
@@ -569,7 +577,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
     </div>
     <div class="core-grid" data-stagger="50">
       <article class="core-item rv"><b>01</b><h3>B2C 현장영업·영업관리</h3><p>매장에서 고객을 직접 상대하며 영업을 익혔고, 카페 점주로는 매출·인력·배달까지 매장을 관리했습니다. 상담·가입·사후 응대를 직접 했습니다.</p><small>KTcs 현장영업 2016—17 · 벌크커피 점주 2020—23</small></article>
-      <article class="core-item rv"><b>02</b><h3>조직 리딩</h3><p>약 20명 현장 영업조직과 약 8명 B2G 교육수요발굴조직을 운영했습니다. 권역·매장·담당자 단위 KPI 목표 수립과 배분, 실적·진척 관리, 교육·코칭.</p><small>KPI 수립·배분·진척 관리 · 20명 (2017—19) · 8명 (2025—현재)</small></article>
+      <article class="core-item rv"><b>02</b><h3>조직 리딩</h3><p>약 20명 현장 영업조직과 약 8명 B2G 교육수요발굴조직을 운영했습니다. 권역·매장·담당자 단위 KPI 목표 수립과 배분, 실적·진척 관리, 교육·코칭.</p><small>B2C 영업조직 리딩 20명(2017—19) · B2G 교육수요발굴조직 8명(2025—현재)</small></article>
       <article class="core-item rv"><b>03</b><h3>이해관계 조율</h3><p>유통사 관계자·본사·가맹점주 사이에서 요구가 다를 때 실행 가능한 선을 찾았습니다.</p><small>유통사 현장 키맨 약 50명과 정기 소통·실적 점검</small></article>
       <article class="core-item rv"><b>04</b><h3>다수 매장 관리</h3><p>대형유통 약 35개 매장과 전남 지역 다수 가맹점을 순회하며 실적과 운영을 점검했습니다.</p><small>35개 매장 · 전남 가맹점 순회 · 매장별 다른 처방</small></article>
     </div>
@@ -651,18 +659,19 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <p class="viz-note">노나다㈜(아우르다) 가맹본부 · 출점 총괄 · 단위 만 원</p>
       </article>
 
-      <article class="viz rv" aria-label="영업 4축과 산업 5 경험 매트릭스">
-        <div class="viz-head"><b>영업 4축 × 산업 5</b><span>직접 맡았던 조합</span></div>
+      <article class="viz rv" aria-label="영업 5축과 산업 5 경험 매트릭스">
+        <div class="viz-head"><b>영업 5축 × 산업 5</b><span>직접 맡았던 조합</span></div>
         <div class="matrix">
-          <div class="mx-row mx-head"><span></span><span>B2C</span><span>채널(B2B)</span><span>B2B</span><span>B2G</span></div>
-          <div class="mx-row"><span>유통사</span><i class="mx-c on"></i><i class="mx-c on" data-b2b="1"></i><i class="mx-c"></i><i class="mx-c"></i></div>
-          <div class="mx-row"><span>통신</span><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c"></i></div>
-          <div class="mx-row"><span>프랜차이즈</span><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c on"></i><i class="mx-c"></i></div>
-          <div class="mx-row"><span>O2O 서비스</span><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c on"></i><i class="mx-c"></i></div>
-          <div class="mx-row"><span>국가사업</span><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c on"></i></div>
+          <div class="mx-row mx-head"><span></span><span>B2C</span><span>채널</span><span>B2B</span><span>O2O</span><span>B2G</span></div>
+          <div class="mx-row"><span>유통사</span><i class="mx-c on"></i><i class="mx-c on" data-b2b="1"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i></div>
+          <div class="mx-row"><span>통신</span><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i></div>
+          <div class="mx-row"><span>프랜차이즈</span><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i></div>
+          <div class="mx-row"><span>O2O 서비스</span><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i></div>
+          <div class="mx-row"><span>국가사업</span><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c on"></i></div>
         </div>
         <p class="viz-note"><i class="mx-c on"></i>직접 운영·관리했던 조합 — 부문별 범위는 02 영업에</p>
-        <p class="viz-note">유통사(삼성스토어·LG베스트샵·하이마트·전자랜드)는 통신사 기준 <b>B2B 채널</b>입니다. 유통사와의 채널영업·영업관리를 맡고, 매장은 그 채널의 판매 접점입니다.</p>
+        <p class="viz-note">유통사(삼성스토어·LG베스트샵·하이마트·전자랜드)는 통신사 기준 <b>B2B 채널</b>입니다. 유통사와의 채널영업·채널 영업관리를 맡고, 매장은 그 채널의 판매 접점입니다.</p>
+        <p class="viz-note">O2O 칸은 쿠팡이츠의 <b>플랫폼 입점 영업</b>입니다. 프랜차이즈 본부·가맹점을 대상으로 했습니다.</p>
       </article>
     </div>
 
@@ -688,7 +697,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         </div>
         <div class="case-body">
           <h3>권역 목표를 170% 이상으로 끌어올렸습니다</h3>
-          <p>약 20명의 현장 영업조직을 운영했습니다. 매장별 상권과 고객층, 판매실적을 분석해 목표를 다시 나눴고, 부진 매장에는 세일즈 교육과 현장 코칭을 집중했습니다. 프로모션은 모든 매장에 같은 방식으로 쓰지 않고, 참여가 실제 판매로 이어지는 구조부터 만들었습니다.</p>
+          <p>약 20명의 B2C 현장 영업조직을 운영했습니다. 매장별 상권과 고객층, 판매실적을 분석해 목표를 다시 나눴고, 부진 매장에는 세일즈 교육과 현장 코칭을 집중했습니다. 프로모션은 모든 매장에 같은 방식으로 쓰지 않고, 참여가 실제 판매로 이어지는 구조부터 만들었습니다.</p>
           <p class="case-rec"><b>기록</b>2019년 연간 KPI 170%+ · 전 지역 1위 · 프로모션 예산 1,000만 원 중 300만 원 집행으로 목표 달성</p>
         </div>
       </article>
@@ -697,7 +706,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="case-meta">
           <span class="case-no">CASE 03</span>
           <span class="case-period">2022.07 — 2023.09</span>
-          <span class="case-org">노나다㈜(아우르다) · 가맹본부<br>총괄팀장</span>
+          <span class="case-org">노나다㈜(아우르다) · 프랜차이즈 가맹본부<br>총괄팀장</span>
         </div>
         <div class="case-body">
           <h3>가맹본부를 맡아 직영점 두 곳의 손익까지 세웠습니다</h3>
@@ -711,11 +720,11 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="case-meta">
           <span class="case-no">CASE 04</span>
           <span class="case-period">2021.12 — 2022.06</span>
-          <span class="case-org">쿠팡(쿠팡이츠) · B2B Sales<br>Account Manager</span>
+          <span class="case-org">쿠팡(쿠팡이츠) · O2O 플랫폼 입점영업<br>B2B Account Manager</span>
         </div>
         <div class="case-body">
           <h3>본부 계약이 멈춘 점포를 입점까지 끌고 갔습니다</h3>
-          <p>프랜차이즈 본부와 가맹점을 대상으로 신규 입점 영업을 했습니다. 본부 협의가 끝나도 점포마다 준비 상황이 달라 진행이 멈췄고, 그때마다 막힌 사유와 빠진 정보를 확인해 관련 부서와 조율했습니다. 전화와 현장 방문을 병행하며 점포별 다음 연락 시점을 관리했고, 계약으로 끝내지 않고 등록·사용·운영 이슈와 컴플레인까지 챙기며 온보딩을 이어갔습니다.</p>
+          <p>프랜차이즈 본부와 가맹점을 대상으로 O2O 플랫폼 신규 입점 영업을 했습니다. 본부 협의가 끝나도 점포마다 준비 상황이 달라 진행이 멈췄고, 그때마다 막힌 사유와 빠진 정보를 확인해 관련 부서와 조율했습니다. 전화와 현장 방문을 병행하며 점포별 다음 연락 시점을 관리했고, 계약으로 끝내지 않고 등록·사용·운영 이슈와 컴플레인까지 챙기며 온보딩을 이어갔습니다.</p>
           <p class="case-rec"><b>기록</b>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보 · 입사 초기 팀 내 최상위 실적</p>
         </div>
       </article>
@@ -755,12 +764,12 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
     <div class="sec-head rv">
       <div class="sec-no"><b>02</b>영업</div>
       <div>
-        <h2 id="way-title">영업 올라운드 — 네 구간을 모두 맡았습니다</h2>
-        <p>B2C 현장영업에서 시작해 채널 영업관리, B2B 가맹영업, B2G 사업운영까지. 팔고 → 관리하고 → 열고 → 운영하는 전체 흐름을 유통사·통신·프랜차이즈·O2O 서비스·국가사업에서 직접 겪었습니다. 네 구간 모두 숫자만 보지 않고, 숫자를 먼저 파악한 뒤 현장에서 문제점을 들여다보고 개선점을 찾아 다시 숫자를 움직이는 방식으로 일했습니다.</p>
+        <h2 id="way-title">영업 올라운드 — 다섯 구간을 모두 맡았습니다</h2>
+        <p>B2C 현장영업·영업관리에서 시작해 채널 영업관리, <span class="nw">B2B 가맹영업(프랜차이즈)</span>, O2O 플랫폼 영업, B2G 사업운영까지. 팔고 → 관리하고 → 열고 → 올리고 → 운영하는 전체 흐름을 유통사·통신·프랜차이즈·O2O 서비스·국가사업에서 직접 겪었습니다. 다섯 구간 모두 숫자만 보지 않고, 숫자를 먼저 파악한 뒤 현장에서 문제점을 들여다보고 개선점을 찾아 다시 숫자를 움직이는 방식으로 일했습니다.</p>
       </div>
     </div>
     <div class="chips rv" aria-label="역량 키워드">
-      <span>B2C 현장영업·영업관리</span><span>채널영업</span><span>영업관리</span><span>B2B 영업</span><span>가맹본부 운영</span><span>가맹·점포관리</span><span>B2G 영업</span><span>사업운영</span><span>조직 리딩</span><span>KPI 목표 수립·배분·진척 관리</span><span>실적·상권 데이터 분석</span><span>부진점·판촉·동선</span><span>현장 적용·확인</span><span>출점·손익</span><span>거래처 협상</span><span>이해관계 조율</span><span>다수 매장 관리</span><span>업무 자동화</span>
+      <span>B2C 현장영업·영업관리</span><span>B2C 영업조직 리딩</span><span>채널영업</span><span>채널 영업관리</span><span>B2B 영업</span><span>B2B 가맹영업(프랜차이즈)</span><span>O2O 플랫폼 영업</span><span>가맹본부 운영</span><span>가맹·점포관리</span><span>B2G 사업운영</span><span>조직 리딩</span><span>KPI 목표 수립·배분·진척 관리</span><span>실적·상권 데이터 분석</span><span>부진점·판촉·동선</span><span>현장 적용·확인</span><span>출점·손익</span><span>거래처 협상</span><span>이해관계 조율</span><span>다수 매장 관리</span><span>업무 자동화</span>
     </div>
     <div class="doms" data-stagger="55">
       <article class="dom rv">
@@ -776,16 +785,25 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <p class="dom-rec"><b>기록</b>2019 KPI 170%+ 전 지역 1위 · 2024 채널영업관리 부진점 25곳 중 21곳 개선(평균 +40%)</p>
       </article>
       <article class="dom rv">
-        <div class="dom-top"><span class="dom-code">B2B</span><span class="dom-tag">영업 · 가맹 · 점포관리</span></div>
+        <div class="dom-top"><span class="dom-code">B2B</span><span class="dom-tag">가맹영업(프랜차이즈) · 가맹본부</span></div>
         <h3>본부와 점포를 직접 열고 움직였습니다</h3>
-        <p>쿠팡이츠에서 프랜차이즈 본부와 가맹점에 입점을 제안하고 계약 이후까지 관리했습니다. 맘스터치에서는 전남 지역 다수 가맹점을 순회했습니다. 노나다에서는 가맹본부를 운영하며 정보공개서 수립·법인설립인가 대행·거래처 계약·공급조건 협의·인력관리까지 맡았고, 직영점 2곳을 열어 거래처 단가와 손익을 직접 협상했습니다.</p>
+        <p>맘스터치에서는 전남 지역 다수 가맹점을 순회하며 QSC·매출·발주·신규점 오픈을 점검했습니다. 노나다에서는 가맹본부를 운영하며 정보공개서 수립·법인설립인가 대행·거래처 계약·공급조건 협의·인력관리까지 맡았고, 직영점 2곳을 열어 거래처 단가와 손익을 직접 협상했습니다.</p>
         <p class="dom-rec"><b>기록</b>가맹본부 운영(정보공개서·법인설립인가) · 거래처·공급조건 협의 · 직영점 2곳 월매출 6,500만·7,800만</p>
       </article>
       <article class="dom rv">
-        <div class="dom-top"><span class="dom-code">B2G</span><span class="dom-tag">영업 · 사업운영</span></div>
-        <h3>기관을 찾아가 사업을 열었습니다</h3>
-        <p>과학기술정보통신부 주관 AI디지털배움터 사업을 운영하며 지자체·공공기관을 직접 발굴해 제안했습니다. 사업 규모 약 35억 원의 국가 교육사업으로, 기관 MOU, ESG, 지역축제 부스, 약 8명 교육수요발굴조직까지 사업 단위로 관리했습니다.</p>
-        <p class="dom-rec"><b>기록</b>고객서비스사업단 교육사업팀(전북AX교육센터) · 사업 규모 약 35억 원 · 기관 발굴·제안·MOU·보도 연계 · 8명 교육수요발굴조직 운영</p>
+        <div class="dom-top"><span class="dom-code">O2O</span><span class="dom-tag">플랫폼 입점영업 · 온보딩</span></div>
+        <h3>플랫폼 입장에서 점포의 문을 열었습니다</h3>
+        <p>쿠팡이츠에서 O2O 플랫폼 입점 영업을 맡아, 프랜차이즈 본부와 가맹점을 대상으로 배달 플랫폼 입점을 제안했습니다. 본부 협의가 끝나도 점포마다 준비 상황이 달라 진행이 멈췄고, 그때마다 막힌 사유와 빠진 정보를 확인해 관련 부서와 조율했습니다. 계약으로 끝내지 않고 등록·사용·운영 이슈와 컴플레인까지 챙기며 온보딩을 이어갔습니다.</p>
+        <p class="dom-rec"><b>기록</b>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보 · 입사 초기 팀 내 최상위 실적</p>
+      </article>
+
+      <article class="dom wide rv">
+        <div class="dom-top"><span class="dom-code">B2G</span><span class="dom-tag">국가사업 · 기관 영업</span></div>
+        <div class="dom-body">
+          <h3>기관을 찾아가 사업을 열었습니다</h3>
+          <p>과학기술정보통신부 주관 AI디지털배움터 사업을 운영하며 지자체·공공기관을 직접 발굴해 제안했습니다. 사업 규모 약 35억 원의 국가 교육사업으로, 기관 MOU, ESG, 지역축제 부스, 약 8명 교육수요발굴조직까지 사업 단위로 관리했습니다.</p>
+          <p class="dom-rec"><b>기록</b>고객서비스사업단 교육사업팀(전북AX교육센터) · 사업 규모 약 35억 원 · 기관 발굴·제안·MOU·보도 연계 · 8명 교육수요발굴조직 운영</p>
+        </div>
       </article>
     </div>
     <div class="inds-block rv">
@@ -794,7 +812,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div><b>유통사</b><span>삼성스토어 · LG베스트샵 · 하이마트 · 전자랜드 약 35개 매장</span></div>
         <div><b>통신</b><span>KT 인터넷·모바일 현장 판매 → 채널 영업관리</span></div>
         <div><b>프랜차이즈</b><span>쿠팡이츠 본부 입점 · 맘스터치 SV · 노나다 본부·직영점</span></div>
-        <div><b>O2O 서비스</b><span>쿠팡이츠 B2B AM (프랜차이즈 본부·가맹점 입점 영업)</span></div>
+        <div><b>O2O 서비스</b><span>쿠팡이츠 B2B AM — O2O 플랫폼 입점 영업(프랜차이즈 본부·가맹점)</span></div>
         <div><b>국가사업</b><span>과기정통부 AI디지털배움터 · 사업 규모 약 35억 원 · 기관 MOU·부스 기획·8명 교육수요발굴조직</span></div>
       </div>
     </div>
@@ -822,7 +840,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <button class="rec-head" aria-expanded="true" aria-controls="rec-01">
           <span class="rec-period">2024.05 — 현재</span>
           <span class="rec-title"><b>KTcs</b><em>대리, 파트장</em><small><i>전)</i> 채널유통사업단 채널영업팀<br><i class="on">현)</i> 고객서비스사업단 교육사업팀(전북AX교육센터)</small></span>
-          <span class="rec-tags">채널영업 · 영업관리 · B2G</span>
+          <span class="rec-tags">채널영업·채널 영업관리 · B2G 사업운영</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="rec-body" id="rec-01"><div class="rec-inner"><div class="rec-pad">
@@ -885,7 +903,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <button class="rec-head" aria-expanded="false" aria-controls="rec-03">
           <span class="rec-period">2021.12 — 2022.06</span>
           <span class="rec-title"><b>쿠팡(쿠팡이츠)</b><em>B2B Account Manager</em><small>O2O 플랫폼 · 프랜차이즈 입점 영업</small></span>
-          <span class="rec-tags">B2B 입점영업 · 가맹</span>
+          <span class="rec-tags">O2O 플랫폼 입점영업 · B2B</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="rec-body" id="rec-03"><div class="rec-inner"><div class="rec-pad">
@@ -954,7 +972,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <button class="rec-head" aria-expanded="false" aria-controls="rec-06">
           <span class="rec-period">2016.05 — 2019.12</span>
           <span class="rec-title"><b>KTcs</b><em>사원, 파트장</em><small>마케팅부 대형유통파트 · 광주·전남</small></span>
-          <span class="rec-tags">B2C 현장 → 채널 영업관리</span>
+          <span class="rec-tags">B2C 영업조직 리딩 → <span class="nw">채널 영업관리</span></span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="rec-body" id="rec-06"><div class="rec-inner"><div class="rec-pad">
