@@ -3,521 +3,1023 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>서준혁 — 영업·영업관리 10년</title>
-<meta name="description" content="서준혁 — 영업·영업관리 10년. 2019년 목표 달성률 170%+ 전 지역 1위, 부진점 25곳 중 21곳 개선, 약 20명 영업조직 리딩, 연 35억 B2G 국가교육사업 운영.">
-<meta name="robots" content="noindex,nofollow">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4f7fc">
+<title>서준혁 — 영업 올라운드 아카이브</title>
+<meta name="description" content="영업 올라운드 — B2C 현장영업 · 채널영업 · B2B 가맹영업 · B2G 사업운영. 유통사·통신·프랜차이즈·O2O 서비스·국가사업 10년 11개월의 기록. 2019년 KPI 170%+ 전 지역 1위, 부진점 25곳 중 21곳 개선, 직영점 월매출 6,500만·7,800만.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231757ba'/%3E%3Ctext x='32' y='43' font-family='sans-serif' font-size='28' font-weight='800' fill='white' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E">
 <style>
+/*@@FONT_FACE@@*/
+@font-face{
+  font-family:'Pretendard';
+  src:url('pretendard-variable.woff2') format('woff2');
+  font-weight:45 920;font-style:normal;font-display:swap;
+}/*@@/FONT_FACE@@*/
+
 :root{
-  --paper:#f4f7fc; --paper2:#eaf0fa; --white:#ffffff; --ink:#16243a; --ink2:#3b506b;
-  --muted:#6b7f9b; --line:#e1e9f5; --line2:#cfdcee; --blue:#1757ba; --blue-d:#0f428f;
-  --blue-soft:#e8f0fc; --navy:#16243a; --navy2:#1d3050;
-  --shadow:0 1px 2px #16243a0a, 0 18px 40px -26px #16243a2e;
-  --max:1160px; --r:20px;
-}
-html[data-theme="dark"]{
-  --paper:#0e1726; --paper2:#131f31; --white:#16233a; --ink:#eaf1fb; --ink2:#c2d0e3;
-  --muted:#8fa3bd; --line:#243449; --line2:#2e4159; --blue:#79aaff;
-  --blue-d:#a8c8ff; --blue-soft:#1b2c46; --navy:#0a1220; --navy2:#122036;
-  --shadow:0 1px 2px #0006, 0 18px 40px -26px #0009;
+  --paper:#ffffff; --paper2:#f6f8fb; --paper3:#eef2f8;
+  --ink:#16243a; --ink2:#3b506b; --muted:#74849b;
+  --line:#e6ebf2; --line2:#d2dbe7;
+  --blue:#1757ba; --blue-d:#0f428f; --blue-soft:#eaf1fb;
+  --navy:#16243a;
+  --max:1180px;
+  --r:12px;
+  --shadow:0 1px 2px #16243a08, 0 22px 46px -34px #16243a4d;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--paper);color:var(--ink);overflow-x:hidden;word-break:keep-all;
-  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  font-size:16.5px;line-height:1.75;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
-.lead,.about-copy p,.duty li,.ach li,.proof small,.strength span,.pc p,.job-sum{overflow-wrap:break-word}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  margin:0;background:var(--paper);color:var(--ink);overflow-x:hidden;word-break:keep-all;
+  font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  font-size:16px;line-height:1.75;letter-spacing:-.012em;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3,h4,summary{word-break:keep-all;margin:0}
+p,li,dd{overflow-wrap:break-word}
 ::selection{background:#c9dcfb;color:#0c1c33}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
-
-/* ---------- layout ---------- */
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
 .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
-@media(min-width:900px){.wrap{padding:0 44px}}
-.sec{padding:76px 0;border-top:1px solid var(--line)}
-@media(min-width:900px){.sec{padding:104px 0}}
-.sec-head{margin-bottom:38px}
-.sec-num{display:flex;align-items:center;gap:14px;font-size:11.5px;font-weight:800;
-  letter-spacing:.22em;color:var(--blue);text-transform:uppercase}
-.sec-num::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
-.sec-head h2{font-size:clamp(25px,4.6vw,38px);line-height:1.28;letter-spacing:-.04em;
-  font-weight:800;margin:16px 0 0}
-.sec-head p{margin:12px 0 0;color:var(--muted);font-size:14.5px;line-height:1.75;max-width:46em}
+@media(min-width:900px){.wrap{padding:0 46px}}
+.skip{position:absolute;left:-9999px;top:0;background:var(--blue);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
 
 /* ---------- nav ---------- */
-.nav{position:sticky;top:0;z-index:70;background:#ffffffcc;backdrop-filter:saturate(160%) blur(16px);
-  -webkit-backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid var(--line)}
-html[data-theme="dark"] .nav{background:#0e1726d9}
-.nav-in{max-width:var(--max);margin:0 auto;padding:0 22px;height:64px;display:flex;align-items:center;gap:16px}
-@media(min-width:900px){.nav-in{padding:0 44px}}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;letter-spacing:-.04em}
-.brand i{width:26px;height:26px;border-radius:8px;background:var(--blue);color:#fff;font-style:normal;
-  font-size:11px;font-weight:800;display:grid;place-items:center;letter-spacing:.02em}
-.links{display:none;margin-left:auto;gap:4px}
-@media(min-width:940px){.links{display:flex}}
-.links a{padding:8px 13px;border-radius:999px;font-size:13.5px;font-weight:650;color:var(--ink2);
-  transition:background .2s,color .2s}
-.links a:hover{background:var(--blue-soft);color:var(--blue)}
-.links a.active{color:var(--blue);background:var(--blue-soft)}
-.icon-btn{margin-left:auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);
-  background:transparent;display:grid;place-items:center;font-size:14px;color:var(--ink2);
-  transition:transform .3s,border-color .2s,color .2s}
-.icon-btn:hover{transform:rotate(-25deg);color:var(--blue);border-color:var(--blue)}
-@media(min-width:940px){.icon-btn{margin-left:6px}}
-#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;
-  background:linear-gradient(90deg,#1757ba,#5b93ef);z-index:90;will-change:transform}
+.nav{position:sticky;top:0;z-index:70;background:#ffffffe6;border-bottom:1px solid var(--line);
+  backdrop-filter:saturate(150%) blur(14px);-webkit-backdrop-filter:saturate(150%) blur(14px)}
+.nav-in{max-width:var(--max);margin:0 auto;padding:0 22px;height:62px;display:flex;align-items:center;gap:18px}
+@media(min-width:900px){.nav-in{padding:0 46px}}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15.5px;letter-spacing:-.035em;white-space:nowrap}
+.brand i{width:26px;height:26px;border-radius:6px;background:var(--blue);color:#fff;font-style:normal;
+  font-size:10px;font-weight:800;display:grid;place-items:center;letter-spacing:.03em}
+.brand small{font-size:9.5px;font-weight:800;letter-spacing:.2em;color:var(--muted);margin-left:2px}
+.links{display:none;margin-left:auto;gap:2px}
+@media(min-width:960px){.links{display:flex}}
+.links a{padding:7px 11px;font-size:13px;font-weight:700;color:var(--ink2);border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--blue)}
+.links a.active{color:var(--blue);border-color:var(--blue)}
+.nav-cta{margin-left:auto;font-size:12.5px;font-weight:800;color:var(--blue);border:1px solid var(--line2);
+  border-radius:999px;padding:7px 15px;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
+.nav-cta:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media(min-width:960px){.nav-cta{margin-left:14px}}
+#bar{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:0 50%;
+  background:var(--blue);z-index:90;will-change:transform}
 
 /* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;background:
-  radial-gradient(1100px 520px at 78% -12%, #e3edff 0%, #eef4fd 42%, #f4f7fc 70%);
-  border-bottom:1px solid var(--line)}
-html[data-theme="dark"] .hero{background:radial-gradient(1100px 520px at 78% -12%, #17294a 0%, #101b2c 55%, #0e1726 78%)}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(90deg,#16243a08 1px,transparent 1px);background-size:78px 100%;
-  mask-image:linear-gradient(180deg,#0000,#0006 30%,#0000)}
-.hero-in{position:relative;display:grid;gap:42px;padding-top:58px;padding-bottom:62px}
-@media(min-width:980px){.hero-in{grid-template-columns:1.14fr .86fr;align-items:center;gap:56px;padding-top:86px;padding-bottom:92px}}
-.eyebrow{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--blue);margin:0 0 22px}
-@media(max-width:520px){.eyebrow{font-size:9.5px;letter-spacing:.1em}}
-.hero h1{font-size:clamp(34px,7.2vw,62px);line-height:1.13;letter-spacing:-.055em;font-weight:850}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:radial-gradient(920px 520px at 84% -14%,#e6effb 0%,#f3f7fd 46%,#ffffff 74%)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(90deg,#16243a08 1px,transparent 1px);background-size:92px 100%;
+  -webkit-mask-image:linear-gradient(180deg,#0000,#0005 26%,#0000 88%);mask-image:linear-gradient(180deg,#0000,#0005 26%,#0000 88%)}
+.hero-in{position:relative;display:grid;gap:38px;padding-top:48px;padding-bottom:0}
+@media(min-width:1000px){.hero-in{grid-template-columns:1.16fr .84fr;align-items:start;gap:58px;padding-top:74px}}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:10.5px;font-weight:800;letter-spacing:.2em;
+  color:var(--blue);text-transform:uppercase;line-height:1.5}
+.kicker::before{content:"";width:22px;height:1px;background:var(--blue)}
+.hero .kicker{margin:0 0 20px}
+.hero h1{font-size:clamp(33px,6.6vw,60px);line-height:1.16;letter-spacing:-.055em;font-weight:800}
 .hero h1 span{display:block}
-.hero h1 .hl{color:var(--blue);position:relative}
-.lead{font-size:clamp(14.5px,3.6vw,16.5px);line-height:1.85;color:var(--ink2);max-width:34em;margin:26px 0 24px}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
-.hero-meta span{font-size:12.5px;font-weight:650;padding:6px 13px;border-radius:999px;
-  background:#fff;border:1px solid var(--line2);color:var(--ink2);box-shadow:0 1px 2px #16243a08}
-html[data-theme="dark"] .hero-meta span{background:#16233a}
-.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;
-  border:1px solid var(--line2);background:var(--white);font-size:14px;font-weight:750;
-  transition:transform .25s,box-shadow .25s,background .2s,border-color .2s;cursor:pointer}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px -16px #16243a66}
-.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 12px 26px -16px #1757ba99}
+.hero h1 .hl{color:var(--blue)}
+.lead{margin:22px 0 0;font-size:clamp(14.5px,3.4vw,16.5px);line-height:1.85;color:var(--ink2);max-width:35em;letter-spacing:-.018em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}
+.hero-meta span{font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:#fff;
+  border:1px solid var(--line2);color:var(--ink2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:12px 20px;border-radius:999px;border:1px solid var(--line2);
+  background:#fff;font-size:13.5px;font-weight:750;transition:transform .22s,box-shadow .22s,background .2s,border-color .2s,color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -16px #16243a66}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn.primary:hover{background:var(--blue-d)}
 .btn.ghost{background:transparent}
-.btn.on-navy{background:#fff;border-color:#fff;color:var(--navy)}
-.btn.line-navy{color:#eaf1fb;border-color:#ffffff40;background:transparent}
 
-/* hero summary card */
-.sum{position:relative;border-radius:24px;background:#ffffffd9;border:1px solid #ffffff;
-  box-shadow:0 1px 2px #16243a0d, 0 40px 80px -50px #16243a5c;padding:26px 26px 20px;
-  backdrop-filter:blur(6px)}
-html[data-theme="dark"] .sum{background:#16233ad9;border-color:#2a3b55}
-.sum-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;
-  letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
-.sum-top b{color:var(--blue)}
-.sum-hero{display:flex;align-items:baseline;gap:10px;margin:10px 0 0}
-.sum-hero b{font-size:clamp(52px,10vw,72px);letter-spacing:-.055em;font-weight:850;line-height:1}
-.sum-hero .u{font-size:.42em;font-weight:800;letter-spacing:-.02em;color:var(--blue);vertical-align:super;margin-left:2px}
-.sum-cap{font-size:12.5px;color:var(--muted);margin:0 0 10px}
-.spark{width:100%;height:64px;display:block;margin:6px 0 14px}
-.sum-rows{display:grid;gap:0;border-top:1px solid var(--line)}
-.sum-row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;padding:11px 0;
-  border-bottom:1px solid var(--line)}
-.sum-row>div{min-width:0}
-.sum-row b{font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
-.sum-row em{font-style:normal;font-size:12px;color:var(--muted);text-align:right;line-height:1.45}
-.sum-row small{display:block;font-size:11.5px;color:var(--muted)}
+@media(max-width:999px){
+  .ledger{order:2}
+  .id-card{order:3;margin-top:26px}
+  .hero-in{padding-bottom:32px}
+}
 
-/* ---------- stats ---------- */
-.stats{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
-@media(min-width:760px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.stat{position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--r);
-  padding:24px 22px 20px;box-shadow:var(--shadow);overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
-.stat::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--blue);transition:width .45s ease}
-.stat:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 1px 2px #16243a0a,0 26px 44px -30px #16243a55}
-.stat:hover::before{width:100%}
-.stat b{display:block;font-size:clamp(28px,5.4vw,40px);line-height:1.05;letter-spacing:-.05em;font-weight:850;color:var(--ink)}
-.stat b .u{font-size:.5em;font-weight:800;letter-spacing:-.02em;color:var(--blue);margin-left:2px;vertical-align:3px}
-.stat em{display:block;font-style:normal;font-size:13.5px;font-weight:750;margin:12px 0 3px;color:var(--ink)}
-.stat small{display:block;font-size:11.5px;color:var(--muted);line-height:1.5}
+/* identity card */
+.id-card{position:relative;background:#ffffffd9;border:1px solid #fff;border-radius:var(--r);
+  padding:22px 22px 18px;box-shadow:0 1px 2px #16243a0d,0 36px 70px -46px #16243a5c;backdrop-filter:blur(5px)}
+@media(min-width:1000px){.id-card{margin-top:6px}}
+.id-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:9.5px;font-weight:800;
+  letter-spacing:.18em;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:12px}
+.id-top b{color:var(--blue);letter-spacing:.12em}
+.id-name{font-size:30px;font-weight:800;letter-spacing:-.05em;margin:14px 0 0;line-height:1.2}
+.id-role{margin:2px 0 16px;font-size:12.5px;font-weight:700;color:var(--blue);letter-spacing:-.01em}
+.id-role span{font-weight:600;color:var(--muted);font-size:10.5px;letter-spacing:.06em;margin-left:5px}
+.id-rows{margin:0;display:grid;gap:0}
+.id-rows>div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.id-rows dt{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.06em;padding-top:2px}
+.id-rows dd{margin:0;font-size:12.5px;line-height:1.6;color:var(--ink2)}
+.id-rows dd b{color:var(--ink);font-weight:800}
 
-.proofs{display:grid;gap:0;margin-top:26px;border:1px solid var(--line);border-radius:var(--r);
-  background:var(--white);overflow:hidden;box-shadow:var(--shadow)}
-.proof{display:grid;gap:4px;padding:22px 24px;border-bottom:1px solid var(--line)}
-.proof:last-child{border-bottom:0}
-@media(min-width:820px){.proof{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px 28px;align-items:baseline;padding:22px 28px}
-  .proof b{grid-row:1;grid-column:1}
-  .proof span{grid-row:1;grid-column:2;color:var(--blue);font-weight:750;font-size:14px}
-  .proof small{grid-row:2;grid-column:1 / span 2}}
-.proof b{font-size:15.5px;font-weight:800;letter-spacing:-.025em}
-.proof small{font-size:13px;color:var(--muted);line-height:1.6}
+/* ledger */
+.ledger{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:38px;
+  border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+@media(min-width:720px){.ledger{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1060px){.ledger{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:56px}}
+@media(min-width:1000px){.ledger{grid-column:1 / -1}}
+.led{padding:18px 16px 17px;border-left:1px solid var(--line)}
+.led:first-child{border-left:0}
+@media(max-width:719px){
+  .led:nth-child(odd){border-left:0}
+  .led:nth-child(n+3){border-top:1px solid var(--line)}
+  .led:nth-child(5){grid-column:1 / -1;border-left:0}
+}
+@media(min-width:720px) and (max-width:1059px){
+  .led:nth-child(3n+1){border-left:0}
+  .led:nth-child(n+4){border-top:1px solid var(--line)}
+}
+.led b{display:block;font-size:clamp(24px,3.2vw,32px);font-weight:800;line-height:1.05;letter-spacing:-.05em;
+  color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.led:nth-child(4) b,.led:nth-child(5) b{font-size:clamp(21px,2.5vw,26px);letter-spacing:-.055em}
+.led b .u{font-size:.52em;font-weight:800;letter-spacing:-.02em;color:var(--blue);margin-left:1px}
+.led p{margin:8px 0 1px;font-size:12.5px;font-weight:750;color:var(--ink);letter-spacing:-.02em;line-height:1.45}
+.led small{display:block;font-size:10.5px;color:var(--muted);line-height:1.5;letter-spacing:-.01em}
 
-/* ---------- about ---------- */
-.about-grid{display:grid;gap:26px}
-.about-copy{max-width:52em}
-.about-copy p{margin:0 0 14px;font-size:15.5px;line-height:1.9;color:var(--ink2)}
-.about-copy p:first-child{font-size:18px;line-height:1.85;color:var(--ink);font-weight:600;letter-spacing:-.02em}
-@media(min-width:900px){.strengths{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
-.strengths{display:grid;gap:10px}
-.strength{display:grid;grid-template-columns:26px 1fr;gap:12px;background:var(--white);
-  border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:transform .3s,border-color .3s}
-.strength:hover{transform:translateY(-2px);border-color:var(--line2)}
-.strength i{width:26px;height:26px;border-radius:9px;background:var(--blue-soft);color:var(--blue);
-  display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800}
-.strength b{display:block;font-size:14px;font-weight:800;margin-bottom:3px}
-.strength span{display:block;font-size:12.5px;color:var(--muted);line-height:1.6}
-.strength.sub{background:linear-gradient(180deg,#f2f7ff,#ffffff);border-style:dashed}
-html[data-theme="dark"] .strength.sub{background:#16233a}
+/* core strength */
+.core{background:#fff;border-bottom:1px solid var(--line);padding:34px 0 38px}
+.core-head{display:grid;gap:6px;margin-bottom:22px;max-width:52em}
+.core-head h2{font-size:clamp(20px,3.1vw,26px);line-height:1.35;letter-spacing:-.04em;font-weight:800}
+.core-head p{margin:2px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
+.core-grid{display:grid;border-top:2px solid var(--ink)}
+@media(min-width:760px){.core-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.core-item{padding:15px 0 13px;border-bottom:1px solid var(--line)}
+@media(min-width:760px){
+  .core-item{border-bottom:0;border-left:1px solid var(--line);padding:15px 18px 4px}
+  .core-item:first-child{border-left:0;padding-left:0}
+  .core-item:last-child{padding-right:0}
+}
+.core-item b{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--blue);font-variant-numeric:tabular-nums}
+.core-item h3{font-size:14.5px;font-weight:800;letter-spacing:-.03em;margin:4px 0 5px}
+.core-item p{margin:0;font-size:12px;line-height:1.68;color:var(--ink2)}
+.core-item small{display:block;margin-top:8px;padding-top:6px;border-top:1px dashed var(--line2);font-size:10px;line-height:1.5;color:var(--muted)}
 
-/* film block */
-.film{margin-top:34px;display:grid;border-radius:22px;overflow:hidden;background:var(--white);
-  border:1px solid var(--line);box-shadow:var(--shadow)}
-@media(min-width:860px){.film{grid-template-columns:.62fr .38fr}}
-.film-media{position:relative;background:#eaf1fb;aspect-ratio:16/9;overflow:hidden}
-html[data-theme="dark"] .film-media{background:#0f1b2c}
-.film-media img,.film-media video{width:100%;height:100%;object-fit:cover;display:block}
-.film-body{padding:24px 26px 26px;display:flex;flex-direction:column;justify-content:center;gap:6px}
-.film-body h3{font-size:19px;font-weight:800;letter-spacing:-.03em}
-.film-body p{margin:0;font-size:13px;color:var(--muted);line-height:1.7}
-.film-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.film-meta span{font-size:11px;font-weight:700;color:var(--ink2);background:var(--paper2);
-  border-radius:999px;padding:4px 10px}
+/* ---------- film ---------- */
+.film-band{padding:34px 0 0;background:linear-gradient(180deg,#fff,#fbfcfe)}
+.film{display:grid;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+@media(min-width:860px){.film{grid-template-columns:.64fr .36fr}}
+.film-media{position:relative;background:#0f1b2c;aspect-ratio:16/9;overflow:hidden}
+.film-media video,.film-media img{width:100%;height:100%;object-fit:cover;display:block}
+.film-copy{padding:22px 24px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.film-copy h3{font-size:18px;font-weight:800;letter-spacing:-.035em;margin-top:6px}
+.film-copy p{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.65}
+.film-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.film-meta span{font-size:10px;font-weight:700;color:var(--ink2);background:var(--paper3);border-radius:999px;padding:3px 9px;letter-spacing:.02em}
 
-/* ---------- career ---------- */
-.jobs{border-top:1px solid var(--line2)}
-.job{border-bottom:1px solid var(--line2);transition:background .3s}
-.job.open{background:linear-gradient(180deg,#ffffff,#fbfdff)}
-html[data-theme="dark"] .job.open{background:#16233a}
-.job-head{display:grid;grid-template-columns:minmax(0,1fr) 30px;grid-template-areas:"period plus" "title plus" "tags plus";gap:4px 14px;width:100%;text-align:left;
-  background:none;border:0;padding:22px 4px;align-items:start}
-.job-period{grid-area:period}.job-title{grid-area:title}.job-tags{grid-area:tags}.plus{grid-area:plus}
-@media(min-width:860px){.job-head{grid-template-columns:150px minmax(0,1fr) 150px 30px;
-  grid-template-areas:"period title tags plus";align-items:center;padding:24px 4px}}
-.job-period{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
-@media(min-width:860px){.job-period{padding-top:2px}}
-.job-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
-.job-title b{font-size:18.5px;font-weight:800;letter-spacing:-.035em}
-.job-title em{font-style:normal;font-size:13px;font-weight:650;color:var(--blue)}
-.job-tags{font-size:11.5px;font-weight:650;color:var(--muted)}
-.job.now .job-title b::after{content:"NOW";font-size:9.5px;font-weight:800;letter-spacing:.1em;color:#fff;
-  background:var(--blue);border-radius:999px;padding:2px 7px;margin-left:9px;vertical-align:2px}
-.plus{position:relative;width:30px;height:30px;border-radius:50%;border:1px solid var(--line2);
-  display:grid;place-items:center;justify-self:end;transition:transform .35s,background .25s,border-color .25s}
+/* ---------- sections ---------- */
+.sec{padding:64px 0 68px;border-top:1px solid var(--line)}
+@media(min-width:900px){.sec{padding:92px 0 96px}}
+.sec.tint{background:var(--paper2)}
+.sec-head{display:grid;gap:10px;margin-bottom:36px}
+@media(min-width:860px){.sec-head{grid-template-columns:104px minmax(0,1fr);gap:0 34px;margin-bottom:48px}}
+.sec-no{display:flex;align-items:baseline;gap:9px;font-size:11px;font-weight:800;letter-spacing:.2em;color:var(--blue);
+  text-transform:uppercase;padding-top:7px;white-space:nowrap}
+.sec-no b{font-size:19px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.sec-head h2{font-size:clamp(25px,4.2vw,38px);line-height:1.28;letter-spacing:-.045em;font-weight:800}
+.sec-head p{margin:12px 0 0;font-size:14px;line-height:1.8;color:var(--muted);max-width:47em}
+
+/* cases */
+.cases{border-top:1px solid var(--line2)}
+.case{display:grid;gap:12px;padding:28px 0 30px;border-bottom:1px solid var(--line)}
+@media(min-width:860px){.case{grid-template-columns:238px minmax(0,1fr);gap:0 44px;padding:34px 0 36px}}
+.case-meta{display:block}
+@media(min-width:860px){.case-meta{display:block}}
+.case-no{font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--blue);font-variant-numeric:tabular-nums}
+.case-period{display:block;font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:.01em;margin-top:3px;font-variant-numeric:tabular-nums}
+.case-org{display:block;font-size:11.5px;color:var(--muted);line-height:1.55;margin-top:4px}
+.case-body h3{font-size:clamp(19px,3.2vw,23px);line-height:1.42;letter-spacing:-.04em;font-weight:800}
+.case-body>p{margin:11px 0 0;font-size:14px;line-height:1.82;color:var(--ink2);max-width:46em}
+.case-rec{margin:14px 0 0 !important;background:var(--blue-soft);border-radius:8px;padding:11px 14px;
+  font-size:12.5px !important;line-height:1.7 !important;color:var(--ink) !important;font-weight:600}
+.case-rec b{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.14em;color:var(--blue);
+  margin-right:8px;vertical-align:1px}
+
+/* spectrum */
+.pos{display:grid;gap:1px;margin:18px 0 0;padding:2px 0 2px 13px;border-left:2px solid var(--blue)}
+.pos b{font-size:14px;font-weight:800;letter-spacing:-.01em;color:var(--blue)}
+.pos span{font-size:12.5px;font-weight:650;color:var(--ink2);letter-spacing:-.01em}
+.axes{margin-top:24px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line)}
+.axis{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:9px 0;border-top:1px solid var(--line)}
+.axis:first-child{border-top:0}
+.axis-k{width:46px;flex:none;font-size:8.5px;font-weight:800;letter-spacing:.14em;color:var(--blue)}
+.axis-v{font-size:11.5px;font-weight:700;color:var(--ink2);letter-spacing:-.015em}
+.axis-v b{font-size:8.5px;font-weight:800;letter-spacing:.12em;color:var(--blue);margin-right:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 26px}
+.chips span{font-size:11px;font-weight:700;padding:5px 11px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2);background:#fff;letter-spacing:-.01em}
+.doms{display:grid;gap:12px}
+@media(min-width:760px){.doms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dom{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 22px 20px;box-shadow:0 1px 2px #16243a08;transition:border-color .3s,box-shadow .3s,transform .3s}
+.dom:hover{border-color:var(--line2);box-shadow:0 18px 34px -30px #16243a55;transform:translateY(-2px)}
+.dom-top{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.dom-code{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--blue)}
+.dom-tag{font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:-.01em}
+.dom h3{font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.45}
+.dom p{margin:8px 0 0;font-size:13px;line-height:1.75;color:var(--ink2)}
+.dom-rec{margin:12px 0 0 !important;padding-top:10px;border-top:1px dashed var(--line2);font-size:11.5px !important;color:var(--muted) !important;line-height:1.6 !important}
+.dom-rec b{font-size:9px;font-weight:800;letter-spacing:.12em;color:var(--blue);margin-right:7px}
+.inds-block{margin-top:30px;border-top:2px solid var(--ink);padding-top:12px}
+.inds-k{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin:0 0 2px}
+.inds-k b{color:var(--blue);font-size:11px}
+.inds{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}
+@media(min-width:700px){.inds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.inds{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.inds div{padding:11px 0 12px;border-bottom:1px solid var(--line)}
+@media(min-width:700px){.inds div{padding:11px 16px 12px;border-left:1px solid var(--line)}
+  .inds div:nth-child(odd){border-left:0}
+}
+@media(min-width:1000px){.inds div:nth-child(odd){border-left:1px solid var(--line)}
+  .inds div:first-child{border-left:0;padding-left:0}
+}
+.inds b{display:block;font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em;margin-bottom:2px}
+.inds span{display:block;font-size:10.5px;line-height:1.55;color:var(--muted);letter-spacing:-.01em}
+.method{display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line2)}
+@media(min-width:760px){.method{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.method div{padding:14px 0 2px;border-bottom:1px solid var(--line)}
+@media(min-width:760px){
+  .method div{padding:14px 24px 0;border-bottom:0;border-left:1px solid var(--line)}
+  .method div:first-child{padding-left:0;border-left:0}
+  .method div:last-child{padding-right:0}
+}
+.method b{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--blue);margin-right:8px;font-variant-numeric:tabular-nums}
+.method p{display:inline;margin:0;font-size:12.5px;line-height:1.7;color:var(--muted)}
+.method p strong{color:var(--ink);font-weight:750}
+
+/* career records */
+.recs{border-top:1px solid var(--line2)}
+.rec{border-bottom:1px solid var(--line2);transition:background .3s}
+.rec.open{background:linear-gradient(180deg,#fbfcfe,#ffffff)}
+.rec-head{display:grid;grid-template-columns:minmax(0,1fr) 30px;grid-template-areas:"period plus" "title plus" "tags plus";
+  gap:3px 14px;width:100%;text-align:left;background:none;border:0;padding:20px 4px;align-items:start}
+.rec-period{grid-area:period}.rec-title{grid-area:title}.rec-tags{grid-area:tags}.plus{grid-area:plus}
+@media(min-width:880px){
+  .rec-head{grid-template-columns:158px minmax(0,1fr) 150px 32px;grid-template-areas:"period title tags plus";align-items:center;padding:22px 4px}
+}
+.rec-period{font-size:12px;font-weight:750;color:var(--muted);letter-spacing:.02em;font-variant-numeric:tabular-nums;padding-top:2px}
+.rec-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 9px}
+.rec-title b{font-size:17.5px;font-weight:800;letter-spacing:-.035em}
+.rec-title em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--blue)}
+.rec-title small{display:block;flex-basis:100%;font-size:11.5px;color:var(--muted);line-height:1.5;margin-top:1px}
+.rec-tags{font-size:11px;font-weight:650;color:var(--muted);letter-spacing:-.005em}
+.rec.now .rec-title b::after{content:"NOW";font-size:8.5px;font-weight:800;letter-spacing:.12em;color:#fff;background:var(--blue);
+  border-radius:999px;padding:2px 6px;margin-left:7px;vertical-align:2px}
+.plus{position:relative;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;
+  justify-self:end;transition:transform .35s,background .25s,border-color .25s}
 .plus::before,.plus::after{content:"";position:absolute;background:var(--ink2);transition:background .25s}
-.plus::before{width:11px;height:1.5px}
-.plus::after{width:1.5px;height:11px}
-.job.open .plus{background:var(--blue);border-color:var(--blue);transform:rotate(90deg)}
-.job.open .plus::before,.job.open .plus::after{background:#fff}
-.job-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .48s cubic-bezier(.22,.72,.2,1)}
-.job.open .job-body{grid-template-rows:1fr}
-.job-inner{overflow:hidden}
-.job-pad{padding:2px 4px 30px}
-@media(min-width:860px){.job-pad{padding-left:166px;padding-right:40px}}
-.job-sum{margin:0 0 18px;font-size:14.5px;color:var(--ink2);line-height:1.8}
-.duty{margin-bottom:20px}
-.duty h4{font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--blue);margin-bottom:8px;
-  display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
-.duty h4 span{font-size:11px;font-weight:650;color:var(--muted)}
-.duty ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}
-.duty li{position:relative;padding-left:15px;font-size:13.5px;line-height:1.68;color:var(--ink2)}
-.duty li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:1.5px;background:var(--line2)}
-.ach{margin-top:12px;background:var(--blue-soft);border-radius:12px;padding:14px 16px}
-html[data-theme="dark"] .ach{background:#16233a}
-.ach b{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--blue);
-  margin-bottom:7px;text-transform:uppercase}
-.ach ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}
-.ach li{position:relative;padding-left:14px;font-size:13.5px;font-weight:650;color:var(--ink)}
-.ach li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--blue)}
-.job-note{margin:12px 0 0;font-size:12px;color:var(--muted)}
+.plus::before{width:10px;height:1.5px}
+.plus::after{width:1.5px;height:10px}
+.rec.open .plus{background:var(--blue);border-color:var(--blue);transform:rotate(90deg)}
+.rec.open .plus::before,.rec.open .plus::after{background:#fff}
+.rec-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .46s cubic-bezier(.22,.72,.2,1)}
+.rec.open .rec-body{grid-template-rows:1fr}
+.rec-inner{overflow:hidden}
+.rec-pad{padding:2px 4px 28px}
+@media(min-width:880px){.rec-pad{padding-left:162px;padding-right:52px}}
+.rec-block{margin-bottom:18px}
+.rec-block h4{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;font-size:11.5px;font-weight:800;color:var(--blue);margin-bottom:7px}
+.rec-block h4 span{font-size:10.5px;font-weight:650;color:var(--muted);letter-spacing:.01em}
+.rec-block ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.rec-block li{position:relative;padding-left:13px;font-size:13px;line-height:1.7;color:var(--ink2)}
+.rec-block li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:1px;background:var(--line2)}
+.rec-mark{margin-top:12px;border-left:2px solid var(--blue);padding:2px 0 2px 14px}
+.rec-mark b{display:block;font-size:9.5px;font-weight:800;letter-spacing:.14em;color:var(--blue);margin-bottom:4px}
+.rec-mark ul{margin:0;padding:0;list-style:none;display:grid;gap:3px}
+.rec-mark li{font-size:12.5px;font-weight:650;line-height:1.65;color:var(--ink)}
+.rec-note{margin:10px 0 0;font-size:11.5px;color:var(--muted)}
 
-/* ---------- press ---------- */
-.press-grid{display:grid;gap:16px}
-@media(min-width:700px){.press-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1000px){.press-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.pcard{display:flex;flex-direction:column;text-align:left;background:var(--white);border:1px solid var(--line);
-  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;padding:0}
-.pcard:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 1px 2px #16243a0a,0 26px 44px -30px #16243a55}
-.pthumb{aspect-ratio:16/10;overflow:hidden;background:var(--paper2);border-bottom:1px solid var(--line)}
-.pthumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
-.pcard:hover .pthumb img{transform:scale(1.035)}
-.ptxt{padding:15px 17px 17px}
-.ptxt span{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
-.ptxt h3{font-size:14px;font-weight:750;line-height:1.5;margin-top:6px;letter-spacing:-.02em}
+/* field / press */
+.press-grid{display:grid;gap:14px}
+@media(min-width:640px){.press-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1020px){.press-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pcard{display:flex;flex-direction:column;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;
+  overflow:hidden;padding:0;box-shadow:0 1px 2px #16243a08;transition:transform .3s,box-shadow .3s,border-color .3s}
+.pcard:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:0 1px 2px #16243a0a,0 24px 40px -30px #16243a55}
+.pthumb{aspect-ratio:16/10;overflow:hidden;background:var(--paper3);border-bottom:1px solid var(--line)}
+.pthumb img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s;filter:saturate(.96)}
+.pcard:hover .pthumb img{transform:scale(1.03)}
+.ptxt{padding:13px 15px 15px}
+.ptxt span{font-size:9.5px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
+.ptxt h3{font-size:13.5px;font-weight:750;line-height:1.5;margin-top:5px;letter-spacing:-.02em}
 
-/* ---------- sub ---------- */
-.sub-sec{background:linear-gradient(180deg,#eef4fd 0%,#f6f9fe 100%);border-top:1px solid #dbe6f6}
-html[data-theme="dark"] .sub-sec{background:linear-gradient(180deg,#101b2c,#0e1726);border-top-color:#1d2b40}
-.sub-sec .sec-head p{max-width:52em}
-.tagline{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 26px}
-.chip{font-size:11.5px;font-weight:700;color:var(--ink2);background:#fff;border:1px solid var(--line2);
-  border-radius:999px;padding:5px 12px}
-html[data-theme="dark"] .chip{background:#16233a}
-.pgrid{display:grid;gap:14px}
-@media(min-width:680px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1000px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.pc{display:flex;flex-direction:column;text-align:left;background:#fff;border:1px solid #dbe6f6;
-  border-radius:16px;overflow:hidden;padding:0;box-shadow:0 1px 2px #16243a08,0 16px 34px -28px #16243a4d;
-  transition:transform .3s,box-shadow .3s,border-color .3s}
-html[data-theme="dark"] .pc{background:#16233a;border-color:#25374f}
-.pc:hover{transform:translateY(-4px);border-color:#b9cfee;box-shadow:0 1px 2px #16243a0a,0 24px 42px -30px #16243a66}
-.pc .cimg{aspect-ratio:16/9;background:#eef3fa;border-bottom:1px solid #e3ebf7;overflow:hidden}
-.pc .cimg img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
-.pc:hover .cimg img{transform:scale(1.03)}
-.pc .ctxt{padding:14px 16px 16px}
-.pc .cat{font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
-.pc h3{font-size:14.5px;font-weight:800;letter-spacing:-.025em;margin:5px 0 5px}
-.pc p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.6;display:-webkit-box;
-  -webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* tools */
+.tools-lead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin:0 0 24px;font-size:13.5px;color:var(--muted);line-height:1.75}
+.tools-lead b{color:var(--ink);font-weight:800}
+.tools-feat{display:grid;gap:12px}
+@media(min-width:700px){.tools-feat{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tcard{display:flex;flex-direction:column;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  padding:0;transition:transform .3s,box-shadow .3s,border-color .3s}
+.tcard:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:0 20px 36px -30px #16243a55}
+.tcard .timg{aspect-ratio:16/10;background:var(--paper3);border-bottom:1px solid var(--line);overflow:hidden}
+.tcard .timg img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.tcard:hover .timg img{transform:scale(1.03)}
+.tcard .ttxt{padding:12px 14px 14px}
+.tcard .cat{font-size:9px;font-weight:800;letter-spacing:.13em;color:var(--blue);text-transform:uppercase}
+.tcard h3{font-size:13.5px;font-weight:800;letter-spacing:-.025em;margin:4px 0 4px}
+.tcard p{margin:0;font-size:11.5px;line-height:1.6;color:var(--muted)}
+.tools-idx{margin-top:22px;border-top:1px solid var(--line2)}
+.tools-idx>p{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin:12px 0 2px}
+.tools-idx ul{list-style:none;margin:0;padding:0;display:grid}
+@media(min-width:760px){.tools-idx ul{grid-template-columns:1fr 1fr;column-gap:34px}}
+.tools-idx li{border-bottom:1px solid var(--line)}
+.tidx{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;padding:11px 2px;text-align:left}
+.tidx b{font-size:12.5px;font-weight:700;letter-spacing:-.015em;color:var(--ink2);transition:color .2s}
+.tidx small{font-size:10px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.tidx .arw{color:var(--line2);font-size:12px;transition:transform .2s,color .2s}
+.tidx:hover b{color:var(--blue)}
+.tidx:hover .arw{color:var(--blue);transform:translateX(3px)}
 
-/* ---------- contact ---------- */
-.contact{margin:0 0 8px;border-radius:26px;background:var(--navy);color:#eef4ff;padding:44px 30px 40px;
-  position:relative;overflow:hidden;box-shadow:0 40px 80px -50px #16243aaa}
-@media(min-width:820px){.contact{padding:64px 56px}}
-.contact::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-220px;border-radius:50%;
-  background:radial-gradient(circle,#2f6bd6 0%,#2f6bd600 65%);opacity:.55}
-.contact::after{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:72px 100%;
-  mask-image:linear-gradient(180deg,#0000,#0007)}
+/* contact */
+.contact{position:relative;overflow:hidden;background:var(--navy);color:#eef4ff;border-radius:14px;padding:38px 26px 34px;
+  box-shadow:0 40px 80px -54px #16243aaa}
+@media(min-width:820px){.contact{padding:58px 54px 52px}}
+.contact::before{content:"";position:absolute;width:520px;height:520px;right:-170px;top:-230px;border-radius:50%;
+  background:radial-gradient(circle,#2f6bd6 0%,#2f6bd600 66%);opacity:.5}
+.contact::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:76px 100%;
+  -webkit-mask-image:linear-gradient(180deg,#0000,#0006);mask-image:linear-gradient(180deg,#0000,#0006)}
 .contact>*{position:relative;z-index:1}
-.contact .sec-num{color:#8fb6ff}
-.contact .sec-num::after{background:linear-gradient(90deg,#ffffff33,transparent)}
-.contact h2{font-size:clamp(26px,5vw,42px);line-height:1.24;letter-spacing:-.045em;font-weight:850;margin:16px 0 14px}
+.contact .kicker{color:#9dc0ff}
+.contact .kicker::before{background:#9dc0ff}
+.contact h2{font-size:clamp(25px,4.6vw,40px);line-height:1.26;letter-spacing:-.045em;font-weight:800;margin:14px 0 12px}
 .contact h2 em{font-style:normal;color:#9dc0ff}
-.contact p{margin:0 0 26px;font-size:14px;color:#c3d3ec;max-width:38em;line-height:1.8}
-.clinks{display:flex;flex-wrap:wrap;gap:10px 26px;margin-bottom:26px}
-.clinks a,.clinks span{font-size:15px;font-weight:700;letter-spacing:-.01em;color:#eaf1fb;
-  border-bottom:1px solid #ffffff2e;padding-bottom:2px}
+.contact p{margin:0 0 22px;font-size:13.5px;color:#c3d3ec;max-width:38em;line-height:1.8}
+.clinks{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:22px}
+.clinks a,.clinks span{font-size:14.5px;font-weight:750;letter-spacing:-.01em;color:#eaf1fb;border-bottom:1px solid #ffffff2e;padding-bottom:2px}
 .clinks a:hover{color:#9dc0ff;border-color:#9dc0ff}
-.c-cta{display:flex;flex-wrap:wrap;gap:10px}
+.c-cta{display:flex;flex-wrap:wrap;gap:9px}
+.btn.on-navy{background:#fff;border-color:#fff;color:var(--navy)}
+.btn.line-navy{color:#eaf1fb;border-color:#ffffff3d;background:transparent}
+.btn.line-navy:hover{border-color:#9dc0ff;color:#9dc0ff}
 
-footer{padding:30px 0 calc(34px + env(safe-area-inset-bottom));font-size:11.5px;color:var(--muted)}
-.fw{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between}
-footer b{color:var(--ink)}
+footer{padding:28px 0 calc(30px + env(safe-area-inset-bottom));font-size:11px;color:var(--muted)}
+.fw{display:flex;flex-wrap:wrap;gap:7px 24px;justify-content:space-between}
+.fw b{color:var(--ink)}
+.fmeta{margin-top:10px;font-size:10.5px;color:#93a1b4;line-height:1.7}
 
-/* ---------- review bar ---------- */
-.review{background:#0f1c30;color:#d9e6f8;font-size:12px}
-.review-in{max-width:var(--max);margin:0 auto;padding:9px 22px;display:flex;flex-wrap:wrap;gap:8px 16px;
-  justify-content:space-between;align-items:center}
-@media(min-width:900px){.review-in{padding:9px 44px}}
-.review b{color:#9dc0ff}
-.review .acts{display:flex;gap:7px}
-.review .acts a{border:1px solid #ffffff2b;border-radius:999px;padding:5px 12px;font-weight:700;white-space:nowrap}
-.review .acts a:first-child{background:#1757ba;border-color:#1757ba;color:#fff}
+/* dialog */
+dialog{border:0;padding:0;border-radius:12px;background:#fff;color:var(--ink);width:min(920px,94vw);max-height:88dvh;
+  box-shadow:0 40px 120px #0b1a2f55}
+dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
+.dlg-top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;
+  background:#fff;border-bottom:1px solid var(--line);font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.dlg-top button{border:1px solid var(--line2);background:none;border-radius:999px;padding:4px 12px;font-size:11.5px}
+.dlg-body{padding:22px 20px 28px}
+.dlg-body .cat{font-size:9.5px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
+.dlg-body h2{font-size:21px;font-weight:800;letter-spacing:-.04em;margin:7px 0 9px;line-height:1.35}
+.dlg-body>p{margin:0 0 14px;font-size:13.5px;color:var(--ink2);line-height:1.75}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{font-size:10px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--blue-soft);color:var(--blue)}
+.case-grid{display:grid;gap:10px;margin:16px 0 18px}
+@media(min-width:720px){.case-grid{grid-template-columns:repeat(3,1fr)}}
+.case-grid>div{background:var(--paper2);border-radius:8px;padding:12px 14px}
+.case-grid h4{margin:0 0 5px;font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--blue)}
+.case-grid p{margin:0;font-size:12px;color:var(--ink2);line-height:1.65}
+.gal{display:grid;gap:10px}
+.gal img{width:100%;border-radius:8px;border:1px solid var(--line)}
 
-/* ---------- dialog ---------- */
-dialog{border:0;padding:0;border-radius:20px;background:var(--white);color:var(--ink);
-  width:min(940px,94vw);max-height:90dvh;box-shadow:0 40px 120px #0b1a2f55}
-dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(4px)}
-.dlg-top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;
-  padding:14px 22px;background:var(--white);border-bottom:1px solid var(--line);font-size:12px;font-weight:800;
-  letter-spacing:.06em;color:var(--muted)}
-.dlg-top button{border:1px solid var(--line2);background:none;border-radius:999px;padding:4px 12px;font-size:12px}
-.dlg-body{padding:24px 22px 30px}
-.dlg-body .cat{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--blue);text-transform:uppercase}
-.dlg-body h2{font-size:22px;font-weight:850;letter-spacing:-.035em;margin:8px 0 10px;line-height:1.35}
-.dlg-body>p{margin:0 0 16px;font-size:14px;color:var(--ink2);line-height:1.75}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:10.5px;font-weight:650;padding:4px 10px;border-radius:999px;
-  background:var(--blue-soft);color:var(--blue)}
-.case{display:grid;gap:12px;margin:20px 0 22px}
-@media(min-width:760px){.case{grid-template-columns:repeat(3,1fr)}}
-.case>div{background:var(--paper);border-radius:12px;padding:14px 16px}
-.case h4{margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--blue)}
-.case p{margin:0;font-size:12.5px;color:var(--ink2);line-height:1.65}
-.gal{display:grid;gap:12px}
-.gal img{width:100%;border-radius:12px;border:1px solid var(--line)}
-
-/* ---------- motion ---------- */
-.rv{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.no-js .rv{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none}}
+/* motion */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1!important;transform:none!important;transition:none}
+  .rec-body{transition:none}
+}
 
 @media print{
-  .nav,.review,.filters,.c-cta,.icon-btn,footer,.film,.plus,.sec-num::after{display:none!important}
-  body{background:#fff!important;color:#111!important;font-size:10.5pt}
-  .hero{background:#fff!important;padding:0 0 10pt}
-  .hero h1 .hl,.eyebrow{color:#0f428f!important}
-  .rv{opacity:1!important;transform:none!important}
-  .job-body{grid-template-rows:1fr!important}
-  .sec{padding:14pt 0!important;page-break-inside:auto}
-  .stat,.strength,.pcard,.pc,.proof,.contact{box-shadow:none!important}
-  .contact{background:#f4f7fc!important;color:#111!important}
-  .contact h2 em{color:#0f428f!important}
+  .nav,.hero-cta,.c-cta,.plus,#bar,footer .fw a{display:none!important}
+  body{background:#fff!important;color:#111!important;font-size:10pt}
+  .hero{background:#fff!important}
+  .hero h1 .hl,.kicker,.sec-no,.case-no{color:#0f428f!important}
+  .js .rv{opacity:1!important;transform:none!important}
+  .rec-body{grid-template-rows:1fr!important}
+  .sec{padding:14pt 0!important}
+  .film,.id-card,.pcard,.tcard,.contact{box-shadow:none!important}
+  .contact{background:#f4f7fc!important;color:#111!important;border:1px solid #ccc}
+  .contact h2 em,.contact p{color:#0f428f!important}
+  .contact .kicker{color:#0f428f!important}
   a{color:#111!important}
 }
 </style>
+<script>document.documentElement.className+=' js';</script>
 </head>
-<body class="no-js" id="top">
-<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
-<i id="bar"></i>
+<body id="top">
+<a class="skip" href="#record">본문으로 건너뛰기</a>
+<i id="bar" aria-hidden="true"></i>
+
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="#top"><i>SJ</i>서준혁</a>
-    <nav class="links" aria-label="섹션 이동"><a href="#stats">성과</a><a href="#about">소개</a><a href="#career">경력</a><a href="#press">보도</a><a href="#sub">서브 무기</a><a href="#contact">연락</a></nav>
-    <button class="icon-btn" id="theme" aria-label="화면 테마 전환">◑</button>
+    <a class="brand" href="#top"><i>SJ</i>서준혁<small>ARCHIVE</small></a>
+    <nav class="links" aria-label="기록 이동">
+      <a href="#record">성과</a><a href="#way">영업</a><a href="#career">경력</a><a href="#field">현장</a><a href="#tools">도구</a>
+    </nav>
+    <a class="nav-cta" href="#contact">연락</a>
   </div>
 </header>
 
-
-<section class="hero">
+<main>
+<section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-in">
     <div>
-      <p class="eyebrow rv">SALES · MANAGEMENT · OPERATION / 2015—NOW</p>
-      <h1><span class="line ">직접 팔고,</span><span class="line ">팀의 실적을 이끌어</span><span class="line hl">숫자로 증명했습니다.</span></h1>
-      <p class="lead rv">2019년 연간 목표 달성률 170%+로 전 지역 1위. 2024년에는 부진점 25곳 중 21곳을 평균 40% 반등시켰습니다. 약 20명 영업조직과 호남·제주 현장 키맨 50명을 관리했고, 지금은 연 35억 원 규모 국가교육사업 운영을 맡고 있습니다.</p>
-      <div class="hero-meta rv"><span>광주 · 호남권</span><span>KTcs 대리 · 파트장</span><span>경력 10년</span></div>
-      <div class="hero-cta rv">
-        <a class="btn primary" href="#stats">성과·경력 보기</a>
-        <a class="btn ghost" href="#career">경력기술서</a>
-        <a class="btn ghost" href="#contact">연락하기</a>
+      <p class="kicker">Sales all-round · Career archive</p>
+      <h1 id="hero-title"><span>현장에서 숫자를 만들고,</span><span>조직과 구조로</span><span class="hl">남겼습니다.</span></h1>
+      <p class="pos"><b>영업 올라운드</b><span>B2C · 채널영업 · B2B · B2G 영업 및 사업운영</span></p>
+      <p class="lead">현장 판매에서 시작해 채널 영업관리, B2B 가맹영업, B2G 사업운영까지 — 영업의 네 구간을 모두 맡았습니다. 유통사·통신·프랜차이즈·O2O 서비스·국가사업에서 남은 숫자와, 그 숫자가 나온 현장을 정리했습니다.</p>
+      <div class="axes" aria-label="영업 축과 산업">
+        <div class="axis"><span class="axis-k">영업 축</span><span class="axis-v"><b>B2C</b> 현장영업</span><span class="axis-v"><b>CHANNEL</b> 채널·영업관리</span><span class="axis-v"><b>B2B</b> 가맹·점포영업</span><span class="axis-v"><b>B2G</b> 사업운영</span></div>
+        <div class="axis"><span class="axis-k">산업</span><span class="axis-v">유통사</span><span class="axis-v">통신</span><span class="axis-v">프랜차이즈</span><span class="axis-v">O2O 서비스</span><span class="axis-v">국가사업</span></div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn primary" href="#record">성과 기록 보기</a>
+        <a class="btn ghost" href="#career">경력 기록</a>
       </div>
     </div>
-    <aside class="sum rv" aria-label="실적 요약">
-      <div class="sum-top"><span>실적 요약</span><b>2015 — NOW</b></div>
-      <div class="sum-hero"><b>170<span class="u">%+</span></b></div>
-      <p class="sum-cap">2019년 연간 목표 달성률 · <b style="color:var(--blue)">KTcs 전 지역 1위</b></p>
-      <svg class="spark" viewBox="0 0 212 64" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1757ba" stop-opacity=".22"/><stop offset="100%" stop-color="#1757ba" stop-opacity="0"/></linearGradient></defs><path d="M6,46 L46,41 L86,34 L126,26 L166,15 L206,6 L206,60 L6,60 Z" fill="url(#sg)"/><path d="M6,46 L46,41 L86,34 L126,26 L166,15 L206,6" fill="none" stroke="#1757ba" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="46" r="3" fill="#c6d8f3"/><circle cx="46" cy="41" r="3" fill="#c6d8f3"/><circle cx="86" cy="34" r="3" fill="#c6d8f3"/><circle cx="126" cy="26" r="3" fill="#c6d8f3"/><circle cx="166" cy="15" r="3" fill="#c6d8f3"/><circle cx="206" cy="6" r="4" fill="#1757ba"/></svg>
-      <div class="sum-rows"><div class="sum-row"><div><b>21 / 25</b><small>집중관리 부진점 실적 개선</small></div><em>평균 약 40% 반등</em></div><div class="sum-row"><div><b>약 20명</b><small>현장 영업조직 리딩</small></div><em>광주·전남 권역</em></div><div class="sum-row"><div><b>연 35억</b><small>B2G 국가교육사업</small></div><em>과기정통부 · 전북도청</em></div></div>
+
+    <aside class="id-card rv" aria-label="기록 표지">
+      <div class="id-top"><span>Record</span><span><b>2015.05 — NOW</b></span></div>
+      <p class="id-name">서준혁</p>
+      <p class="id-role">영업 올라운드 <span>Sales All-round</span></p>
+      <dl class="id-rows">
+        <div><dt>현재</dt><dd>KTcs 채널유통·고객서비스사업단<br><b>대리 · 파트장</b> · 전북AX교육센터</dd></div>
+        <div><dt>기간</dt><dd>2015.05 — 현재 · <b>10년 11개월</b></dd></div>
+        <div><dt>범위</dt><dd>B2C 현장 → 채널 영업관리 → B2B 가맹 → B2G 사업</dd></div>
+        <div><dt>지역</dt><dd>광주 · 호남 · 제주</dd></div>
+        <div><dt>강점</dt><dd>현장영업 · 20명·8명 조직 · 키맨 50명 · 35개 매장</dd></div>
+        <div><dt>근거</dt><dd>KPI · 매출 · 손익 · 조직 · 보도 기록</dd></div>
+      </dl>
     </aside>
+
+    <div class="ledger num" data-stagger="55">
+      <div class="led rv"><b><span data-to="170">170</span><span class="u">%+</span></b><p>2019 연간 KPI 달성률</p><small>KTcs 광주·전남 · 전 지역 1위</small></div>
+      <div class="led rv"><b><span data-to="21">21</span><span class="u"> / 25</span></b><p>집중관리 부진점 개선</p><small>2024.07—10 · 평균 +40%</small></div>
+      <div class="led rv"><b><span data-to="70">70</span><span class="u">%</span></b><p>프로모션 예산 절감</p><small>1,000만 → 300만 집행</small></div>
+      <div class="led rv"><b>20<span class="u"> · </span><span data-to="50">50</span><span class="u">명</span></b><p>영업조직 · 현장 키맨</p><small>광주·전남 / 호남·제주</small></div>
+      <div class="led rv"><b>6,500<span class="u"> / </span>7,800</b><p>직영점 2곳 월매출</p><small>노나다 · 만 원 단위 · 출점 총괄</small></div>
+    </div>
   </div>
 </section>
 
-<section class="sec" id="stats">
+<section class="core" aria-labelledby="core-title">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="sec-num">01 — 성과</div>
-      <h2>숫자로 남은 결과</h2>
-      <p>권역 실적, 조직, 매장, 사업비까지 — 맡은 자리에서 확인된 숫자만 적었습니다.</p>
+    <div class="core-head rv">
+      <p class="kicker">Core strength</p>
+      <h2 id="core-title">사람과 매장을 묶어 움직였습니다</h2>
+      <p>개인 실적만이 아니라, 현장에서 시작해 조직을 세우고 서로 다른 이해관계를 조율한 기록입니다.</p>
     </div>
-    <div class="stats" data-stagger="55"><div class="stat rv"><b><span data-to="170">59</span><span class="u">%+</span></b><em>2019년 연간 목표 달성률</em><small>KTcs · 전 지역 1위</small></div><div class="stat rv"><b><span data-to="21">7</span><span class="u"> / 25</span></b><em>집중관리 부진점 실적 개선</em><small>2024.07~10 · 호남·제주 대형유통</small></div><div class="stat rv"><b>약 <span data-to="40">14</span><span class="u">%</span></b><em>개선 점포 평균 판매실적 상승</em><small>방문·교육 우선순위 재설계</small></div><div class="stat rv"><b>약 <span data-to="20">7</span><span class="u">명</span></b><em>현장 영업조직 리딩</em><small>광주·전남 · KPI · 세일즈 교육 · 코칭</small></div><div class="stat rv"><b>약 <span data-to="50">18</span><span class="u">명</span></b><em>대형유통 현장 키맨 관리</em><small>삼성스토어·LG베스트샵·하이마트·전자랜드</small></div><div class="stat rv"><b>연 <span data-to="35">12</span><span class="u">억 원</span></b><em>B2G 국가교육사업 운영</em><small>과학기술정보통신부 · 전북도청</small></div></div>
-    <div class="proofs" data-stagger="60"><div class="proof rv"><b>프로모션 예산 1,000만 → 300만</b><span>70% 절감으로 목표 달성</span><small>비용을 더 쓰지 않고 구조와 우선순위를 바꿔 성과를 냈습니다. KTcs 파트장 재직 시절.</small></div><div class="proof rv"><b>직영점 2개 출점 · 월매출 6,500만 / 7,800만</b><span>상권분석부터 오픈 안정화까지</span><small>노나다 가맹본부 총괄팀장. 점포 개발·인테리어·인력·손익을 직접 책임졌습니다.</small></div><div class="proof rv"><b>쿠팡이츠 B2B 입사 초기 팀 최상위</b><span>상위 매출 프랜차이즈 입점·계약</span><small>콜드콜과 현장 방문으로 프랜차이즈 본부를 직접 뚫었습니다.</small></div></div>
+    <div class="core-grid" data-stagger="50">
+      <article class="core-item rv"><b>01</b><h3>현장영업에서 시작</h3><p>매장에서 고객을 직접 상대하며 영업을 익혔습니다. 상담·가입·사후 응대까지 직접 했습니다.</p><small>KTcs 현장영업 2016—17 · 벌크커피 점주 2020—23</small></article>
+      <article class="core-item rv"><b>02</b><h3>조직 리딩</h3><p>약 20명 현장 영업조직과 약 8명 B2G 교육영업 조직을 운영했습니다. 목표 배분·실적 점검·교육·코칭.</p><small>20명 (2017—19) · 8명 (2025—현재)</small></article>
+      <article class="core-item rv"><b>03</b><h3>이해관계 조율</h3><p>유통사 관계자·본사·가맹점주 사이에서 요구가 다를 때 실행 가능한 선을 찾았습니다.</p><small>유통사 현장 키맨 약 50명과 상시 소통</small></article>
+      <article class="core-item rv"><b>04</b><h3>다수 매장 관리</h3><p>대형유통 약 35개 매장과 전남 지역 다수 가맹점을 순회하며 실적과 운영을 점검했습니다.</p><small>35개 매장 · 전남 가맹점 순회 · 매장별 다른 처방</small></article>
+    </div>
   </div>
 </section>
-
-<section class="sec" id="about">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div class="sec-num">02 — 소개</div>
-      <h2>현장에서 시작해, 지금은 사업을 운영합니다</h2>
-      <p>직접 판 경험, 조직을 운영한 경험, 매장 손익을 본 경험이 지금의 업무 방식이 되었습니다.</p>
-    </div>
-    <div class="about-grid">
-      <div class="about-copy"><p class="rv">매장에서 직접 팔던 사원으로 시작해 광주·전남 20명 영업조직의 파트장이 되었습니다. 권역 KPI를 세우고 매장별 실적을 분석해 부진 매장을 직접 뛰어 개선했습니다.</p><p class="rv">이후 프랜차이즈 본부에서 직영점 2개를 열어 손익까지 봤고, 지금은 국가교육사업 운영과 B2G 영업을 직접 합니다. 현장을 알기에 필요한 도구는 직접 만들어 팀의 반복 업무를 줄입니다.</p></div>
-      <div class="strengths" data-stagger="45"><div class="strength rv"><i>01</i><div><b>현장 영업</b><span>하이마트·LG베스트샵 매장에서 KT 인터넷·모바일을 직접 판매했습니다. 가전 구매 고객 대상 통신상품 연계 판매까지 해봤습니다.</span></div></div><div class="strength rv"><i>02</i><div><b>권역 영업관리</b><span>권역 KPI 계획을 세우고 매장별 판매실적을 분석해 부진 매장 개선안을 실행했습니다. 25곳 중 21곳을 반등시켰습니다.</span></div></div><div class="strength rv"><i>03</i><div><b>조직 리딩</b><span>약 20명 현장 영업조직의 목표 배분·실적 점검·세일즈 교육·현장 코칭을 맡았고, B2G 교육영업 조직 8명도 운영했습니다.</span></div></div><div class="strength rv"><i>04</i><div><b>채널·대외 협업</b><span>삼성스토어·LG베스트샵·하이마트·전자랜드 관계자 약 50명과 판매 활성화를 조율하고, 기관 MOU·ESG·지역행사를 기획했습니다.</span></div></div><div class="strength rv"><i>05</i><div><b>매출·손익 운영</b><span>직영점 2개 출점과 손익, 벌크커피 창업·운영, 맘스터치 QSC 슈퍼바이저까지 매장 숫자를 직접 책임졌습니다.</span></div></div><div class="strength rv sub"><i>06</i><div><b>＋ 업무자동화 (서브)</b><span>영업 현장을 알기에 CRM·대시보드·기자재·기사 스크랩을 직접 만들어 팀의 반복 업무를 줄입니다.</span></div></div></div>
-    </div>
     <div class="film rv">
-      <div class="film-media"><video controls playsinline preload="none" poster="intro-new-poster.jpg"><source src="Seo_Junhyeok_Intro_New.mp4" type="video/mp4"></video></div>
-      <div class="film-body">
-        <span class="sec-num" style="font-size:10.5px">FILM</span>
-        <h3>32초 소개 영상</h3>
-        <p>판매 → 영업관리 → 조직 → 매출 → 사업 순서로, 확인된 숫자만 32초에 담았습니다.</p>
+      <div class="film-media">
+        <video controls playsinline preload="none" poster="intro-new-poster.jpg">
+          <source src="Seo_Junhyeok_Intro_New.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="film-copy">
+        <span class="kicker">Film · 32 sec</span>
+        <h3>32초 기록 영상</h3>
+        <p>판매 → 영업관리 → 조직 → 매출 → 사업 순서로, 확인된 숫자만 담았습니다.</p>
         <div class="film-meta"><span>1,280 × 720</span><span>32초</span><span>영업 성과 중심</span></div>
       </div>
     </div>
   </div>
-</section>
+</div>
 
-<section class="sec" id="career">
+<section class="sec" id="record" aria-labelledby="record-title">
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="sec-num">03 — 경력</div>
-      <h2>2015.05 — 현재</h2>
-      <p>회사를 누르면 담당업무와 성과가 펼쳐집니다. 창업·병행 운영은 구분해 표시했습니다.</p>
+      <div class="sec-no"><b>01</b>성과</div>
+      <div>
+        <h2 id="record-title">숫자가 나온 자리</h2>
+        <p>결과만 나열하지 않고, 어떤 현장에서 무엇을 바꿨는지 함께 적었습니다. 모든 수치는 재직 중 남은 기록에서 확인된 값입니다.</p>
+      </div>
     </div>
-    <div class="jobs"><article class="job rv now"><button class="job-head" aria-expanded="false" aria-controls="job0"><span class="job-period">2024.05 — 현재</span><span class="job-title"><b>KTcs</b><em>대리 · 파트장</em></span><span class="job-tags">영업관리 · B2G · 업무 개선</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job0"><div class="job-inner"><div class="job-pad"><p class="job-sum">대형유통 채널의 권역 실적을 관리하고, 국가교육사업 운영과 B2G 영업을 함께 수행합니다.</p><div class="duty"><h4>채널유통사업단 · 호남·제주 권역<span>2024.05~2025.05</span></h4><ul><li>삼성스토어, LG베스트샵, 하이마트, 전자랜드 등 대형유통 채널의 KT 인터넷·모바일 판매 운영 관리</li><li>권역 및 매장별 KPI·판매실적 분석, 부진 매장 개선안 수립 및 실행</li><li>현장 키맨 약 50명 대상 실적 점검, 세일즈 교육 및 현장 코칭</li><li>고객 응대·상품 설명 점검, 가전 구매 고객 대상 통신상품 크로스셀링 개선</li><li>판매 수준에 따른 방문·교육 우선순위 설정, 프로모션 기획·운영</li><li>대형유통사 관계자 협업, 매장별 요청사항 및 채널 운영 이슈 조율</li></ul><div class="ach"><b>주요 성과</b><ul><li>2024년 7~10월 집중관리 부진점 25개 중 21개 실적 개선</li><li>해당 점포 평균 판매실적 약 40% 상승</li></ul></div></div><div class="duty"><h4>고객서비스사업단 교육사업팀 · 전북AX교육센터<span>2025.05~현재</span></h4><ul><li>과학기술정보통신부·전북도청 주관 교육사업 운영 프로세스 관리 및 개선 (연간 사업비 약 35억 원)</li><li>B2G 교육 수요처 발굴, 기관 대상 직접 영업 및 교육 진행 협의</li><li>약 8명 규모 교육영업 조직 운영, 기관별 접촉·제안·후속 조치 및 교육 전환 관리</li><li>교육 홍보·마케팅 및 프로모션 기획·운영, 수주 제안 작업 및 결과보고 작업</li><li>교육·강사 일정 조율, 기자재 발주·관리 및 교육 현장 모니터링</li><li>교육기관·강사·내부 담당자 간 협업, 요청사항 및 현장 운영 이슈 조율</li></ul><div class="ach"><b>업무자동화 실행</b><ul><li>AI 도구, Google Apps Script, Google Workspace 기반 영업 CRM·실적 대시보드 기획·구축</li><li>영업 DB·파이프라인 구성, 접촉 이력·진행 단계·후속 일정 통합 관리</li><li>교육 신청·일정·기자재 관리 자동화, 반복 입력 및 정보 확인 업무 개선</li><li>네이버 API 기반 부서 언론보도 추출·스크랩 자동화, 새 기사 업데이트와 키워드 관리 웹앱 구축</li><li>담당자별 진행 상황 및 후속 조치 공유 체계 마련</li></ul></div></div></div></div></div></article><article class="job rv"><button class="job-head" aria-expanded="false" aria-controls="job1"><span class="job-period">2022.07 — 2023.09</span><span class="job-title"><b>노나다㈜(아우르다)</b><em>총괄팀장</em></span><span class="job-tags">출점 · 손익 · 매장 운영</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job1"><div class="job-inner"><div class="job-pad"><p class="job-sum">직영점 2개를 개설하고 오픈 준비부터 운영 안정화까지 총괄했습니다.</p><div class="duty"><h4>담당업무</h4><ul><li>직영점 2개 개설 및 운영 총괄, 출점 준비부터 오픈 이후 운영 안정화까지 관리</li><li>상권·후보 입지 분석, 점포 개발 및 입점 조건 협의</li><li>인테리어 진행 상황·매장 동선 점검, 오픈 일정 관리</li><li>레시피·매장 운영기준 수립, QSC 및 현장 운영 점검</li><li>직원 구인·면접·채용·교육, 근태 및 점포별 인력 운영 관리</li><li>점포별 매출·손익·원가 분석 및 자금 관리</li><li>발주·재고 관리, 물류·공급 조건 검토 및 단가 협상</li><li>거래처 발굴·선정, 거래조건 협의·계약 및 관계 관리</li><li>매장 마케팅·프로모션 운영, 점포별 운영 이슈 조율</li></ul><div class="ach"><b>주요 성과</b><ul><li>직영점 2개 오픈 및 운영 안정화</li><li>직영점별 월매출 약 6,500만 원, 7,800만 원 기록</li></ul></div></div></div></div></div></article><article class="job rv"><button class="job-head" aria-expanded="false" aria-controls="job2"><span class="job-period">2021.12 — 2022.06</span><span class="job-title"><b>Coupang</b><em>B2B Account Manager</em></span><span class="job-tags">파트너 발굴 · 입점 영업</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job2"><div class="job-inner"><div class="job-pad"><p class="job-sum">프랜차이즈 본부와 가맹점을 대상으로 신규 입점 영업을 했습니다.</p><div class="duty"><h4>담당업무</h4><ul><li>프랜차이즈 가맹본부·가맹점 대상 신규 파트너 발굴 및 입점 영업</li><li>콜드콜과 현장 방문을 통한 입점 제안 및 후속 영업</li><li>프랜차이즈 본부 대상 입점 협의 및 계약 진행 지원</li><li>점포별 입점 준비 상태 점검, 영업 파이프라인 및 후속 연락 일정 관리</li><li>가맹점별 필요 정보·요청사항 확인, 입점 지연 사유 점검 및 관련 부서 조율</li><li>입점 과정의 컴플레인·운영 이슈 대응 및 온보딩 지원</li></ul><div class="ach"><b>주요 성과</b><ul><li>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 실적 확보</li><li>입사 초기 팀 내 최상위 수준의 실적 기록</li></ul></div></div></div></div></div></article><article class="job rv"><button class="job-head" aria-expanded="false" aria-controls="job3"><span class="job-period">2020.10 — 2023.05</span><span class="job-title"><b>벌크커피 영광점</b><em>창업 · 운영</em></span><span class="job-tags">창업 · 점주 경험</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job3"><div class="job-inner"><div class="job-pad"><p class="job-sum">카페를 직접 창업해 매출·손익·인력·발주·QSC를 운영했습니다.</p><div class="duty"><h4>담당업무</h4><ul><li>상권·입지 조사, 카페 창업 및 매장 운영 전반 관리</li><li>매출·손익 분석, 운영비용 및 원가 점검</li><li>직원 구인·면접·채용·교육, 근무 일정 및 인력 운영 관리</li><li>식자재·소모품 발주, 재고·로스 관리</li><li>매장 QSC·위생·서비스 점검, 고객 응대 및 불편사항 처리</li><li>배달의민족, 요기요, 먹깨비, 위메프오 등 배달플랫폼 운영</li><li>플랫폼별 주문 흐름 확인, 메뉴 노출·프로모션·운영시간 조정</li><li>배달대행업체 소통, 주문 접수부터 기사 픽업까지 진행 상황 관리</li><li>매장 SNS 채널 운영 및 홍보</li></ul></div><p class="job-note">다른 회사 재직기간과 일부 병행 운영했습니다. 2023년 5월 매장을 양도했습니다.</p></div></div></div></article><article class="job rv"><button class="job-head" aria-expanded="false" aria-controls="job4"><span class="job-period">2020.01 — 2020.12</span><span class="job-title"><b>맘스터치 전남지사</b><em>주임 · 슈퍼바이저</em></span><span class="job-tags">가맹점 관리 · QSC</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job4"><div class="job-inner"><div class="job-pad"><p class="job-sum">전남 지역 가맹점을 순회하며 QSC와 운영 상태를 점검했습니다.</p><div class="duty"><h4>담당업무</h4><ul><li>전남 지역 가맹점 정기 순회, 점포별 운영 상태 점검</li><li>가맹점 매출 분석, 발주·물류 현황 확인 및 운영 지원</li><li>매장 QSC·위생 점검, 점주와 개선사항 협의</li><li>점포별 개선 항목 정리, 후속 방문을 통한 조치 이행 확인</li><li>신규 가맹점 오픈 준비 및 초기 운영 지원</li><li>매출 활성화 행사 운영 및 점포별 진행 상황 점검</li><li>점주·매장 직원 요청사항 확인, 운영 이슈 대응 및 조율</li><li>파트타이머 근무 관리 및 매장 인력 운영 상태 점검</li></ul></div></div></div></div></article><article class="job rv"><button class="job-head" aria-expanded="false" aria-controls="job5"><span class="job-period">2016.05 — 2019.12</span><span class="job-title"><b>KTcs</b><em>사원 · 파트장</em></span><span class="job-tags">현장 판매 · 영업조직 운영</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job5"><div class="job-inner"><div class="job-pad"><p class="job-sum">매장에서 직접 팔던 사원에서 광주·전남 20명 조직의 파트장이 되었습니다.</p><div class="duty"><h4>대형유통파트 현장영업 사원<span>2016.05~2017.05</span></h4><ul><li>하이마트·LG베스트샵 매장 내 KT 인터넷·모바일 상품 직접 판매</li><li>방문 고객 상담, 고객 이용 상황에 맞춘 상품 제안 및 신규 고객 유치</li><li>상품 가입 안내 및 판매 이후 고객 문의 응대</li><li>매장 관계자 협업, 가전 구매 고객 대상 통신상품 연계 영업</li></ul></div><div class="duty"><h4>광주·전남 권역 파트장<span>2017.05~2019.12</span></h4><ul><li>약 20명 규모 현장 영업조직 운영, 매장·담당자별 목표 배분 및 활동 관리</li><li>권역 KPI 계획 수립, 매장별 판매실적 점검 및 데이터 분석·보고</li><li>대형유통 채널의 KT 인터넷·모바일 판매관리</li><li>상권·고객층·판매실적 분석을 통한 부진 매장 개선안 수립 및 실행</li><li>판매사원 대상 상품·세일즈 교육, 현장 코칭 및 고객 응대 점검</li><li>매장별 프로모션 기획·운영, 참여 현황 및 판매성과 확인</li><li>대형유통사 관계자 협업, 현장 요청사항 및 판매 운영 이슈 조율</li></ul><div class="ach"><b>주요 성과</b><ul><li>2019년 연간 목표 달성률 170% 이상, 전 지역 1위 기록</li><li>관리 권역의 모바일·유선 절대 CAPA 목표를 중심으로 부가지표까지 종합 관리해 연간 KPI 초과 달성</li><li>프로모션 계획 예산 1,000만 원 중 300만 원 집행으로 목표 달성</li></ul></div></div></div></div></div></article><article class="job rv"><button class="job-head" aria-expanded="false" aria-controls="job6"><span class="job-period">2015.05 — 2016.05</span><span class="job-title"><b>애드온</b><em>사원</em></span><span class="job-tags">콘텐츠 · 마케팅 지원</span><span class="plus" aria-hidden="true"></span></button><div class="job-body" id="job6"><div class="job-inner"><div class="job-pad"><p class="job-sum">포털 블로그 콘텐츠와 SNS 마케팅 운영을 지원했습니다.</p><div class="duty"><h4>담당업무</h4><ul><li>포털 블로그 콘텐츠 등록 및 게시물 관리</li><li>바이럴 마케팅 운영 지원</li><li>SNS 마케팅 업무 및 게시물 관리 지원</li><li>게시물별 성과 확인 및 기초 보고</li></ul></div></div></div></div></article></div>
+
+    <div class="cases">
+      <article class="case rv">
+        <div class="case-meta">
+          <span class="case-no">CASE 01</span>
+          <span class="case-period">2024.07 — 10</span>
+          <span class="case-org">KTcs · 채널유통사업단<br>호남·제주 대형유통</span>
+        </div>
+        <div class="case-body">
+          <h3>부진한 매장 25곳을 다시 돌게 했습니다</h3>
+          <p>35개 매장과 현장 키맨 약 50명을 관리했습니다. 실적이 떨어진 매장은 수치만 독려하지 않고, 가전 상담 중 통신상품 제안이 빠지는 시점과 고객 응대·동선을 직접 확인했습니다. 매장별로 교육과 판촉 순서를 바꾸고, 후속 방문으로 실제 적용까지 확인했습니다.</p>
+          <p class="case-rec"><b>기록</b>25곳 중 21곳 실적 개선 · 평균 판매실적 +40% · 점포별 월 유선판매 +5~30건</p>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <div class="case-meta">
+          <span class="case-no">CASE 02</span>
+          <span class="case-period">2017.05 — 2019.12</span>
+          <span class="case-org">KTcs · 대형유통파트<br>광주·전남 권역 파트장</span>
+        </div>
+        <div class="case-body">
+          <h3>권역 목표를 170%로 끌어올렸습니다</h3>
+          <p>약 20명의 현장 영업조직을 운영했습니다. 매장별 상권과 고객층, 판매실적을 분석해 목표를 다시 나눴고, 부진 매장에는 세일즈 교육과 현장 코칭을 집중했습니다. 프로모션은 모든 매장에 같은 방식으로 쓰지 않고, 참여가 실제 판매로 이어지는 구조부터 만들었습니다.</p>
+          <p class="case-rec"><b>기록</b>2019년 연간 KPI 170%+ · 전 지역 1위 · 프로모션 예산 1,000만 원 중 300만 원 집행으로 목표 달성</p>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <div class="case-meta">
+          <span class="case-no">CASE 03</span>
+          <span class="case-period">2022.07 — 2023.09</span>
+          <span class="case-org">노나다㈜(아우르다) · 가맹본부<br>총괄팀장</span>
+        </div>
+        <div class="case-body">
+          <h3>직영점 두 곳을 열어 손익까지 세웠습니다</h3>
+          <p>상권·입지 분석부터 점포 개발, 인테리어, 채용·교육, 운영기준 수립까지 맡았습니다. 전체 공정의 약 40%는 분야별 기술자를 직접 섭외해 일정과 비용을 조율했고, 오픈 후에는 매출·원가·발주·재고를 보며 공급 단가를 협상했습니다.</p>
+          <p class="case-rec"><b>기록</b>직영점 2곳 개설·안정화 · 월매출 약 6,500만 원(+40%)·7,800만 원(+60%)</p>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <div class="case-meta">
+          <span class="case-no">CASE 04</span>
+          <span class="case-period">2021.12 — 2022.06</span>
+          <span class="case-org">쿠팡(쿠팡이츠) · B2B Sales<br>Account Manager</span>
+        </div>
+        <div class="case-body">
+          <h3>본부 계약이 멈춘 점포를 입점까지 끌고 갔습니다</h3>
+          <p>프랜차이즈 본부와 가맹점을 대상으로 신규 입점 영업을 했습니다. 본부 협의가 끝나도 점포마다 준비 상황이 달라 진행이 멈췄고, 그때마다 막힌 사유와 빠진 정보를 확인해 관련 부서와 조율했습니다. 전화와 현장 방문을 병행하며 점포별 다음 연락 시점을 관리했습니다.</p>
+          <p class="case-rec"><b>기록</b>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보 · 입사 초기 팀 내 최상위 실적</p>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <div class="case-meta">
+          <span class="case-no">CASE 05</span>
+          <span class="case-period">2025.05 — 현재</span>
+          <span class="case-org">KTcs · 고객서비스사업단<br>전북AX교육센터</span>
+        </div>
+        <div class="case-body">
+          <h3>기관에 직접 제안해 교육을 열었습니다</h3>
+          <p>과학기술정보통신부 주관 AI디지털배움터 사업을 운영하며, 지자체·공공기관·지역 교육 수요처를 직접 발굴해 제안했습니다. 약 8명의 교육영업 조직을 운영하며 기관별 목표 배분, 접촉, 제안, 후속 조치, 교육 전환까지 관리했습니다. 기관 MOU와 ESG, 지역축제 부스 기획, 언론보도 연계도 맡았습니다.</p>
+          <p class="case-rec"><b>기록</b>국가 교육사업 운영 · 약 8명 조직 운영 · 기관 MOU·ESG·축제 부스·보도 연계</p>
+        </div>
+      </article>
+
+      <article class="case rv">
+        <div class="case-meta">
+          <span class="case-no">CASE 06</span>
+          <span class="case-period">2020.01 — 2023.05</span>
+          <span class="case-org">맘스터치 전남지사 · 벌크커피 영광점<br>슈퍼바이저 · 점주</span>
+        </div>
+        <div class="case-body">
+          <h3>본사 기준과 점주 현실을 양쪽에서 봤습니다</h3>
+          <p>맘스터치에서는 전남 가맹점을 순회하며 QSC, 매출, 발주·물류, 신규점 오픈을 점검했습니다. 같은 시기 카페를 직접 창업해 매출·손익, 인력, 발주·재고, 배달플랫폼 4종과 배달대행까지 운영했습니다. 본사가 요구하는 기준과 매장에서 실제로 감당해야 하는 일을 함께 이해합니다.</p>
+          <p class="case-rec"><b>기록</b>전남 가맹점 정기 순회·개선 후속 확인 · 카페 창업·운영 후 2023.05 양도</p>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="sec" id="press">
+<section class="sec" id="way" aria-labelledby="way-title">
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="sec-num">04 — 보도</div>
-      <h2>기획이 보도로 이어진 사례</h2>
-      <p>ESG 사회공헌, 지역 행사, 기관 MOU, AI 교육사업 — 실제 언론보도 6건입니다.</p>
+      <div class="sec-no"><b>02</b>영업</div>
+      <div>
+        <h2 id="way-title">영업 올라운드 — 네 구간을 모두 맡았습니다</h2>
+        <p>B2C 현장영업에서 시작해 채널 영업관리, B2B 가맹영업, B2G 사업운영까지. 팔고 → 관리하고 → 열고 → 운영하는 전체 흐름을 유통사·통신·프랜차이즈·O2O 서비스·국가사업에서 직접 겪었습니다.</p>
+      </div>
     </div>
-    <div class="press-grid" data-stagger="45"><button class="pcard rv" data-press="0" aria-label="ESG 행사 참여 및 부스 기획 — 무주 기사 보기"><span class="pthumb"><img src="기업ESG추진2.JPG" alt="ESG 행사 참여 및 부스 기획 — 무주 기사 이미지" loading="lazy"></span><span class="ptxt"><span>Press</span><h3>ESG 행사 참여 및 부스 기획 — 무주</h3></span></button><button class="pcard rv" data-press="1" aria-label="ESG 행사 참여 및 부스 기획 — 순창 기사 보기"><span class="pthumb"><img src="기업ESG추진.JPG" alt="ESG 행사 참여 및 부스 기획 — 순창 기사 이미지" loading="lazy"></span><span class="ptxt"><span>Press</span><h3>ESG 행사 참여 및 부스 기획 — 순창</h3></span></button><button class="pcard rv" data-press="2" aria-label="중장년 대상 AI 체험 부스 연계 기사 보기"><span class="pthumb"><img src="행사 부스 참여기획.JPG" alt="중장년 대상 AI 체험 부스 연계 기사 이미지" loading="lazy"></span><span class="ptxt"><span>Press</span><h3>중장년 대상 AI 체험 부스 연계</h3></span></button><button class="pcard rv" data-press="3" aria-label="지역 축제 체험 부스 참여 기획 기사 보기"><span class="pthumb"><img src="축제 부스 참여기획.JPG" alt="지역 축제 체험 부스 참여 기획 기사 이미지" loading="lazy"></span><span class="ptxt"><span>Press</span><h3>지역 축제 체험 부스 참여 기획</h3></span></button><button class="pcard rv" data-press="4" aria-label="소상공인 AI 마케팅 교육 운영 기사 보기"><span class="pthumb"><img src="소상공인 교육기획.JPG" alt="소상공인 AI 마케팅 교육 운영 기사 이미지" loading="lazy"></span><span class="ptxt"><span>Press</span><h3>소상공인 AI 마케팅 교육 운영</h3></span></button><button class="pcard rv" data-press="5" aria-label="기관 업무협약 연계 AI 교육 확대 기사 보기"><span class="pthumb"><img src="기업MOU기획.JPG" alt="기관 업무협약 연계 AI 교육 확대 기사 이미지" loading="lazy"></span><span class="ptxt"><span>Press</span><h3>기관 업무협약 연계 AI 교육 확대</h3></span></button></div>
+    <div class="chips rv" aria-label="역량 키워드">
+      <span>B2C 현장영업</span><span>채널영업</span><span>영업관리</span><span>B2B 영업</span><span>가맹·점포관리</span><span>B2G 영업</span><span>사업운영</span><span>조직 리딩</span><span>KPI·실적관리</span><span>출점·손익</span><span>거래처 협상</span><span>이해관계 조율</span><span>다수 매장 관리</span><span>데이터·자동화</span>
+    </div>
+    <div class="doms" data-stagger="55">
+      <article class="dom rv">
+        <div class="dom-top"><span class="dom-code">B2C</span><span class="dom-tag">현장영업</span></div>
+        <h3>매장에서 고객을 직접 상대했습니다</h3>
+        <p>하이마트·LG베스트샵에서 KT 인터넷·모바일을 직접 판매하고, 가전 구매 고객에게 통신상품을 연계 제안했습니다. 카페 점주로 매출·손익과 배달 운영까지 직접 맡아 고객이 결제하는 순간을 양쪽에서 봤습니다.</p>
+        <p class="dom-rec"><b>현장</b>KTcs 대형유통 현장영업(2016—17) · 벌크커피 영광점 창업·운영(2020—23)</p>
+      </article>
+      <article class="dom rv">
+        <div class="dom-top"><span class="dom-code">CHANNEL</span><span class="dom-tag">채널영업 · 영업관리</span></div>
+        <h3>여러 매장의 실적을 관리했습니다</h3>
+        <p>삼성스토어·LG베스트샵·하이마트·전자랜드 약 35개 매장, 현장 키맨 약 50명, 그리고 약 20명의 영업조직을 관리했습니다. 유통사 관계자와 본사, 매장 담당자 사이에서 목표·교육·프로모션을 조율했습니다.</p>
+        <p class="dom-rec"><b>기록</b>2019 KPI 170%+ 전 지역 1위 · 2024 부진점 25곳 중 21곳 개선(평균 +40%)</p>
+      </article>
+      <article class="dom rv">
+        <div class="dom-top"><span class="dom-code">B2B</span><span class="dom-tag">영업 · 가맹 · 점포관리</span></div>
+        <h3>본부와 점포를 직접 열고 움직였습니다</h3>
+        <p>쿠팡이츠에서 프랜차이즈 본부와 가맹점에 입점을 제안하고 계약 이후까지 관리했습니다. 맘스터치에서는 전남 지역 다수 가맹점을 순회했고, 노나다에서는 직영점 2곳을 열어 거래처 단가와 손익을 직접 협상했습니다.</p>
+        <p class="dom-rec"><b>기록</b>쿠팡이츠 입사 초기 팀 내 최상위 · 직영점 2곳 월매출 6,500만·7,800만</p>
+      </article>
+      <article class="dom rv">
+        <div class="dom-top"><span class="dom-code">B2G</span><span class="dom-tag">영업 · 사업운영</span></div>
+        <h3>기관을 찾아가 사업을 열었습니다</h3>
+        <p>과학기술정보통신부 주관 AI디지털배움터 사업을 운영하며 지자체·공공기관을 직접 발굴해 제안했습니다. 기관 MOU, ESG, 지역축제 부스, 예산과 약 8명 조직까지 사업 단위로 관리했습니다.</p>
+        <p class="dom-rec"><b>기록</b>전북AX교육센터 · 기관 발굴·제안·MOU·보도 연계 · 약 8명 조직 운영</p>
+      </article>
+    </div>
+    <div class="inds-block rv">
+      <p class="inds-k">경험한 산업 <b>5</b></p>
+      <div class="inds">
+        <div><b>유통사</b><span>삼성스토어 · LG베스트샵 · 하이마트 · 전자랜드 약 35개 매장</span></div>
+        <div><b>통신</b><span>KT 인터넷·모바일 현장 판매 → 채널 영업관리</span></div>
+        <div><b>프랜차이즈</b><span>쿠팡이츠 본부 입점 · 맘스터치 SV · 노나다 본부·직영점</span></div>
+        <div><b>O2O 서비스</b><span>쿠팡이츠 B2B AM · 배달앱 4종·배달대행 운영</span></div>
+        <div><b>국가사업</b><span>과기정통부 AI디지털배움터 · 기관 MOU·예산·8명 조직</span></div>
+      </div>
+    </div>
+    <div class="method rv">
+      <div><b>01</b><p><strong>현장에서 원인</strong>을 봅니다 — 응대·설명·동선부터 확인</p></div>
+      <div><b>02</b><p><strong>우선순위를 다시 나눕니다</strong> — 상권·고객층·달성 가능성 기준</p></div>
+      <div><b>03</b><p><strong>후속 방문으로 확인합니다</strong> — 조치가 실제로 쓰이는지</p></div>
+    </div>
   </div>
 </section>
 
-<section class="sec sub-sec" id="sub">
+<section class="sec" id="career" aria-labelledby="career-title">
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="sec-num">05 — ＋서브 무기</div>
-      <h2>영업을 알기에, 도구까지 만듭니다</h2>
-      <p>본업은 영업과 영업관리입니다. 현장에서 겪은 병목 — 실적 취합, 기자재 대여·반납, 강사 일정·수당, 기사 스크랩 — 을 CRM·대시보드·자동화로 직접 만들어 팀 시간을 아꼈습니다.</p>
+      <div class="sec-no"><b>03</b>경력</div>
+      <div>
+        <h2 id="career-title">2015.05 — 현재, 10년 11개월</h2>
+        <p>현장 판매 → 파트장 → 가맹점 SV → 창업 → O2O 입점 영업 → 가맹본부 → 대형유통 영업관리 → B2G 사업 운영. 각 기록을 누르면 맡은 일과 남긴 기록이 펼쳐집니다.</p>
+      </div>
     </div>
-    <div class="tagline rv"><span class="chip">영업 CRM</span><span class="chip">실적 대시보드</span><span class="chip">교육 운영 허브</span><span class="chip">기자재 대여 관리</span><span class="chip">강사 일정·수당</span><span class="chip">기사 스크랩</span><span class="chip">정보 후보 검출</span><span class="chip">프로모션 운영</span></div>
-    <div class="pgrid" data-stagger="40"><button class="pc rv" data-project="0" aria-label="교육사업 통합 운영 허브 상세 보기"><span class="cimg"><img src="project-c95bb54fd450.png" alt="교육사업 통합 운영 허브 화면" loading="lazy"></span><span class="ctxt"><span class="cat">운영관리</span><h3>교육사업 통합 운영 허브</h3><p>영업등록, 교육 신청, 팀 일정, 기자재와 프로모션 등 나누어진 업무의 진입점을 한 화면에 모았습니다.</p></span></button><button class="pc rv" data-project="1" aria-label="영업 CRM과 파이프라인 상세 보기"><span class="cimg"><img src="project-1398c2f11d0b.png" alt="영업 CRM과 파이프라인 화면" loading="lazy"></span><span class="ctxt"><span class="cat">영업관리</span><h3>영업 CRM과 파이프라인</h3><p>기관 발굴부터 접촉 이력, 진행 단계와 다음 연락일까지 연결한 영업 관리 도구입니다.</p></span></button><button class="pc rv" data-project="2" aria-label="기자재 대여·반납 관리 상세 보기"><span class="cimg"><img src="project-ee29dd323f8b.png" alt="기자재 대여·반납 관리 화면" loading="lazy"></span><span class="ctxt"><span class="cat">운영관리</span><h3>기자재 대여·반납 관리</h3><p>신청과 승인, 대여·반납, 재고 상태를 확인하는 기자재 관리 시스템입니다.</p></span></button><button class="pc rv" data-project="3" aria-label="강사 스케줄과 교육수당 관리 상세 보기"><span class="cimg"><img src="project-8e5e7f11e793.png" alt="강사 스케줄과 교육수당 관리 화면" loading="lazy"></span><span class="ctxt"><span class="cat">운영관리</span><h3>강사 스케줄과 교육수당 관리</h3><p>교육 계획 입력과 월별 일정, 교육시간·수당 관리 화면을 구성했습니다.</p></span></button><button class="pc rv" data-project="4" aria-label="교육 운영 실적 대시보드 상세 보기"><span class="cimg"><img src="project-dashboard-kpi.png" alt="교육 운영 실적 대시보드 화면" loading="lazy"></span><span class="ctxt"><span class="cat">데이터·분석</span><h3>교육 운영 실적 대시보드</h3><p>기간·지역별 교육 현황과 목표 대비 진행 상황을 시각화했습니다.</p></span></button><button class="pc rv" data-project="5" aria-label="프로모션 운영 포털 상세 보기"><span class="cimg"><img src="project-8c9f907a83f2.png" alt="프로모션 운영 포털 화면" loading="lazy"></span><span class="ctxt"><span class="cat">운영관리</span><h3>프로모션 운영 포털</h3><p>강사 참여와 운영자 확인을 연결하고 프로모션·게시판·공지 화면을 통합했습니다.</p></span></button><button class="pc rv" data-project="6" aria-label="축제·행사 운영 정보 공유 상세 보기"><span class="cimg"><img src="project-d3ca90fdfe51.png" alt="축제·행사 운영 정보 공유 화면" loading="lazy"></span><span class="ctxt"><span class="cat">운영관리</span><h3>축제·행사 운영 정보 공유</h3><p>지역 행사 일정과 장소, 준비 상태를 팀이 함께 확인하는 화면입니다.</p></span></button><button class="pc rv" data-project="7" aria-label="Windows 개인정보 후보 검출 도구 상세 보기"><span class="cimg"><img src="project-6a9b838bdd51.png" alt="Windows 개인정보 후보 검출 도구 화면" loading="lazy"></span><span class="ctxt"><span class="cat">업무자동화</span><h3>Windows 개인정보 후보 검출 도구</h3><p>문서 내 개인정보 후보를 확인하고 선택 파일을 정리하는 사내 업무 도구입니다.</p></span></button><button class="pc rv" data-project="8" aria-label="부서 언론보도 자동 스크랩 상세 보기"><span class="cimg"><img src="project-news-scrap.png" alt="부서 언론보도 자동 스크랩 화면" loading="lazy"></span><span class="ctxt"><span class="cat">업무자동화</span><h3>부서 언론보도 자동 스크랩</h3><p>네이버 API로 기사를 가져와 운영 부서가 언급된 보도를 추리고, 스크랩 내역을 정리하는 도구입니다.</p></span></button></div>
+
+    <div class="recs" data-stagger="35">
+      <article class="rec open now rv">
+        <button class="rec-head" aria-expanded="true" aria-controls="rec-01">
+          <span class="rec-period">2024.05 — 현재</span>
+          <span class="rec-title"><b>KTcs</b><em>대리 · 파트장</em><small>채널유통사업단 → 고객서비스사업단 전북AX교육센터</small></span>
+          <span class="rec-tags">채널영업 · 영업관리 · B2G</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-01"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일 <span>2024.05 — 2025.05 · 호남·제주 권역</span></h4>
+            <ul>
+              <li>삼성스토어·LG베스트샵·하이마트·전자랜드 등 약 35개 매장의 KT 인터넷·모바일 판매 관리</li>
+              <li>권역·매장별 KPI와 판매실적 분석, 부진 매장 개선안 수립·실행</li>
+              <li>현장 키맨 약 50명 실적 점검, 세일즈 교육과 현장 코칭</li>
+              <li>가전 구매 고객 대상 통신상품 연계 판매 점검, 프로모션 기획·운영</li>
+              <li>대형유통사 관계자 협업, 매장 요청사항과 채널 운영 이슈 조율</li>
+            </ul>
+          </div>
+          <div class="rec-block">
+            <h4>맡은 일 <span>2025.05 — 현재 · 전북AX교육센터</span></h4>
+            <ul>
+              <li>과학기술정보통신부 주관 AI디지털배움터 교육사업 운영</li>
+              <li>지자체·공공기관 대상 B2G 교육 수요처 발굴과 직접 제안</li>
+              <li>약 8명 교육영업 조직 운영, 기관별 접촉·제안·후속 조치·교육 전환 관리</li>
+              <li>교육 홍보·마케팅, 강사 일정 조율, 기자재 발주·관리, 현장 모니터링</li>
+              <li>기관 MOU·ESG·지역축제 부스 기획과 언론보도 연계</li>
+            </ul>
+          </div>
+          <div class="rec-mark"><b>남긴 기록</b><ul>
+            <li>부진점 25개 중 21개 실적 개선, 해당 점포 평균 판매실적 약 40% 상승</li>
+            <li>국가 교육사업 운영 — 연간 사업비 약 35억 원 규모, 약 8명 조직과 기관 영업 전반 관리</li>
+          </ul></div>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-02">
+          <span class="rec-period">2022.07 — 2023.09</span>
+          <span class="rec-title"><b>노나다㈜(아우르다)</b><em>총괄팀장</em><small>주류 프랜차이즈 가맹본부 · 직영점 총괄</small></span>
+          <span class="rec-tags">B2B 가맹 · 출점 · 손익</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-02"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>직영점 2곳 개설·운영 총괄 — 상권·입지 분석, 점포 개발, 입점 조건 협의</li>
+              <li>인테리어 공정 점검과 오픈 일정 관리, 공정별 기술자 약 40% 직접 섭외</li>
+              <li>직원 구인·면접·채용·교육, 근태와 점포별 인력 운영</li>
+              <li>레시피·운영기준 수립, QSC 점검, 매장 마케팅·프로모션</li>
+              <li>매출·손익·원가·자금 관리, 발주·재고, 물류·공급 단가 협상</li>
+            </ul>
+          </div>
+          <div class="rec-mark"><b>남긴 기록</b><ul>
+            <li>직영점 2곳 오픈·안정화 — 월매출 약 6,500만 원(40% 성장), 7,800만 원(60% 성장)</li>
+            <li>매출·손익 분석을 근거로 물류·공급 단가 협상 진행</li>
+          </ul></div>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-03">
+          <span class="rec-period">2021.12 — 2022.06</span>
+          <span class="rec-title"><b>쿠팡(쿠팡이츠)</b><em>B2B Account Manager</em><small>O2O 플랫폼 · 프랜차이즈 입점 영업</small></span>
+          <span class="rec-tags">B2B 입점영업 · 가맹</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-03"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>프랜차이즈 가맹본부·가맹점 대상 신규 파트너 발굴과 입점 제안</li>
+              <li>콜드콜·현장 방문 병행, 본부 협의와 계약 진행 지원</li>
+              <li>점포별 준비 상태와 입점 지연 사유 확인, 관련 부서 조율</li>
+              <li>영업 파이프라인과 후속 연락 일정 관리, 온보딩·컴플레인 대응</li>
+            </ul>
+          </div>
+          <div class="rec-mark"><b>남긴 기록</b><ul>
+            <li>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보, 입사 초기 팀 내 최상위 실적</li>
+          </ul></div>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-04">
+          <span class="rec-period">2020.10 — 2023.05</span>
+          <span class="rec-title"><b>벌크커피 영광점</b><em>창업 · 운영</em><small>프랜차이즈 카페 · 점주</small></span>
+          <span class="rec-tags">B2C 점주 · 매장운영</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-04"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>상권·입지 조사, 카페 창업과 매장 운영 전반</li>
+              <li>매출·손익·원가, 직원 채용·교육·근무 관리</li>
+              <li>식자재·소모품 발주, 재고·로스 관리, QSC·위생 점검</li>
+              <li>배달의민족·요기요·먹깨비·위메프오 운영, 메뉴 노출·프로모션·운영시간 조정</li>
+              <li>배달대행업체 소통, 주문 접수부터 기사 픽업까지 관리</li>
+              <li>매장 SNS 채널 운영</li>
+            </ul>
+          </div>
+          <p class="rec-note">다른 회사 재직기간과 일부 병행 운영했습니다. 2023년 5월 매장을 양도했습니다.</p>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-05">
+          <span class="rec-period">2020.01 — 2020.12</span>
+          <span class="rec-title"><b>맘스터치 전남지사</b><em>주임 · 슈퍼바이저</em><small>관리부 · 가맹점 운영관리</small></span>
+          <span class="rec-tags">가맹점 관리(SV) · QSC</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-05"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>전남 지역 가맹점 정기 순회, 매출·발주·물류 현황 점검</li>
+              <li>QSC·위생·서비스 점검, 점주와 개선 항목 협의</li>
+              <li>점포별 개선 항목 정리, 후속 방문으로 조치 이행 확인</li>
+              <li>신규 가맹점 오픈 준비·초기 운영 지원, 매출 활성화 행사</li>
+              <li>점주·매장 직원 요청사항 대응, 파트타이머 근무 관리</li>
+            </ul>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-06">
+          <span class="rec-period">2016.05 — 2019.12</span>
+          <span class="rec-title"><b>KTcs</b><em>사원 · 파트장</em><small>마케팅부 대형유통파트 · 광주·전남</small></span>
+          <span class="rec-tags">B2C 현장 → 채널 영업관리</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-06"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일 <span>2016.05 — 2017.05 · 현장 영업</span></h4>
+            <ul>
+              <li>하이마트·LG베스트샵 매장에서 KT 인터넷·모바일 상품 직접 판매</li>
+              <li>방문 고객 상담, 신규 고객 유치, 가입 안내와 사후 응대</li>
+              <li>매장 관계자 협업, 가전 구매 고객 대상 통신상품 연계 영업</li>
+            </ul>
+          </div>
+          <div class="rec-block">
+            <h4>맡은 일 <span>2017.05 — 2019.12 · 파트장</span></h4>
+            <ul>
+              <li>약 20명 규모 현장 영업조직 운영, 매장·담당자별 목표 배분</li>
+              <li>권역 KPI 계획 수립, 판매실적 점검·데이터 분석·보고</li>
+              <li>상권·고객층 분석을 통한 부진 매장 개선안 수립·실행</li>
+              <li>세일즈 교육·현장 코칭, 매장별 프로모션 기획·운영</li>
+              <li>대형유통사 관계자 협업, 판매 운영 이슈 조율</li>
+            </ul>
+          </div>
+          <div class="rec-mark"><b>남긴 기록</b><ul>
+            <li>2019년 연간 목표 달성률 170% 이상, 전 지역 1위</li>
+            <li>프로모션 계획 예산 1,000만 원 중 300만 원 집행으로 목표 달성</li>
+          </ul></div>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-07">
+          <span class="rec-period">2015.05 — 2016.05</span>
+          <span class="rec-title"><b>애드온</b><em>사원</em><small>N사 바이럴마케팅팀</small></span>
+          <span class="rec-tags">콘텐츠 · 마케팅 지원</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-07"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>포털 블로그 콘텐츠 등록·게시물 관리</li>
+              <li>바이럴 마케팅 운영 지원, SNS 마케팅 업무 지원</li>
+              <li>게시물별 성과 확인과 기초 보고</li>
+            </ul>
+          </div>
+        </div></div></div>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="sec" id="contact">
+<section class="sec tint" id="field" aria-labelledby="field-title">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-no"><b>04</b>현장</div>
+      <div>
+        <h2 id="field-title">기획이 현장과 보도로 남은 기록</h2>
+        <p>ESG 사회공헌, 지역 축제, 기관 MOU, 소상공인 교육 — 직접 기획하고 부스를 세운 자리들이 지역 언론에 남았습니다.</p>
+      </div>
+    </div>
+    <div class="press-grid" data-stagger="45">
+      <button class="pcard rv" data-press="0" aria-label="ESG 행사 참여 및 부스 기획 — 무주 기사 보기">
+        <span class="pthumb"><img src="기업ESG추진2.JPG" alt="ESG 행사 참여 및 부스 기획 — 무주 기사 이미지" loading="lazy"></span>
+        <span class="ptxt"><span>ESG · 지역행사</span><h3>ESG 행사 참여 및 부스 기획 — 무주</h3></span>
+      </button>
+      <button class="pcard rv" data-press="1" aria-label="ESG 행사 참여 및 부스 기획 — 순창 기사 보기">
+        <span class="pthumb"><img src="기업ESG추진.JPG" alt="ESG 행사 참여 및 부스 기획 — 순창 기사 이미지" loading="lazy"></span>
+        <span class="ptxt"><span>ESG · 지역행사</span><h3>ESG 행사 참여 및 부스 기획 — 순창</h3></span>
+      </button>
+      <button class="pcard rv" data-press="2" aria-label="중장년 대상 AI 체험 부스 연계 기사 보기">
+        <span class="pthumb"><img src="행사 부스 참여기획.JPG" alt="중장년 대상 AI 체험 부스 연계 기사 이미지" loading="lazy"></span>
+        <span class="ptxt"><span>지역행사</span><h3>중장년 대상 AI 체험 부스 연계</h3></span>
+      </button>
+      <button class="pcard rv" data-press="3" aria-label="지역 축제 체험 부스 참여 기획 기사 보기">
+        <span class="pthumb"><img src="축제 부스 참여기획.JPG" alt="지역 축제 체험 부스 참여 기획 기사 이미지" loading="lazy"></span>
+        <span class="ptxt"><span>지역축제</span><h3>지역 축제 체험 부스 참여 기획</h3></span>
+      </button>
+      <button class="pcard rv" data-press="4" aria-label="소상공인 AI 마케팅 교육 운영 기사 보기">
+        <span class="pthumb"><img src="소상공인 교육기획.JPG" alt="소상공인 AI 마케팅 교육 운영 기사 이미지" loading="lazy"></span>
+        <span class="ptxt"><span>교육</span><h3>소상공인 AI 마케팅 교육 운영</h3></span>
+      </button>
+      <button class="pcard rv" data-press="5" aria-label="기관 업무협약 연계 AI 교육 확대 기사 보기">
+        <span class="pthumb"><img src="기업MOU기획.JPG" alt="기관 업무협약 연계 AI 교육 확대 기사 이미지" loading="lazy"></span>
+        <span class="ptxt"><span>MOU</span><h3>기관 업무협약 연계 AI 교육 확대</h3></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tools" aria-labelledby="tools-title">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-no"><b>05</b>도구</div>
+      <div>
+        <h2 id="tools-title">영업을 하면서 만든 도구</h2>
+        <p>본업은 영업입니다. 현장에서 반복되던 확인·취합 업무를 줄이려고, 필요한 화면만 직접 기획하고 만들었습니다.</p>
+      </div>
+    </div>
+    <p class="tools-lead rv"><b>작게 만든 이유</b> 실적 취합, 기자재 대여·반납, 강사 일정, 기사 스크랩이 여러 곳에 흩어져 있으면 현장을 볼 시간이 줄어듭니다.</p>
+    <div class="tools-feat" data-stagger="45">
+      <button class="tcard rv" data-project="1" aria-label="영업 CRM과 파이프라인 상세 보기">
+        <span class="timg"><img src="project-1398c2f11d0b.png" alt="영업 CRM과 파이프라인 화면" loading="lazy"></span>
+        <span class="ttxt"><span class="cat">영업관리</span><h3>영업 CRM과 파이프라인</h3><p>기관 발굴부터 접촉 이력, 진행 단계, 다음 연락일까지 연결했습니다.</p></span>
+      </button>
+      <button class="tcard rv" data-project="4" aria-label="교육 운영 실적 대시보드 상세 보기">
+        <span class="timg"><img src="project-dashboard-kpi.png" alt="교육 운영 실적 대시보드 화면" loading="lazy"></span>
+        <span class="ttxt"><span class="cat">데이터</span><h3>교육 운영 실적 대시보드</h3><p>기간·지역별 교육 현황과 목표 대비 진행 상황을 한 화면에 모았습니다.</p></span>
+      </button>
+      <button class="tcard rv" data-project="0" aria-label="교육사업 통합 운영 허브 상세 보기">
+        <span class="timg"><img src="project-c95bb54fd450.png" alt="교육사업 통합 운영 허브 화면" loading="lazy"></span>
+        <span class="ttxt"><span class="cat">운영</span><h3>교육사업 통합 운영 허브</h3><p>영업등록·교육 신청·팀 일정·기자재의 진입점을 한 화면에 모았습니다.</p></span>
+      </button>
+    </div>
+    <div class="tools-idx rv">
+      <p>그 외 만든 화면</p>
+      <ul>
+        <li><button class="tidx" data-project="2"><b>기자재 대여·반납 관리</b><small>운영관리</small><span class="arw" aria-hidden="true">→</span></button></li>
+        <li><button class="tidx" data-project="3"><b>강사 스케줄과 교육수당 관리</b><small>운영관리</small><span class="arw" aria-hidden="true">→</span></button></li>
+        <li><button class="tidx" data-project="5"><b>프로모션 운영 포털</b><small>운영관리</small><span class="arw" aria-hidden="true">→</span></button></li>
+        <li><button class="tidx" data-project="6"><b>축제·행사 운영 정보 공유</b><small>현장운영</small><span class="arw" aria-hidden="true">→</span></button></li>
+        <li><button class="tidx" data-project="7"><b>Windows 개인정보 후보 검출</b><small>업무자동화</small><span class="arw" aria-hidden="true">→</span></button></li>
+        <li><button class="tidx" data-project="8"><b>부서 언론보도 자동 스크랩</b><small>업무자동화</small><span class="arw" aria-hidden="true">→</span></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="contact-title">
   <div class="wrap">
     <div class="contact rv">
-      <div class="sec-num">06 — CONTACT</div>
-      <h2>맡으면,<br><em>숫자로 답합니다.</em></h2>
-      <p>채용·협업 제안은 아래로 연락 주세요. 이력서와 포트폴리오 PDF도 바로 보내드립니다.</p>
-      <div class="clinks"><a href="mailto:kjgaoncompany@naver.com">kjgaoncompany@naver.com</a><a href="tel:+821021710695">010-2171-0695</a><span>junhyeok.site</span></div>
-      <div class="c-cta"><a class="btn on-navy" href="mailto:kjgaoncompany@naver.com">이메일 보내기</a><a class="btn line-navy" href="tel:+821021710695">전화하기</a><button class="btn line-navy" id="copy-mail" data-mail="kjgaoncompany@naver.com">이메일 복사</button></div>
+      <span class="kicker">Contact</span>
+      <h2 id="contact-title">기록으로 보여드렸습니다.<br><em>이야기는 직접 하겠습니다.</em></h2>
+      <p>현장·사업 협업, 자료 요청은 아래로 연락 주세요.</p>
+      <div class="clinks">
+        <a href="mailto:kjgaoncompany@naver.com">kjgaoncompany@naver.com</a>
+        <a href="tel:+821021710695">010-2171-0695</a>
+        <span>junhyeok.site</span>
+      </div>
+      <div class="c-cta">
+        <a class="btn on-navy" href="mailto:kjgaoncompany@naver.com">이메일 보내기</a>
+        <a class="btn line-navy" href="tel:+821021710695">전화하기</a>
+        <button class="btn line-navy" id="copy-mail" data-mail="kjgaoncompany@naver.com">이메일 복사</button>
+      </div>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
-  <div class="wrap fw">
-    <span>© 2026 <b>서준혁</b> · 영업·영업관리 10년</span>
-    <span>자격증 1종보통운전면허 · ITQ · E-Test · 워드프로세서 · 문서실무사 · 학력 대입 검정고시 합격 · GitHub @kjgaoncompany97-coder</span>
+  <div class="wrap">
+    <div class="fw">
+      <span>© 2026 <b>서준혁</b> · 영업·사업운영 아카이브</span>
+      <span>2015.05 — 현재 · 광주·호남 · B2C / 채널 / B2B / B2G</span>
+    </div>
+    <p class="fmeta">유통사 · 통신 · 프랜차이즈 · O2O 서비스 · 국가사업(B2G) · 대입 검정고시 합격(2014) · 1종 보통 운전면허(2016) · ITQ 아래한글 B · E-TEST Professionals 1급 · 워드프로세서 3급 · 문서실무사 4급</p>
   </div>
 </footer>
 
-<dialog id="project-dialog"><div>
-  <div class="dlg-top"><span>제작 사례 상세</span><button onclick="document.getElementById('project-dialog').close()" aria-label="닫기">닫기</button></div>
-  <div class="dlg-body" id="project-body"></div>
-</div></dialog>
-<dialog id="press-dialog"><div>
-  <div class="dlg-top"><span>언론보도</span><button onclick="document.getElementById('press-dialog').close()" aria-label="닫기">닫기</button></div>
-  <div class="dlg-body" id="press-body"></div>
-</div></dialog>
+<dialog id="project-dialog" aria-label="도구 상세">
+  <div>
+    <div class="dlg-top"><span>도구 상세</span><button type="button" onclick="document.getElementById('project-dialog').close()" aria-label="닫기">닫기</button></div>
+    <div class="dlg-body" id="project-body"></div>
+  </div>
+</dialog>
+<dialog id="press-dialog" aria-label="보도 기록">
+  <div>
+    <div class="dlg-top"><span>언론보도</span><button type="button" onclick="document.getElementById('press-dialog').close()" aria-label="닫기">닫기</button></div>
+    <div class="dlg-body" id="press-body"></div>
+  </div>
+</dialog>
 
-<script>var PROJECTS=[{"title": "교육사업 통합 운영 허브", "cat": "운영관리", "desc": "영업등록, 교육 신청, 팀 일정, 기자재와 프로모션 등 나누어진 업무의 진입점을 한 화면에 모았습니다.", "problem": "업무마다 다른 화면을 찾아가야 하고 진행 정보를 따로 확인해야 했습니다.", "work": "업무 흐름에 맞춰 주요 관리와 일정·운영, 빠른 링크를 구분해 통합 화면을 구성했습니다.", "effect": "담당자가 필요한 업무 화면을 한곳에서 찾아갈 수 있도록 정리했습니다.", "tags": ["Google Workspace", "Apps Script", "HTML"], "images": ["project-c95bb54fd450.png"]}, {"title": "영업 CRM과 파이프라인", "cat": "영업관리", "desc": "기관 발굴부터 접촉 이력, 진행 단계와 다음 연락일까지 연결한 영업 관리 도구입니다.", "problem": "기관 정보와 접촉 이력, 다음 조치가 분산되면 후속 연락을 놓치기 쉬웠습니다.", "work": "기관 유형, 관심 교육, 상담 내용, 진행 상태, 다음 연락일을 관리하도록 구성했습니다. 영업 DB와 파이프라인, 연락 예정 현황을 확인하는 화면을 만들었습니다.", "effect": "신규 후보와 접촉 중인 기관의 상태를 구분하고 후속 영업을 이어갈 수 있도록 했습니다.", "tags": ["B2G 영업", "CRM", "Apps Script"], "images": ["project-1398c2f11d0b.png", "project-120003709470.png"]}, {"title": "기자재 대여·반납 관리", "cat": "운영관리", "desc": "신청과 승인, 대여·반납, 재고 상태를 확인하는 기자재 관리 시스템입니다.", "problem": "교육 현장에 필요한 기자재의 보유 상태와 대여 이력을 함께 확인해야 했습니다.", "work": "품목별 현황, 신청·승인, 대여중, 반납처리, 대여 이력과 알림 이력을 구분했습니다.", "effect": "교육 준비 시 필요한 기자재와 처리 상태를 한 화면에서 확인하도록 구성했습니다.", "tags": ["재고 관리", "대여 관리", "운영 프로세스"], "images": ["project-ee29dd323f8b.png"]}, {"title": "강사 스케줄과 교육수당 관리", "cat": "운영관리", "desc": "교육 계획 입력과 월별 일정, 교육시간·수당 관리 화면을 구성했습니다.", "problem": "교육 일정과 강사 투입, 교육시간 확인에 여러 자료를 대조해야 했습니다.", "work": "계획 불러오기, 일정 입력·확인·제출 흐름과 월별 요약을 구성했습니다. 교육수당 화면은 일정과 시간 정보를 확인하는 형태로 정리했습니다.", "effect": "강사 일정과 교육 운영에 필요한 정보를 같은 흐름에서 확인하도록 했습니다.", "tags": ["강사 일정", "교육 운영", "시간 관리"], "images": ["project-8e5e7f11e793.png", "project-c84546e380f8.png"]}, {"title": "교육 운영 실적 대시보드", "cat": "데이터·분석", "desc": "기간·지역별 교육 현황과 목표 대비 진행 상황을 시각화했습니다.", "problem": "지역과 기간에 따른 교육 운영 현황을 표만으로 비교하기 어려웠습니다.", "work": "교육시간, 교육인원, 과정과 목표 대비 진행률을 요약하고 주차·일자별 추이를 차트로 구성했습니다.", "effect": "관리자가 현황과 추가 확인이 필요한 구간을 빠르게 살필 수 있도록 했습니다.", "tags": ["데이터 시각화", "성과 관리", "리포팅"], "images": ["project-77660fce4c5a.png", "project-da82bdde4aea.png"]}, {"title": "프로모션 운영 포털", "cat": "운영관리", "desc": "강사 참여와 운영자 확인을 연결하고 프로모션·게시판·공지 화면을 통합했습니다.", "problem": "참여 접수와 운영 확인, 공지 및 결과 공유가 여러 곳에 흩어져 있었습니다.", "work": "프로모션, 참여기록, 공지사항, 언론보도와 운영 화면을 구성했습니다. 관리자 화면에는 접수·평가·지급·예산 현황을 배치했습니다.", "effect": "참여자와 운영자가 각자 필요한 정보를 확인하는 경로를 정리했습니다.", "tags": ["프로모션", "포털", "관리자 UI"], "images": ["project-8c9f907a83f2.png"]}, {"title": "축제·행사 운영 정보 공유", "cat": "운영관리", "desc": "지역 행사 일정과 장소, 준비 상태를 팀이 함께 확인하는 화면입니다.", "problem": "행사별 운영 정보와 준비 상태를 팀 내에서 공유할 필요가 있었습니다.", "work": "날짜별 목록과 상세 정보, 지도, 행사 상태 및 수정 화면을 구성했습니다.", "effect": "담당자가 행사 일정과 준비 여부를 확인할 수 있도록 정리했습니다.", "tags": ["현장 운영", "일정 공유", "HTML"], "images": ["project-d3ca90fdfe51.png"]}, {"title": "Windows 개인정보 후보 검출 도구", "cat": "업무자동화", "desc": "문서 내 개인정보 후보를 확인하고 선택 파일을 정리하는 사내 업무 도구입니다.", "problem": "여러 문서의 개인정보 포함 여부를 직접 확인하는 데 반복 작업이 필요했습니다.", "work": "검사 대시보드, 감시·예약 설정, 격리·복원, 보고서 저장 기능을 화면으로 구성했습니다. 설치 안내에는 외부 서버 전송 없이 PC에서 처리하도록 명시했습니다.", "effect": "검출 후보 확인과 파일 정리 작업을 한 흐름으로 구성했습니다.", "tags": ["Windows", "문서 검사", "업무 도구"], "images": ["project-6a9b838bdd51.png", "project-f00108d5e8fa.png"]}, {"title": "부서 언론보도 자동 스크랩", "cat": "업무자동화", "desc": "네이버 API로 기사를 가져와 운영 부서가 언급된 보도를 추리고, 스크랩 내역을 정리하는 도구입니다.", "problem": "운영 부서가 언급된 기사가 나올 때마다 확인하고 스크랩 내역을 정리해야 했습니다.", "work": "네이버 API를 연결해 기사를 가져오고, 운영 부서가 언급된 보도를 키워드 조건으로 추려 스크랩하도록 구성했습니다. 새 기사 업데이트와 웹앱의 키워드 추가·수정·삭제, 스크랩 목록 검색, 관리자 기능을 구현했습니다. 첨부 이미지는 개발 과정의 화면입니다.", "effect": "부서 관련 언론보도를 확인하고 스크랩 이력을 정리하는 흐름을 한곳에 모았습니다.", "tags": ["네이버 API", "Google Apps Script", "부서 보도 수집", "스크랩 관리"], "images": ["project-news-scrap.png"]}];var PRESS=[{"title": "ESG 행사 참여 및 부스 기획 — 무주", "file": "기업ESG추진2.JPG"}, {"title": "ESG 행사 참여 및 부스 기획 — 순창", "file": "기업ESG추진.JPG"}, {"title": "중장년 대상 AI 체험 부스 연계", "file": "행사 부스 참여기획.JPG"}, {"title": "지역 축제 체험 부스 참여 기획", "file": "축제 부스 참여기획.JPG"}, {"title": "소상공인 AI 마케팅 교육 운영", "file": "소상공인 교육기획.JPG"}, {"title": "기관 업무협약 연계 AI 교육 확대", "file": "기업MOU기획.JPG"}];</script>
+<script>
+var PROJECTS=[
+ {"title":"교육사업 통합 운영 허브","cat":"운영관리","desc":"영업등록, 교육 신청, 팀 일정, 기자재와 프로모션 등 나누어진 업무의 진입점을 한 화면에 모았습니다.","problem":"업무마다 다른 화면을 찾아가야 하고 진행 정보를 따로 확인해야 했습니다.","work":"업무 흐름에 맞춰 주요 관리와 일정·운영, 빠른 링크를 구분해 통합 화면을 구성했습니다.","effect":"담당자가 필요한 업무 화면을 한곳에서 찾아갈 수 있도록 정리했습니다.","tags":["Google Workspace","Apps Script","HTML"],"images":["project-c95bb54fd450.png"]},
+ {"title":"영업 CRM과 파이프라인","cat":"영업관리","desc":"기관 발굴부터 접촉 이력, 진행 단계와 다음 연락일까지 연결한 영업 관리 도구입니다.","problem":"기관 정보와 접촉 이력, 다음 조치가 분산되면 후속 연락을 놓치기 쉬웠습니다.","work":"기관 유형, 관심 교육, 상담 내용, 진행 상태, 다음 연락일을 관리하도록 구성했습니다. 영업 DB와 파이프라인, 연락 예정 현황을 확인하는 화면을 만들었습니다.","effect":"신규 후보와 접촉 중인 기관의 상태를 구분하고 후속 영업을 이어갈 수 있도록 했습니다.","tags":["B2G 영업","CRM","Apps Script"],"images":["project-1398c2f11d0b.png","project-120003709470.png"]},
+ {"title":"기자재 대여·반납 관리","cat":"운영관리","desc":"신청과 승인, 대여·반납, 재고 상태를 확인하는 기자재 관리 시스템입니다.","problem":"교육 현장에 필요한 기자재의 보유 상태와 대여 이력을 함께 확인해야 했습니다.","work":"품목별 현황, 신청·승인, 대여중, 반납처리, 대여 이력과 알림 이력을 구분했습니다.","effect":"교육 준비 시 필요한 기자재와 처리 상태를 한 화면에서 확인하도록 구성했습니다.","tags":["재고 관리","대여 관리","운영 프로세스"],"images":["project-ee29dd323f8b.png"]},
+ {"title":"강사 스케줄과 교육수당 관리","cat":"운영관리","desc":"교육 계획 입력과 월별 일정, 교육시간·수당 관리 화면을 구성했습니다.","problem":"교육 일정과 강사 투입, 교육시간 확인에 여러 자료를 대조해야 했습니다.","work":"계획 불러오기, 일정 입력·확인·제출 흐름과 월별 요약을 구성했습니다. 교육수당 화면은 일정과 시간 정보를 확인하는 형태로 정리했습니다.","effect":"강사 일정과 교육 운영에 필요한 정보를 같은 흐름에서 확인하도록 했습니다.","tags":["강사 일정","교육 운영","시간 관리"],"images":["project-8e5e7f11e793.png","project-c84546e380f8.png"]},
+ {"title":"교육 운영 실적 대시보드","cat":"데이터·분석","desc":"기간·지역별 교육 현황과 목표 대비 진행 상황을 시각화했습니다.","problem":"지역과 기간에 따른 교육 운영 현황을 표만으로 비교하기 어려웠습니다.","work":"교육시간, 교육인원, 과정과 목표 대비 진행률을 요약하고 주차·일자별 추이를 차트로 구성했습니다.","effect":"관리자가 현황과 추가 확인이 필요한 구간을 빠르게 살필 수 있도록 했습니다.","tags":["데이터 시각화","성과 관리","리포팅"],"images":["project-77660fce4c5a.png","project-da82bdde4aea.png"]},
+ {"title":"프로모션 운영 포털","cat":"운영관리","desc":"강사 참여와 운영자 확인을 연결하고 프로모션·게시판·공지 화면을 통합했습니다.","problem":"참여 접수와 운영 확인, 공지 및 결과 공유가 여러 곳에 흩어져 있었습니다.","work":"프로모션, 참여기록, 공지사항, 언론보도와 운영 화면을 구성했습니다. 관리자 화면에는 접수·평가·지급·예산 현황을 배치했습니다.","effect":"참여자와 운영자가 각자 필요한 정보를 확인하는 경로를 정리했습니다.","tags":["프로모션","포털","관리자 UI"],"images":["project-8c9f907a83f2.png"]},
+ {"title":"축제·행사 운영 정보 공유","cat":"운영관리","desc":"지역 행사 일정과 장소, 준비 상태를 팀이 함께 확인하는 화면입니다.","problem":"행사별 운영 정보와 준비 상태를 팀 내에서 공유할 필요가 있었습니다.","work":"날짜별 목록과 상세 정보, 지도, 행사 상태 및 수정 화면을 구성했습니다.","effect":"담당자가 행사 일정과 준비 여부를 확인할 수 있도록 정리했습니다.","tags":["현장 운영","일정 공유","HTML"],"images":["project-d3ca90fdfe51.png"]},
+ {"title":"Windows 개인정보 후보 검출 도구","cat":"업무자동화","desc":"문서 내 개인정보 후보를 확인하고 선택 파일을 정리하는 사내 업무 도구입니다.","problem":"여러 문서의 개인정보 포함 여부를 직접 확인하는 데 반복 작업이 필요했습니다.","work":"검사 대시보드, 감시·예약 설정, 격리·복원, 보고서 저장 기능을 화면으로 구성했습니다. 설치 안내에는 외부 서버 전송 없이 PC에서 처리하도록 명시했습니다.","effect":"검출 후보 확인과 파일 정리 작업을 한 흐름으로 구성했습니다.","tags":["Windows","문서 검사","업무 도구"],"images":["project-6a9b838bdd51.png","project-f00108d5e8fa.png"]},
+ {"title":"부서 언론보도 자동 스크랩","cat":"업무자동화","desc":"네이버 API로 기사를 가져와 운영 부서가 언급된 보도를 추리고, 스크랩 내역을 정리하는 도구입니다.","problem":"운영 부서가 언급된 기사가 나올 때마다 확인하고 스크랩 내역을 정리해야 했습니다.","work":"네이버 API를 연결해 기사를 가져오고, 운영 부서가 언급된 보도를 키워드 조건으로 추려 스크랩하도록 구성했습니다. 새 기사 업데이트와 웹앱의 키워드 추가·수정·삭제, 스크랩 목록 검색, 관리자 기능을 구현했습니다.","effect":"부서 관련 언론보도를 확인하고 스크랩 이력을 정리하는 흐름을 한곳에 모았습니다.","tags":["네이버 API","Google Apps Script","부서 보도 수집"],"images":["project-news-scrap.png"]}
+];
+var PRESS=[
+ {"title":"ESG 행사 참여 및 부스 기획 — 무주","file":"기업ESG추진2.JPG"},
+ {"title":"ESG 행사 참여 및 부스 기획 — 순창","file":"기업ESG추진.JPG"},
+ {"title":"중장년 대상 AI 체험 부스 연계","file":"행사 부스 참여기획.JPG"},
+ {"title":"지역 축제 체험 부스 참여 기획","file":"축제 부스 참여기획.JPG"},
+ {"title":"소상공인 AI 마케팅 교육 운영","file":"소상공인 교육기획.JPG"},
+ {"title":"기관 업무협약 연계 AI 교육 확대","file":"기업MOU기획.JPG"}
+];
+</script>
 <script>
 (function(){
-  document.body.classList.remove('no-js');
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
 
   /* progress */
-  var bar=document.getElementById('bar'), tick=false;
+  var bar=document.getElementById('bar'),tick=false;
   function onScroll(){
-    if(tick)return; tick=true;
+    if(tick)return;tick=true;
     requestAnimationFrame(function(){
       var h=document.documentElement.scrollHeight-window.innerHeight;
       var p=h>0?Math.min(1,Math.max(0,window.scrollY/h)):0;
-      bar.style.transform='scaleX('+p+')'; tick=false;
+      bar.style.transform='scaleX('+p+')';tick=false;
     });
   }
   window.addEventListener('scroll',onScroll,{passive:true});
-  window.addEventListener('resize',onScroll); onScroll();
+  window.addEventListener('resize',onScroll);onScroll();
 
   /* reveal */
   var items=[].slice.call(document.querySelectorAll('.rv'));
   document.querySelectorAll('[data-stagger]').forEach(function(g){
-    var kids=[].slice.call(g.querySelectorAll('.rv')), step=+g.getAttribute('data-stagger')||60;
+    var kids=[].slice.call(g.querySelectorAll('.rv')),step=+g.getAttribute('data-stagger')||60;
     kids.forEach(function(k,i){k.style.transitionDelay=(i*step)+'ms'});
   });
   if(reduce||!('IntersectionObserver' in window)){
     items.forEach(function(el){el.classList.add('in')});
   }else{
     var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+    },{rootMargin:'0px 0px -6% 0px',threshold:.06});
     items.forEach(function(el){io.observe(el)});
   }
 
-  /* count up: 35% -> 100%, never 0 */
+  /* count up */
   function countUp(el){
-    var to=+el.getAttribute('data-to')||0, from=Math.round(to*.35), t0=null, dur=1050;
-    if(reduce){el.textContent=to;return}
-    el.textContent=from;
+    var to=+el.getAttribute('data-to')||0,from=Math.round(to*.35),t0=null,dur=1000;
+    function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+    if(reduce){el.textContent=fmt(to);return}
+    el.textContent=fmt(from);
     function step(ts){
       if(!t0)t0=ts;
-      var p=Math.min(1,(ts-t0)/dur), e=1-Math.pow(1-p,3);
-      el.textContent=Math.round(from+(to-from)*e);
+      var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);
+      el.textContent=fmt(Math.round(from+(to-from)*e));
       if(p<1)requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -525,15 +1027,15 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(4px)}
   var ce=[].slice.call(document.querySelectorAll('[data-to]'));
   if('IntersectionObserver' in window){
     var io2=new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); io2.unobserve(e.target); } });
-    },{threshold:.5});
+      es.forEach(function(e){if(e.isIntersecting){countUp(e.target);io2.unobserve(e.target)}});
+    },{threshold:.45});
     ce.forEach(function(el){io2.observe(el)});
-  }else{ ce.forEach(function(el){el.textContent=el.getAttribute('data-to')}) }
+  }else{ce.forEach(function(el){el.textContent=el.getAttribute('data-to')})}
 
-  /* accordion */
-  document.querySelectorAll('.job-head').forEach(function(btn){
+  /* career accordion */
+  document.querySelectorAll('.rec-head').forEach(function(btn){
     btn.addEventListener('click',function(){
-      var job=btn.closest('.job'), open=job.classList.toggle('open');
+      var rec=btn.closest('.rec'),open=rec.classList.toggle('open');
       btn.setAttribute('aria-expanded',open?'true':'false');
     });
   });
@@ -548,68 +1050,53 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(4px)}
         }
       });
     },{rootMargin:'-45% 0px -50% 0px'});
-    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href')); if(s)io3.observe(s)});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)io3.observe(s)});
   }
 
-  /* theme */
-  var root=document.documentElement, tbtn=document.getElementById('theme');
-  try{ if(sessionStorage.getItem('theme')==='dark') root.setAttribute('data-theme','dark'); }catch(e){}
-  function paint(){ tbtn.textContent=root.getAttribute('data-theme')==='dark'?'☀':'◑'; }
-  if(tbtn){
-    paint();
-    tbtn.addEventListener('click',function(){
-      var dark=root.getAttribute('data-theme')==='dark';
-      if(dark){root.removeAttribute('data-theme')}else{root.setAttribute('data-theme','dark')}
-      try{sessionStorage.setItem('theme',dark?'light':'dark')}catch(e){}
-      paint();
-    });
-  }
-
-  /* project dialog */
-  var pdlg=document.getElementById('project-dialog'), pbody=document.getElementById('project-body');
+  /* dialogs */
+  var pdlg=document.getElementById('project-dialog'),pbody=document.getElementById('project-body');
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   document.querySelectorAll('[data-project]').forEach(function(card){
     card.addEventListener('click',function(){
       var p=PROJECTS[+card.getAttribute('data-project')];
       var imgs=p.images.map(function(src,i){
-        return '<figure><img src="'+src+'" alt="'+esc(p.title)+' 화면 '+(i+1)+'" loading="lazy"><figcaption></figcaption></figure>';
+        return '<figure style="margin:0"><img src="'+src+'" alt="'+esc(p.title)+' 화면 '+(i+1)+'" loading="lazy"></figure>';
       }).join('');
       pbody.innerHTML='<span class="cat">'+esc(p.cat)+'</span><h2>'+esc(p.title)+'</h2><p>'+esc(p.desc)+'</p>'+
         '<div class="tags">'+p.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>'+
-        '<div class="case">'+[['업무 목적',p.problem],['기획·구축',p.work],['업무 개선',p.effect]].map(function(x){
+        '<div class="case-grid">'+[['업무 목적',p.problem],['기획·구축',p.work],['업무 개선',p.effect]].map(function(x){
           return '<div><h4>'+x[0]+'</h4><p>'+esc(x[1])+'</p></div>'}).join('')+'</div>'+
         '<div class="gal">'+imgs+'</div>';
-      pdlg.showModal(); document.body.style.overflow='hidden';
+      pdlg.showModal();document.body.style.overflow='hidden';
     });
   });
-  var prdlg=document.getElementById('press-dialog'), prbody=document.getElementById('press-body');
+  var prdlg=document.getElementById('press-dialog'),prbody=document.getElementById('press-body');
   document.querySelectorAll('[data-press]').forEach(function(c){
     c.addEventListener('click',function(){
       var p=PRESS[+c.getAttribute('data-press')];
-      prbody.innerHTML='<span class="cat">언론보도</span><h2>'+esc(p.title)+'</h2><div class="gal"><img src="'+p.file+'" alt="'+esc(p.title)+' 기사"></div>';
-      prdlg.showModal(); document.body.style.overflow='hidden';
+      prbody.innerHTML='<span class="cat">PRESS</span><h2>'+esc(p.title)+'</h2><div class="gal"><img src="'+p.file+'" alt="'+esc(p.title)+' 기사"></div>';
+      prdlg.showModal();document.body.style.overflow='hidden';
     });
   });
   document.querySelectorAll('dialog').forEach(function(d){
     d.addEventListener('click',function(e){
       var r=d.getBoundingClientRect();
-      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) d.close();
+      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();
     });
     d.addEventListener('close',function(){document.body.style.overflow=''});
   });
-})();
-</script>
-<script>
-(function(){
+
+  /* copy email */
   var copy=document.getElementById('copy-mail');
-  if(!copy) return;
-  copy.addEventListener('click',function(){
-    var mail=copy.getAttribute('data-mail'), done=function(){
-      copy.textContent='복사되었습니다';setTimeout(function(){copy.textContent='이메일 복사'},1800)};
-    function fb(){var t=document.createElement('textarea');t.value=mail;document.body.appendChild(t);t.select();
-      try{document.execCommand('copy');done()}catch(e){}t.remove()}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(mail).then(done,fb)}else{fb()}
-  });
+  if(copy){
+    copy.addEventListener('click',function(){
+      var mail=copy.getAttribute('data-mail'),done=function(){
+        copy.textContent='복사되었습니다';setTimeout(function(){copy.textContent='이메일 복사'},1800)};
+      function fb(){var t=document.createElement('textarea');t.value=mail;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');done()}catch(e){}t.remove()}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(mail).then(done,fb)}else{fb()}
+    });
+  }
 })();
 </script>
 </body>
