@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>서준혁 — 영업 올라운드 커리어 아카이브 (PDF)</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{
+  font-family:'Pretendard';
+  src:url('../pretendard-variable.woff2') format('woff2');
+  font-weight:45 920;font-style:normal;font-display:block;
+}
+:root{
+  --ink:#16243a; --ink2:#3b506b; --muted:#74849b;
+  --line:#e4eaf3; --line2:#d2dbe7;
+  --blue:#1757ba; --blue-d:#0f428f; --soft:#eef3fb; --tint:#f6f8fb;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{
+  color:var(--ink);
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  font-size:8.6pt;line-height:1.58;letter-spacing:-.012em;word-break:keep-all;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,p,dl,dd,dt,ul,li,table{margin:0;padding:0}
+ul{list-style:none}
+b,strong{font-weight:760}
+em{font-style:normal}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+
+/* ---------- page ---------- */
+.page{
+  width:210mm;height:297mm;padding:11mm 13mm 9mm;background:#fff;
+  display:flex;flex-direction:column;position:relative;overflow:hidden;
+  page-break-after:always;break-after:page;
+}
+.page:last-of-type{page-break-after:auto;break-after:auto}
+@media screen{
+  body{background:#e9edf4;padding:8mm 0}
+  .page{margin:0 auto 8mm;box-shadow:0 8px 26px #16243a26}
+}
+@page{size:A4;margin:0}
+
+.run{display:flex;justify-content:space-between;align-items:baseline;gap:8mm;
+  padding-bottom:2.4mm;margin-bottom:5mm;border-bottom:.6pt solid var(--ink)}
+.run-name{font-size:7.4pt;font-weight:800;letter-spacing:.02em}
+.run-part{font-size:7pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.pg-foot{margin-top:auto;padding-top:3mm;border-top:.5pt solid var(--line);
+  display:flex;justify-content:space-between;align-items:baseline;gap:6mm;
+  font-size:6.8pt;color:var(--muted);letter-spacing:.04em}
+.pg-foot b{color:var(--ink2);font-weight:700}
+.pg-body{display:flex;flex-direction:column;flex:1;min-height:0}
+
+/* ---------- shared type ---------- */
+.kick{font-size:6.9pt;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.sec-head{display:grid;grid-template-columns:16mm minmax(0,1fr);gap:4mm;align-items:start;
+  padding-bottom:3.4mm;border-bottom:1.4pt solid var(--ink);margin-bottom:5mm}
+.sec-no{font-size:7pt;font-weight:800;letter-spacing:.1em;color:var(--blue);padding-top:1.4mm}
+.sec-no b{display:block;font-size:15pt;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.sec-head h2{font-size:15.5pt;line-height:1.24;letter-spacing:-.04em;font-weight:800}
+.sec-head p{margin-top:1.6mm;font-size:8.2pt;line-height:1.6;color:var(--ink2);max-width:150mm}
+.sub-h{display:flex;align-items:baseline;gap:3mm;margin:0 0 2.4mm}
+.sub-h b{font-size:8.8pt;font-weight:800;letter-spacing:-.02em}
+.sub-h span{font-size:7pt;color:var(--muted);letter-spacing:.04em}
+.note{font-size:7.2pt;line-height:1.55;color:var(--muted)}
+.rec-line{font-size:7.8pt;line-height:1.55;color:var(--ink2)}
+.rec-line b{color:var(--blue-d);font-weight:800;letter-spacing:.02em;margin-right:1.6mm}
+
+/* ---------- cover : page 1 ---------- */
+.cov-top{display:flex;justify-content:space-between;align-items:baseline;
+  padding-bottom:2.4mm;border-bottom:.6pt solid var(--ink);margin-bottom:7mm}
+.cov-year{font-size:7.4pt;font-weight:800;letter-spacing:.14em;color:var(--ink2)}
+.cov-grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:8mm;align-items:start}
+.cov h1{font-size:20pt;line-height:1.2;letter-spacing:-.045em;font-weight:820}
+.cov h1 em{color:var(--blue)}
+.lead{margin-top:3.6mm;font-size:8.8pt;line-height:1.7;color:var(--ink2);letter-spacing:-.015em}
+.axes{margin-top:4mm;display:grid;gap:2mm}
+.axis{display:grid;grid-template-columns:11mm minmax(0,1fr);gap:2mm;align-items:baseline;
+  padding-top:1.8mm;border-top:.5pt solid var(--line)}
+.ax-k{font-size:6.9pt;font-weight:800;letter-spacing:.14em;color:var(--muted)}
+.ax-v{font-size:8pt;line-height:1.55;color:var(--ink2)}
+.ax-v i{font-style:normal;color:var(--line2);margin:0 1.2mm}
+.ax-v b{color:var(--ink);font-weight:800;letter-spacing:.04em;margin-right:1.4mm;font-size:7.2pt}
+.cov-contact{margin-top:5mm;padding-top:2.6mm;border-top:.8pt solid var(--line2);
+  font-size:8.2pt;font-weight:750;color:var(--ink2);letter-spacing:-.01em}
+.cov-contact b{color:var(--ink);font-weight:800}
+.cov-contact i{font-style:normal;color:var(--line2);margin:0 2mm}
+
+.idcard{border:.8pt solid var(--line2);border-top:2pt solid var(--ink);padding:4mm 4.4mm 4.6mm;background:#fbfcfe}
+.id-top{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:6.6pt;font-weight:800;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;
+  border-bottom:.5pt solid var(--line);padding-bottom:2mm}
+.id-top b{color:var(--blue);letter-spacing:.08em}
+.id-name{font-size:19pt;font-weight:820;letter-spacing:-.05em;line-height:1.16;margin-top:3mm}
+.id-role{margin:1mm 0 3mm;font-size:8.2pt;font-weight:750;color:var(--blue)}
+.id-role span{font-size:6.8pt;font-weight:700;color:var(--muted);letter-spacing:.08em;margin-left:1.4mm}
+.id-rows{display:grid}
+.id-rows>div{display:grid;grid-template-columns:12mm minmax(0,1fr);gap:2mm;
+  padding:1.6mm 0;border-top:.5pt solid var(--line)}
+.id-rows dt{font-size:6.8pt;font-weight:800;letter-spacing:.06em;color:var(--muted);paddingTop:.4mm;white-space:nowrap;padding-top:.5mm}
+.id-rows dd{font-size:7.9pt;line-height:1.52;color:var(--ink2)}
+.id-rows dd b{color:var(--ink);font-weight:800}
+.dept{display:block;font-size:7.4pt;line-height:1.45;color:var(--ink2);margin-top:.6mm}
+.dept i{font-style:normal;font-weight:800;color:#93a1b5;margin-right:1.2mm}
+.dept.on i{color:var(--blue)}
+.dept.on{color:var(--ink)}
+
+.ledger{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+  border-top:2pt solid var(--ink);border-bottom:.6pt solid var(--line);margin-top:5mm}
+.led{padding:2.8mm 3mm 2.6mm;border-left:.5pt solid var(--line)}
+.led:first-child{border-left:0;padding-left:0}
+.led b{display:block;font-size:13.5pt;font-weight:820;letter-spacing:-.04em;line-height:1.1;color:var(--ink)}
+.led b .u{font-size:8.4pt;font-weight:760;color:var(--blue);letter-spacing:0}
+.led p{margin-top:1.4mm;font-size:7.4pt;font-weight:750;line-height:1.42;color:var(--ink)}
+.led small{display:block;margin-top:.8mm;font-size:6.5pt;line-height:1.4;color:var(--muted)}
+
+.core{margin-top:5mm}
+.core-lead{margin:-1mm 0 2.6mm;font-size:7.6pt;line-height:1.5;color:var(--ink2);max-width:150mm}
+.core-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.8mm 5mm}
+.core-item{border-top:.8pt solid var(--line2);padding-top:2.2mm}
+.core-item b{font-size:6.8pt;font-weight:800;letter-spacing:.1em;color:var(--blue)}
+.core-item h3{font-size:9pt;font-weight:800;letter-spacing:-.03em;margin-top:.8mm}
+.core-item p{margin-top:1.2mm;font-size:7.5pt;line-height:1.48;color:var(--ink2)}
+.core-item small{display:block;margin-top:1mm;font-size:6.6pt;line-height:1.4;color:var(--muted)}
+.cdfoot{display:grid;grid-template-columns:minmax(0,1fr) 62mm;gap:5mm;align-items:start;
+  margin-top:3.4mm;padding-top:2.4mm;border-top:1.4pt solid var(--ink)}
+.cdfoot h3{font-size:9.4pt;font-weight:800;letter-spacing:-.03em}
+.cdfoot h3 span{display:block;font-size:6.8pt;font-weight:800;letter-spacing:.16em;color:var(--blue);margin-bottom:1.2mm}
+.cdfoot p{margin-top:1.4mm;font-size:7.3pt;line-height:1.54;color:var(--ink2)}
+.cdfacts{display:grid;gap:0}
+.cdfacts div{display:grid;grid-template-columns:20mm minmax(0,1fr);gap:2mm;align-items:baseline;
+  padding:1.4mm 0;border-top:.5pt solid var(--line)}
+.cdfacts div:first-child{border-top:0;padding-top:0}
+.cdfacts b{font-size:8.4pt;font-weight:820;letter-spacing:-.02em;color:var(--blue-d)}
+.cdfacts span{font-size:6.9pt;line-height:1.4;color:var(--ink2)}
+
+/* ---------- 01 성과 지표 ---------- */
+.vizgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7mm 5mm;align-content:start}
+.viz{border:.7pt solid var(--line2);padding:5.2mm 5.2mm 5mm;background:#fff;display:flex;flex-direction:column}
+.viz.wide{grid-column:1 / -1}
+.viz-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm;align-items:start}
+.viz-2col.mid{align-items:center}
+.vcol{min-width:0}
+.vcol+.vcol{border-left:.5pt solid var(--line);padding-left:5mm}
+.vcol-k{font-size:7.2pt;font-weight:800;letter-spacing:.02em;color:var(--ink);margin-bottom:2.4mm}
+.viz-head{border-bottom:.5pt solid var(--line);padding-bottom:2.2mm;margin-bottom:3mm}
+.viz-head b{display:block;font-size:9pt;font-weight:800;letter-spacing:-.02em}
+.viz-head span{display:block;margin-top:.8mm;font-size:6.9pt;color:var(--muted)}
+.hbars{display:grid;gap:2.2mm}
+.hb{display:grid;grid-template-columns:9mm minmax(0,1fr) 15mm;gap:2mm;align-items:center}
+.hb-k{font-size:6.9pt;font-weight:750;color:var(--muted)}
+.hb-track{height:4.2mm;background:var(--soft);position:relative;overflow:hidden}
+.hb-track i{position:absolute;left:0;top:0;bottom:0;width:var(--w);background:var(--blue)}
+.hb-track i.ref{background:#b9c8dd}
+.hb-v{font-size:7.2pt;font-weight:800;text-align:right;color:var(--ink)}
+.viz-sep{height:.5pt;background:var(--line);margin:3.4mm 0 2.8mm}
+.viz-sub{font-size:7.2pt;font-weight:750;color:var(--ink);display:flex;justify-content:space-between;gap:3mm;margin-bottom:2.4mm}
+.viz-sub span{font-size:6.5pt;font-weight:600;color:var(--muted)}
+.viz-note{margin-top:2.4mm;font-size:6.9pt;line-height:1.48;color:var(--muted)}
+.viz-note+.viz-note{margin-top:2.4mm}
+.viz-note b{color:var(--ink2)}
+.viz-note.legend{display:flex;align-items:center;gap:1.6mm;color:var(--ink2)}
+.viz-note.legend .mx-c{margin:0;flex:none}
+.donut-row{display:grid;grid-template-columns:38mm minmax(0,1fr);gap:5mm;align-items:center;margin:auto 0}
+.donut{width:38mm;height:38mm;position:relative}
+.donut svg{width:100%;height:100%;display:block}
+.dg-track{fill:none;stroke:#e9eef6;stroke-width:11}
+.dg-val{fill:none;stroke:var(--blue);stroke-width:11;stroke-linecap:butt}
+.dg-num{font-size:26px;font-weight:820;fill:var(--ink);text-anchor:middle;font-family:'Pretendard',sans-serif}
+.dg-sub{font-size:10px;font-weight:700;fill:var(--muted);text-anchor:middle;font-family:'Pretendard',sans-serif}
+.kv{display:grid;gap:1.4mm}
+.kv li{display:grid;grid-template-columns:18mm minmax(0,1fr);gap:2mm;align-items:baseline;
+  border-top:.5pt solid var(--line);padding-top:2.6mm}
+.kv li:first-child{border-top:0;padding-top:0}
+.kv b{font-size:10.5pt;font-weight:820;color:var(--blue-d);letter-spacing:-.02em}
+.kv span{font-size:7pt;color:var(--ink2);line-height:1.4}
+.vchart{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6mm;align-items:end;
+  flex:1;min-height:42mm;margin:3mm 0}
+.vb{display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative;text-align:center}
+.vb i{display:block;background:linear-gradient(180deg,#3f7fd4,#1757ba);width:100%}
+.vb-grow{position:absolute;top:0;left:0;right:0;font-size:7pt;font-weight:800;color:var(--blue-d)}
+.vb em{font-size:6.8pt;font-style:normal;color:var(--muted);margin-top:1.2mm}
+.vb b{font-size:11pt;font-weight:820;letter-spacing:-.03em;margin-top:.6mm}
+.matrix{display:grid;gap:0;border-top:.5pt solid var(--line2)}
+.mx-row{display:grid;grid-template-columns:20mm repeat(5,minmax(0,1fr));align-items:center;
+  border-bottom:.5pt solid var(--line);padding:3mm 0}
+.mx-row>span{font-size:7pt;color:var(--ink2);font-weight:700}
+.mx-head>span{font-size:6.5pt;font-weight:800;letter-spacing:.08em;color:var(--muted);text-align:center}
+.mx-head>span:first-child{text-align:left}
+.mx-c{display:block;width:3mm;height:3mm;margin:0 auto;background:#e9eef6}
+.mx-c.on{background:var(--blue)}
+
+/* ---------- cases ---------- */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4mm 5mm;margin-top:4.4mm;flex:1;align-content:space-between;padding-bottom:4mm}
+.case{margin-top:0;border-top:1.6pt solid var(--ink);padding-top:2.8mm}
+.case-meta{display:flex;flex-wrap:wrap;gap:1mm 2.4mm;align-items:baseline;margin-bottom:1.6mm}
+.case-no{font-size:6.6pt;font-weight:800;letter-spacing:.1em;color:var(--blue)}
+.case-period{font-size:6.9pt;font-weight:750;color:var(--ink2);font-variant-numeric:tabular-nums}
+.case-org{font-size:6.5pt;color:var(--muted);line-height:1.4}
+.case h3{font-size:9.4pt;line-height:1.34;letter-spacing:-.035em;font-weight:800}
+.case p{margin-top:1.6mm;font-size:7.8pt;line-height:1.62;color:var(--ink2)}
+.case .rec-line{margin-top:1.6mm;padding-top:1.2mm;border-top:.5pt solid var(--line)}
+.case .rec-line b{display:inline-block}
+
+/* ---------- 02 영업 ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:1.2mm 1.4mm;margin-bottom:5mm}
+.chips span{font-size:6.7pt;font-weight:700;padding:.9mm 2mm;border:.5pt solid var(--line2);
+  color:var(--ink2);letter-spacing:-.01em}
+.doms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm 5mm}
+.dom{border-top:1pt solid var(--line2);padding-top:2mm}
+.dom.wide{grid-column:1 / -1;border-top:1.6pt solid var(--ink)}
+.dom-top{display:flex;align-items:baseline;gap:2.4mm;margin-bottom:1mm}
+.dom-code{font-size:6.9pt;font-weight:820;letter-spacing:.14em;color:var(--blue)}
+.dom-tag{font-size:6.6pt;color:var(--muted)}
+.dom h3{font-size:9pt;line-height:1.34;letter-spacing:-.035em;font-weight:800}
+.dom p{margin-top:1.3mm;font-size:7.5pt;line-height:1.58;color:var(--ink2)}
+.dom .rec-line{margin-top:1.2mm;font-size:7.2pt}
+.inds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3mm;
+  border-top:1.6pt solid var(--ink);border-bottom:.5pt solid var(--line);padding:3.4mm 0;margin-top:5.6mm}
+.inds>div{min-width:0}
+.inds b{display:block;font-size:8pt;font-weight:800;letter-spacing:-.02em;margin-bottom:1mm}
+.inds span{font-size:6.7pt;line-height:1.45;color:var(--ink2)}
+.method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.4mm 4mm;margin-top:4.6mm}
+.method>div{border-top:.8pt solid var(--line2);padding-top:1.8mm}
+.method b{font-size:6.8pt;font-weight:800;letter-spacing:.1em;color:var(--blue)}
+.method p{font-size:7.3pt;line-height:1.5;color:var(--ink2);margin-top:.8mm}
+.method strong{color:var(--ink);font-weight:800}
+
+/* ---------- 03 경력 ---------- */
+.tl{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin:0 0 5mm;padding-bottom:.6mm}
+.tl-item{position:relative;padding:3.6mm 2mm 0 0;border-top:.6pt solid var(--line2);min-width:0}
+.tl-item::before{content:"";position:absolute;top:-1.3mm;left:0;width:2.4mm;height:2.4mm;background:#fff;border:.9pt solid var(--blue);border-radius:50%}
+.tl-item:first-child::before{background:var(--blue)}
+.tl-d{display:block;font-size:6.1pt;font-weight:800;color:var(--blue-d);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.tl-item b{display:block;font-size:7pt;font-weight:800;margin-top:.5mm;letter-spacing:-.02em;line-height:1.3}
+.tl-item small{display:block;font-size:6pt;color:var(--muted);line-height:1.3;margin-top:.2mm}
+.recs{display:grid;gap:0;flex:1;align-content:space-between}
+.rec{padding:3.4mm 0 3.6mm;border-top:.7pt solid var(--line2)}
+.rec:first-child{border-top:1.6pt solid var(--ink);padding-top:3.2mm}
+.rec-head{display:grid;grid-template-columns:27mm minmax(0,1fr) 46mm;gap:3mm;align-items:baseline}
+.rec-period{font-size:7.2pt;font-weight:800;color:var(--blue-d);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.rec-title b{font-size:9pt;font-weight:820;letter-spacing:-.03em}
+.rec-title em{font-size:7.4pt;font-weight:700;color:var(--ink2);margin-left:1.6mm}
+.rec-title small{display:block;font-size:6.8pt;line-height:1.4;color:var(--muted);margin-top:.4mm}
+.rec-title small i{font-style:normal;font-weight:800;color:#93a1b5;margin-right:1mm}
+.rec-title small i.on{color:var(--blue)}
+.rec-tags{font-size:6.7pt;color:var(--muted);text-align:right;line-height:1.4}
+.rec-body{margin-top:2.2mm;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6mm}
+.rec-block{margin-bottom:1.6mm}
+.rec-block.wide{grid-column:1 / -1}
+.rec-block.wide>ul{display:block;columns:2;column-gap:7mm}
+.rec-block.wide>ul>li{break-inside:avoid;margin-bottom:.7mm}
+.rec-block.wide.notes{margin-top:1mm;padding-top:1.4mm;border-top:.5pt solid var(--line)}
+.rec-block h4{font-size:6.8pt;font-weight:800;letter-spacing:.06em;color:var(--muted);margin-bottom:1mm}
+.rec-block h4 span{font-weight:600;letter-spacing:0;color:#93a1b5;margin-left:1mm}
+.rec-block ul{display:grid;gap:.7mm}
+.rec-block li{font-size:7.4pt;line-height:1.52;color:var(--ink2);padding-left:2.6mm;position:relative}
+.rec-block li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.1mm;height:.5pt;background:var(--line2)}
+.rec-mark{grid-column:1 / -1;margin-top:1.2mm;padding-top:1.4mm;border-top:.5pt solid var(--line)}
+.rec-mark>b{font-size:6.8pt;font-weight:800;letter-spacing:.08em;color:var(--blue);margin-right:2mm}
+.rec-mark ul{display:grid;gap:.4mm}
+.rec-mark li{font-size:7.4pt;line-height:1.52;color:var(--ink)}
+.rec-note{font-size:7pt;color:var(--muted);line-height:1.5;margin-top:1mm}
+.rec-note.sub{color:var(--ink2);font-weight:700}
+
+/* ---------- 04 현장 / 05 도구 / 06 정보 ---------- */
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm 5mm}
+.press-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6mm 5mm}
+.press{display:grid;grid-template-columns:24mm minmax(0,1fr);gap:3mm;align-items:center;
+  border-top:.5pt solid var(--line);padding:1.9mm 0}
+.press:first-child{border-top:0;padding-top:0}
+.pthumb{display:block;width:24mm;height:13.5mm;overflow:hidden;background:var(--tint);border:.5pt solid var(--line)}
+.pthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.press .cat{display:block;font-size:6.2pt;font-weight:800;letter-spacing:.08em;color:var(--blue);margin-bottom:.4mm}
+.press h4{font-size:7.5pt;font-weight:750;line-height:1.35;letter-spacing:-.02em}
+.tools-feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.4mm}
+.tool{border-top:1pt solid var(--line2);padding-top:1.8mm}
+.tool .cat{display:block;font-size:6.2pt;font-weight:800;letter-spacing:.08em;color:var(--blue);margin-bottom:.6mm}
+.tool h4{font-size:8pt;font-weight:800;letter-spacing:-.025em;line-height:1.3}
+.tool p{margin-top:.8mm;font-size:6.9pt;line-height:1.45;color:var(--ink2)}
+.tools-cap{margin-top:2.8mm;font-size:6.8pt;font-weight:800;letter-spacing:.06em;color:var(--muted)}
+.tools-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2mm 4mm;margin-top:3.4mm;
+  border-top:.5pt solid var(--line);padding-top:2.6mm}
+.tools-list li{display:flex;justify-content:space-between;gap:2mm;align-items:baseline;
+  font-size:6.9pt;color:var(--ink)}
+.tools-list small{font-size:6.2pt;color:var(--muted);white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4mm}
+.fact{border-top:1pt solid var(--line2);padding-top:1.8mm}
+.fact h3{font-size:8.4pt;font-weight:800;letter-spacing:-.02em;margin-bottom:1.4mm}
+.fact-list{display:grid;gap:0}
+.fact-list li{display:flex;justify-content:space-between;gap:2mm;align-items:baseline;
+  border-top:.5pt solid var(--line);padding:1mm 0;font-size:7.2pt}
+.fact-list li:first-child{border-top:0;padding-top:0}
+.fact-list b{font-weight:700;letter-spacing:-.02em}
+.fact-list span{font-size:6.6pt;color:var(--muted);font-variant-numeric:tabular-nums}
+.skills{display:flex;flex-wrap:wrap;gap:1.2mm}
+.skills span{font-size:6.8pt;font-weight:700;padding:.9mm 1.8mm;background:var(--soft);
+  border:.5pt solid #d8e3f6;color:var(--blue-d)}
+.contact-block{margin-top:5.4mm;padding:4.8mm 5.2mm;background:var(--tint);border:.6pt solid var(--line2);border-left:2.4pt solid var(--ink)}
+.contact-block .kick{display:block;margin-bottom:1.6mm}
+.contact-block h2{font-size:13pt;line-height:1.34;letter-spacing:-.04em;font-weight:800}
+.contact-block h2 em{color:var(--blue-d)}
+.clinks{display:flex;flex-wrap:wrap;gap:2mm 5mm;margin-top:2.4mm;font-size:8.2pt;font-weight:750;color:var(--ink)}
+.clinks span{color:var(--muted);font-weight:600;font-size:7.2pt}
+</style>
+</head>
+<body>
+
+<!-- ============================ 1 / 6 · 프로필 ============================ -->
+<section class="page cov" data-part="프로필 · 요약">
+  <div class="cov-top">
+    <span class="kick">Sales all-round · Career archive</span>
+    <span class="cov-year">2015.05 — NOW</span>
+  </div>
+
+  <div class="cov-grid">
+    <div>
+      <h1>현장에서 숫자를 만들고,<br>조직과 구조로 <em>남겼습니다.</em></h1>
+      <p class="lead">20명 영업조직을 이끌었고, 유통사 키맨 50명과 함께 부진점 21곳을 반등시켰습니다. 데이터로 우선순위를 세워 현장에 적용하고, 다음 방문에서 숫자로 확인했습니다.</p>
+      <div class="axes">
+        <div class="axis">
+          <span class="ax-k">산업</span>
+          <span class="ax-v">유통사<i>·</i>통신<i>·</i>프랜차이즈<i>·</i>O2O 서비스<i>·</i>국가사업</span>
+        </div>
+        <div class="axis">
+          <span class="ax-k">방식</span>
+          <span class="ax-v"><b>DATA</b>실적·상권·고객 분석<br><b>PRIORITY</b>부진점·판촉·동선<br><b>FIELD</b>현장 직접 적용·확인</span>
+        </div>
+      </div>
+      <p class="cov-contact"><b>kjgaoncompany@naver.com</b><i>·</i><b>010-2171-0695</b><i>·</i>junhyeok.site</p>
+    </div>
+
+    <aside class="idcard">
+      <div class="id-top"><span>Record</span><span><b>2015.05 — NOW</b></span></div>
+      <p class="id-name">서준혁</p>
+      <p class="id-role">영업 올라운드<span>Sales All-round</span></p>
+      <dl class="id-rows">
+        <div><dt>현재</dt><dd><b>KTcs</b> · 대리, 파트장
+          <span class="dept"><i>전)</i>채널유통사업단 채널영업팀</span>
+          <span class="dept on"><i>현)</i>고객서비스사업단 교육사업팀(전북AX교육센터)</span></dd></div>
+        <div><dt>기간</dt><dd><b>2015.05 — 현재</b></dd></div>
+        <div><dt>범위</dt><dd>B2C 현장영업·영업관리 · 채널영업 · B2B 가맹영업(프랜차이즈) · B2B·O2O 플랫폼 영업 · B2G 사업운영</dd></div>
+        <div><dt>강점</dt><dd>실적·데이터로 문제 진단 · 현장 코칭과 실행 · 본사·유통사·가맹점 조율</dd></div>
+        <div><dt>근거</dt><dd>KPI 170%↑·1위 · 부진점 21/25(+40%) · 직영 월 7,800만 · B2G 35억</dd></div>
+        <div><dt>담당 권역</dt><dd>광주 · 호남 · 제주</dd></div>
+      </dl>
+    </aside>
+  </div>
+
+  <div class="ledger num">
+    <div class="led"><b>170<span class="u">%+</span></b><p>2019 연간 KPI 달성률</p><small>KPI·개인 목표 · 전 지역 1위</small></div>
+    <div class="led"><b>21<span class="u"> / 25</span></b><p>채널영업관리 · 집중관리 부진점 개선</p><small>2024.07—10 · 평균 +40%</small></div>
+    <div class="led"><b>1,000<span class="u"> → </span>300</b><p>프로모션 예산 집행</p><small>계획 1,000만 원 중 300만 원 · 목표 달성</small></div>
+    <div class="led"><b>20<span class="u"> · </span>50<span class="u">명</span></b><p>영업조직 팀 리딩 · 현장 키맨 협업 관리</p><small>광주·전남 / 호남·제주</small></div>
+    <div class="led"><b>6,500<span class="u"> / </span>7,800</b><p>직영점 2곳 월매출</p><small>노나다 · 만 원 단위 · 출점 총괄</small></div>
+  </div>
+
+  <div class="core">
+    <div class="sub-h"><b>사람과 매장을 묶어 움직였습니다</b><span>Core strength</span></div>
+    <p class="core-lead">개인 실적만이 아니라, 현장에서 시작해 실적·데이터로 우선순위를 잡고, 조직과 이해관계를 묶어 움직인 기록입니다.</p>
+    <div class="core-grid">
+      <article class="core-item"><b>01</b><h3>B2C 현장영업·영업관리</h3>
+        <p>매장에서 고객을 직접 상대하며 영업을 익혔고, 카페 점주로는 매출·인력·배달까지 매장을 관리했습니다. 상담·가입·사후 응대를 직접 했습니다.</p>
+        <small>KTcs 현장영업 2016—17 · 벌크커피 점주 2020—23</small></article>
+      <article class="core-item"><b>02</b><h3>조직 리딩</h3>
+        <p>약 20명 현장 영업조직과 약 8명 B2G 교육수요발굴조직을 운영했습니다. 권역·매장·담당자 단위 KPI 목표 수립과 배분, 실적·진척 관리, 교육·코칭.</p>
+        <small>B2C 영업조직 리딩 20명(2017—19) · B2G 교육수요발굴조직 8명(2025—현재)</small></article>
+      <article class="core-item"><b>03</b><h3>이해관계 조율</h3>
+        <p>유통사 관계자·본사·가맹점주 사이에서 요구가 다를 때 실행 가능한 선을 찾았습니다.</p>
+        <small>유통사 현장 키맨 약 50명과 정기 소통·실적 점검</small></article>
+      <article class="core-item"><b>04</b><h3>다수 매장 관리</h3>
+        <p>대형유통 약 35개 매장과 전남 지역 다수 가맹점을 순회하며 실적과 운영을 점검했습니다.</p>
+        <small>35개 매장 · 전남 가맹점 순회 · 매장별 다른 처방</small></article>
+    </div>
+    <div class="cdfoot">
+      <div>
+        <h3><span>Data → Field</span>실적·데이터를 분석해 현장 처방을 바꿨습니다</h3>
+        <p>숫자만 보지 않았습니다. 매장별 판매실적, 상권과 고객층, 가전 구매 고객의 통신상품 교차구매, 상담 단계별 전환을 <b>먼저 숫자로 파악</b>하고, 그 숫자를 들고 <b>현장에서 문제점을 직접 들여다본 뒤</b> 개선점을 찾아 <b>다시 숫자를 움직였습니다</b>. 그래서 독려가 아니라 <b>순서</b>를 바꿨습니다 — 어느 매장의 무엇이 부진한지, 어떤 판촉을 먼저 붙일지, 직원 동선과 제안 시점을 어디서 고칠지. 정한 처방은 직접 매장에 들어가 교육과 판촉으로 적용하고, 다음 방문에서 실제로 팔렸는지 확인했습니다.</p>
+      </div>
+      <div class="cdfacts num">
+        <div><b>21 / 25</b><span>채널영업관리 · 부진점 25→21곳 개선 · 평균 +40%</span></div>
+        <div><b>170%+</b><span>2019 권역 KPI 달성 · 전 지역 1위</span></div>
+        <div><b>1,000 → 300</b><span>프로모션 예산(만 원) · 목표 달성</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pg-foot"><span><b>서준혁</b> · 영업 올라운드 커리어 아카이브 · 2015.05 — 현재</span><span>01 / 07</span></div>
+</section>
+
+<!-- ============================ 2 / 6 · 성과 지표 ============================ -->
+<section class="page" data-part="01 성과">
+  <div class="run"><span class="run-name">서준혁 · 영업 올라운드 아카이브</span><span class="run-part">01 성과 — 숫자가 나온 자리</span></div>
+  <div class="pg-body">
+    <div class="sec-head">
+      <div class="sec-no"><b>01</b>성과</div>
+      <div>
+        <h2>숫자가 나온 자리</h2>
+        <p>부진점 개선, 권역 KPI, 직영점 매출, 입점 실적을 한자리에 정리했습니다.</p>
+      </div>
+    </div>
+
+    <div class="vizgrid">
+      <article class="viz wide">
+        <div class="viz-head"><b>2019 연간 KPI 목표 달성률</b><span>KPI·개인 목표 170% 이상 · 전 지역 1위 · 프로모션 예산 2017—2019 파트장 재직 중</span></div>
+        <div class="viz-2col">
+          <div class="vcol">
+            <p class="vcol-k">연간 KPI 목표 달성률</p>
+            <div class="hbars num">
+              <div class="hb"><span class="hb-k">목표</span><span class="hb-track"><i class="ref" style="--w:58.8%"></i></span><span class="hb-v">100%</span></div>
+              <div class="hb"><span class="hb-k">달성</span><span class="hb-track"><i style="--w:100%"></i></span><span class="hb-v">170%+</span></div>
+            </div>
+          </div>
+          <div class="vcol">
+            <p class="vcol-k">프로모션 예산 집행</p>
+            <div class="hbars num">
+              <div class="hb"><span class="hb-k">계획</span><span class="hb-track"><i class="ref" style="--w:100%"></i></span><span class="hb-v">1,000만</span></div>
+              <div class="hb"><span class="hb-k">집행</span><span class="hb-track"><i style="--w:30%"></i></span><span class="hb-v">300만</span></div>
+            </div>
+            <p class="viz-note">계획된 <b>1,000만 원 중 300만 원</b>을 집행하고 목표를 달성했습니다</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="viz">
+        <div class="viz-head"><b>채널영업관리 · 부진점 개선</b><span>2024.07 — 10 · 35개 매장 중 25곳 집중관리</span></div>
+        <div class="donut-row">
+          <div class="donut">
+            <svg viewBox="0 0 120 120" role="img" aria-label="25곳 중 21곳 개선, 84%">
+              <circle class="dg-track" cx="60" cy="60" r="46"></circle>
+              <circle class="dg-val" cx="60" cy="60" r="46" stroke-dasharray="289.03" stroke-dashoffset="46.2" transform="rotate(-90 60 60)"></circle>
+              <text class="dg-num" x="60" y="57">21</text>
+              <text class="dg-sub" x="60" y="75">/ 25곳 개선</text>
+            </svg>
+          </div>
+          <ul class="kv num">
+            <li><b>84%</b><span>개선률</span></li>
+            <li><b>+40%</b><span>점포 평균 판매실적</span></li>
+            <li><b>+5~30건</b><span>점포별 월 유선판매</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="viz">
+        <div class="viz-head"><b>직영점 2곳 개설</b><span>개설 후 안정화 · 월매출</span></div>
+        <div class="vchart num">
+          <div class="vb"><span class="vb-grow">+40%</span><i style="height:83%"></i><em>1호점</em><b>6,500만</b></div>
+          <div class="vb"><span class="vb-grow">+60%</span><i style="height:100%"></i><em>2호점</em><b>7,800만</b></div>
+        </div>
+        <p class="viz-note">노나다㈜(아우르다) 가맹본부 · 출점 총괄 · 단위 만 원</p>
+      </article>
+
+      <article class="viz wide">
+        <div class="viz-head"><b>영업 5축 × 산업 5</b><span>직접 맡았던 조합</span></div>
+        <div class="viz-2col mid">
+          <div class="vcol">
+            <div class="matrix">
+              <div class="mx-row mx-head"><span></span><span>B2C</span><span>채널</span><span>B2B</span><span>O2O</span><span>B2G</span></div>
+              <div class="mx-row"><span>유통사</span><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i></div>
+              <div class="mx-row"><span>통신</span><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i></div>
+              <div class="mx-row"><span>프랜차이즈</span><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i></div>
+              <div class="mx-row"><span>O2O 서비스</span><i class="mx-c on"></i><i class="mx-c"></i><i class="mx-c on"></i><i class="mx-c on"></i><i class="mx-c"></i></div>
+              <div class="mx-row"><span>국가사업</span><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c"></i><i class="mx-c on"></i></div>
+            </div>
+          </div>
+          <div class="vcol">
+            <p class="viz-note legend"><i class="mx-c on"></i>직접 운영·관리했던 조합 — 부문별 범위는 02 영업에</p>
+            <p class="viz-note">유통사(삼성스토어·LG베스트샵·하이마트·전자랜드)는 통신사 기준 <b>B2B 채널</b>입니다. 유통사와의 채널영업·채널 영업관리를 맡고, 매장은 그 채널의 판매 접점입니다.</p>
+            <p class="viz-note">O2O 칸은 쿠팡이츠의 <b>플랫폼 입점 영업</b>입니다. 프랜차이즈 본부·가맹점을 대상으로 했습니다.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+  <div class="pg-foot"><span><b>01 성과</b> · 핵심 지표</span><span>02 / 07</span></div>
+</section>
+
+<!-- ============================ 3 / 7 · 성과 사례 ============================ -->
+<section class="page" data-part="01 성과 · 사례">
+  <div class="run"><span class="run-name">서준혁 · 영업 올라운드 아카이브</span><span class="run-part">01 성과 — 사례</span></div>
+  <div class="pg-body">
+    <div class="sec-head">
+      <div class="sec-no"><b>01</b>성과</div>
+      <div>
+        <h2>맡은 자리에서 남긴 기록</h2>
+        <p>채널영업관리, 가맹본부, O2O 플랫폼, 국가사업, 가맹점 관리 — 각 자리에서 숫자와 구조로 남긴 결과입니다.</p>
+      </div>
+    </div>
+
+    <div class="cases">
+      <article class="case">
+        <div class="case-meta">
+          <span class="case-no">CASE 01</span>
+          <span class="case-period">2024.07 — 10</span>
+          <span class="case-org">KTcs · 전) 채널유통사업단 채널영업팀 · 파트장 / 호남·제주 대형유통</span>
+        </div>
+        <h3>채널영업관리 · 부진한 매장 25곳을 다시 돌게 했습니다</h3>
+        <p>35개 매장과 현장 키맨 약 50명을 관리했습니다. 매장별 판매실적과 상권·고객층 데이터를 비교해 어디부터 손볼지 순서를 정했습니다. 실적이 떨어진 매장은 수치만 독려하지 않고, 가전 상담 중 통신상품 제안이 빠지는 시점과 고객 응대·동선을 직접 확인했습니다. 매장별로 교육과 판촉 순서를 바꾸고, 후속 방문으로 실제 적용까지 확인했습니다.</p>
+        <p class="rec-line"><b>기록</b>25곳 중 21곳 실적 개선 · 평균 판매실적 +40% · 점포별 월 유선판매 +5~30건</p>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="case-no">CASE 02</span>
+          <span class="case-period">2017.05 — 2019.12</span>
+          <span class="case-org">KTcs · 마케팅부 대형유통파트 · 광주·전남 권역 파트장</span>
+        </div>
+        <h3>권역 목표를 170% 이상으로 끌어올렸습니다</h3>
+        <p>약 20명의 B2C 현장 영업조직을 운영했습니다. 매장별 상권과 고객층, 판매실적을 분석해 목표를 다시 나눴고, 부진 매장에는 세일즈 교육과 현장 코칭을 집중했습니다. 프로모션은 모든 매장에 같은 방식으로 쓰지 않고, 참여가 실제 판매로 이어지는 구조부터 만들었습니다.</p>
+        <p class="rec-line"><b>기록</b>2019년 연간 KPI 170%+ · 전 지역 1위 · 프로모션 예산 1,000만 원 중 300만 원 집행으로 목표 달성</p>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="case-no">CASE 03</span>
+          <span class="case-period">2022.07 — 2023.09</span>
+          <span class="case-org">노나다㈜(아우르다) · 프랜차이즈 가맹본부 · 총괄팀장</span>
+        </div>
+        <h3>가맹본부를 맡아 직영점 두 곳의 손익까지 세웠습니다</h3>
+        <p>노나다㈜(아우르다) 가맹본부 운영을 전반적으로 총괄했습니다. 프랜차이즈 정보공개서를 수립하고 법인설립인가 대행을 진행해 가맹사업을 열 수 있는 요건을 갖췄고, 상권 분석과 점포 개발, 거래처 발굴·선정·계약, 원재료·물류 공급조건 협의, 본부와 매장 인력의 채용·교육·근태 관리까지 직접 맡았습니다.</p>
+        <p>현장에서는 상권·입지 분석부터 점포 개발, 인테리어, 운영기준 수립까지 맡았습니다. 2호점은 직시공으로 진행해 철거·목공·설비·전기·페인트·가구·파사드·간판 기술자를 공정별로 직접 섭외했고(전체 공정의 약 40%), 자재 공급처 견적을 비교해 직접 구매하며 개설 비용을 아꼈습니다. 오픈 후에는 매출·원가·발주·재고를 보며 공급 단가를 협상했습니다.</p>
+        <p class="rec-line"><b>기록</b>가맹본부 운영 총괄(정보공개서 수립·법인설립인가 대행·거래처 계약·공급조건 협의·인력 운영) · 직영점 2곳 개설·안정화 · 월매출 6,500만 원(+40%)·7,800만 원(+60%)</p>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="case-no">CASE 04</span>
+          <span class="case-period">2021.12 — 2022.06</span>
+          <span class="case-org">쿠팡(쿠팡이츠) · O2O 플랫폼 입점영업 · B2B Account Manager</span>
+        </div>
+        <h3>본부 계약이 멈춘 점포를 입점까지 끌고 갔습니다</h3>
+        <p>프랜차이즈 본부와 가맹점을 대상으로 O2O 플랫폼 신규 입점 영업을 했습니다. 본부 협의가 끝나도 점포마다 준비 상황이 달라 진행이 멈췄고, 그때마다 막힌 사유와 빠진 정보를 확인해 관련 부서와 조율했습니다. 전화와 현장 방문을 병행하며 점포별 다음 연락 시점을 관리했고, 계약으로 끝내지 않고 등록·사용·운영 이슈와 컴플레인까지 챙기며 온보딩을 이어갔습니다.</p>
+        <p class="rec-line"><b>기록</b>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보 · 입사 초기 팀 내 최상위 실적</p>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="case-no">CASE 05</span>
+          <span class="case-period">2025.05 — 현재</span>
+          <span class="case-org">KTcs · 현) 고객서비스사업단 교육사업팀 · 전북AX교육센터</span>
+        </div>
+        <h3>기관에 직접 제안해 교육을 열었습니다</h3>
+        <p>과학기술정보통신부 주관 AI디지털배움터 사업을 전북에서 운영했습니다. 사업 규모는 약 35억 원으로, 지자체·공공기관·지역 교육 수요처를 직접 발굴해 제안했습니다. 약 8명의 교육수요발굴조직을 운영하며 기관별 목표 배분, 접촉, 제안, 후속 조치, 교육 전환까지 관리했습니다. 기관 MOU, ESG 행사 참여, 지역축제 부스 기획, 언론보도 연계도 맡았습니다.</p>
+        <p class="rec-line"><b>기록</b>사업 규모 약 35억 원 · 8명 교육수요발굴조직 운영 · 기관 MOU·ESG·축제 부스·보도 연계</p>
+      </article>
+
+      <article class="case">
+        <div class="case-meta">
+          <span class="case-no">CASE 06</span>
+          <span class="case-period">2020.01 — 2020.12 · 2020.10 — 2023.05</span>
+          <span class="case-org">맘스터치 전남지사 · 벌크커피 영광점 · 주임·슈퍼바이저 · 점주</span>
+        </div>
+        <h3>본사 기준과 점주 현실을 양쪽에서 봤습니다</h3>
+        <p>맘스터치에서는 전남 가맹점을 순회하며 QSC, 매출, 발주·물류, 신규점 오픈을 점검하고, 점검 결과를 전달하는 데서 끝내지 않고 각 점포가 바로 바꿀 수 있는 항목을 정해 후속 방문에서 확인했습니다. 같은 시기 카페를 직접 창업해 매출·손익, 인력, 발주·재고, 고객 응대까지 맡았습니다.</p>
+        <p>매장 시공은 본사 지정 업체에 감리를 맡기고 시공은 직접 주도했습니다. 공정별 업체를 찾아 작업 범위와 일정을 맞추고, 현장 실측과 AutoCAD 도면 확인을 거쳐 자재 견적과 납품 일정까지 관리했습니다. 배달은 점주로 배달플랫폼 4종과 배달대행을 운영하며 주문 접수부터 픽업까지 직접 관리했습니다.</p>
+        <p class="rec-line"><b>기록</b>전남 가맹점 순회·개선 후속 확인 · 카페 창업·직시공·운영 후 2023.05 양도 · 배달플랫폼 4종·배달대행 운영</p>
+      </article>
+    </div>
+  </div>
+  <div class="pg-foot"><span><b>01 성과</b> · 사례</span><span>03 / 07</span></div>
+</section>
+
+<!-- ============================ 4 / 6 · 영업 ============================ -->
+<section class="page" data-part="02 영업">
+  <div class="run"><span class="run-name">서준혁 · 영업 올라운드 아카이브</span><span class="run-part">02 영업 — 다섯 구간</span></div>
+  <div class="pg-body">
+    <div class="sec-head">
+      <div class="sec-no"><b>02</b>영업</div>
+      <div>
+        <h2>영업 올라운드 — 다섯 구간을 모두 맡았습니다</h2>
+        <p>B2C 현장영업·영업관리에서 시작해 채널 영업관리, B2B 가맹영업(프랜차이즈), O2O 플랫폼 영업, B2G 사업운영까지. 팔고 → 관리하고 → 열고 → 올리고 → 운영하는 전체 흐름을 유통사·통신·프랜차이즈·O2O 서비스·국가사업에서 직접 겪었습니다. 다섯 구간 모두 숫자만 보지 않고, 숫자를 먼저 파악한 뒤 현장에서 문제점을 들여다보고 개선점을 찾아 다시 숫자를 움직이는 방식으로 일했습니다.</p>
+      </div>
+    </div>
+
+    <div class="chips">
+      <span>B2C 현장영업·영업관리</span><span>B2C 영업조직 리딩</span><span>채널영업</span><span>채널 영업관리</span><span>B2B 영업</span><span>B2B 가맹영업(프랜차이즈)</span><span>O2O 플랫폼 영업</span><span>가맹본부 운영</span><span>가맹·점포관리</span><span>B2G 사업운영</span><span>조직 리딩</span><span>KPI 목표 수립·배분·진척 관리</span><span>실적·상권 데이터 분석</span><span>부진점·판촉·동선</span><span>현장 적용·확인</span><span>출점·손익</span><span>거래처 협상</span><span>이해관계 조율</span><span>다수 매장 관리</span><span>업무 자동화</span>
+    </div>
+
+    <div class="doms">
+      <article class="dom">
+        <div class="dom-top"><span class="dom-code">B2C</span><span class="dom-tag">현장영업 · 영업관리</span></div>
+        <h3>고객을 직접 만나고, 매장도 관리했습니다</h3>
+        <p>하이마트·LG베스트샵에서 KT 인터넷·모바일을 직접 판매하고, 가전 구매 고객에게 통신상품을 연계 제안했습니다. 카페 점주로는 매출·손익, 인력, 발주·재고, 배달 운영과 고객 응대까지 직접 맡았습니다. 고객이 결제하는 순간과 매장이 돌아가는 구조를 양쪽에서 알게 된 구간입니다.</p>
+        <p class="rec-line"><b>현장</b>KTcs 대형유통 현장영업·고객관리(2016—17) · 벌크커피 영광점 점주(2020—23)</p>
+      </article>
+
+      <article class="dom">
+        <div class="dom-top"><span class="dom-code">CHANNEL</span><span class="dom-tag">채널영업 · 영업관리</span></div>
+        <h3>유통사와의 B2B 채널영업과 매장 실적을 함께 관리했습니다</h3>
+        <p>통신사 입장에서 대형유통사는 판매를 맡기는 B2B 채널입니다. 삼성스토어·LG베스트샵·하이마트·전자랜드 약 35개 매장, 현장 키맨 약 50명, 그리고 약 20명의 영업조직을 관리했습니다. 매장별 판매실적과 상권·고객층 데이터를 비교해 부진 원인과 판촉·방문 순서를 정하고, 유통사 관계자와 본사, 매장 담당자 사이에서 목표·교육·프로모션을 조율했습니다. 처방이 현장에서 실제로 적용되는지는 후속 방문으로 확인했습니다.</p>
+        <p class="rec-line"><b>기록</b>2019 KPI 170%+ 전 지역 1위 · 2024 채널영업관리 부진점 25곳 중 21곳 개선(평균 +40%)</p>
+      </article>
+
+      <article class="dom">
+        <div class="dom-top"><span class="dom-code">B2B</span><span class="dom-tag">가맹영업(프랜차이즈) · 가맹본부</span></div>
+        <h3>본부와 점포를 직접 열고 움직였습니다</h3>
+        <p>맘스터치에서는 전남 지역 다수 가맹점을 순회하며 QSC·매출·발주·신규점 오픈을 점검했습니다. 노나다에서는 가맹본부를 운영하며 정보공개서 수립·법인설립인가 대행·거래처 계약·공급조건 협의·인력관리까지 맡았고, 직영점 2곳을 열어 거래처 단가와 손익을 직접 협상했습니다.</p>
+        <p class="rec-line"><b>기록</b>가맹본부 운영(정보공개서·법인설립인가) · 거래처·공급조건 협의 · 직영점 2곳 월매출 6,500만·7,800만</p>
+      </article>
+
+      <article class="dom">
+        <div class="dom-top"><span class="dom-code">O2O</span><span class="dom-tag">플랫폼 입점영업 · 온보딩</span></div>
+        <h3>플랫폼 입장에서 점포의 문을 열었습니다</h3>
+        <p>쿠팡이츠에서 O2O 플랫폼 입점 영업을 맡아, 프랜차이즈 본부와 가맹점을 대상으로 배달 플랫폼 입점을 제안했습니다. 본부 협의가 끝나도 점포마다 준비 상황이 달라 진행이 멈췄고, 그때마다 막힌 사유와 빠진 정보를 확인해 관련 부서와 조율했습니다. 계약으로 끝내지 않고 등록·사용·운영 이슈와 컴플레인까지 챙기며 온보딩을 이어갔습니다.</p>
+        <p class="rec-line"><b>기록</b>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보 · 입사 초기 팀 내 최상위 실적</p>
+      </article>
+
+      <article class="dom wide">
+        <div class="dom-top"><span class="dom-code">B2G</span><span class="dom-tag">국가사업 · 기관 영업</span></div>
+        <h3>기관을 찾아가 사업을 열었습니다</h3>
+        <p>과학기술정보통신부 주관 AI디지털배움터 사업을 운영하며 지자체·공공기관을 직접 발굴해 제안했습니다. 사업 규모 약 35억 원의 국가 교육사업으로, 기관 MOU, ESG, 지역축제 부스, 약 8명 교육수요발굴조직까지 사업 단위로 관리했습니다.</p>
+        <p class="rec-line"><b>기록</b>고객서비스사업단 교육사업팀(전북AX교육센터) · 사업 규모 약 35억 원 · 기관 발굴·제안·MOU·보도 연계 · 8명 교육수요발굴조직 운영</p>
+      </article>
+    </div>
+
+    <div class="inds">
+      <div><b>유통사</b><span>삼성스토어 · LG베스트샵 · 하이마트 · 전자랜드 약 35개 매장</span></div>
+      <div><b>통신</b><span>KT 인터넷·모바일 현장 판매 → 채널 영업관리</span></div>
+      <div><b>프랜차이즈</b><span>쿠팡이츠 본부 입점 · 맘스터치 SV · 노나다 본부·직영점</span></div>
+      <div><b>O2O 서비스</b><span>쿠팡이츠 B2B AM — O2O 플랫폼 입점 영업(프랜차이즈 본부·가맹점)</span></div>
+      <div><b>국가사업</b><span>과기정통부 AI디지털배움터 · 사업 규모 약 35억 원 · 기관 MOU·부스 기획·8명 교육수요발굴조직</span></div>
+    </div>
+
+    <div class="sub-h" style="margin-top:3.6mm"><b>현장 처방 방식</b><span>실적·데이터로 순서를 정하고, 현장에서 확인합니다</span></div>
+    <div class="method">
+      <div><b>01</b><p><strong>실적·상권·고객 데이터를 뽑습니다</strong> — 매장별 판매실적, 상권과 고객층, 가전·통신 교차구매, 상담 단계별 전환</p></div>
+      <div><b>02</b><p><strong>부진점·판촉·동선의 순서를 정합니다</strong> — 달성 가능성과 파급이 큰 곳부터</p></div>
+      <div><b>03</b><p><strong>현장에서 직접 적용해 확인합니다</strong> — 교육·판촉을 붙이고, 후속 방문으로 실제 판매 확인</p></div>
+    </div>
+  </div>
+  <div class="pg-foot"><span><b>02 영업</b> · 다섯 구간과 경험 산업</span><span>04 / 07</span></div>
+</section>
+
+<!-- ============================ 5 / 6 · 경력 ============================ -->
+<section class="page" data-part="03 경력">
+  <div class="run"><span class="run-name">서준혁 · 영업 올라운드 아카이브</span><span class="run-part">03 경력 — 2015.05 — 현재</span></div>
+  <div class="pg-body">
+    <div class="sec-head">
+      <div class="sec-no"><b>03</b>경력</div>
+      <div>
+        <h2>2015.05 — 현재</h2>
+        <p>현장 판매 → 파트장 → 가맹점 SV → 창업 → O2O 입점 영업 → 가맹본부 → 대형유통 영업관리 → B2G 사업 운영. 각 기록의 맡은 일과 남긴 기록을 순서대로 정리했습니다.</p>
+      </div>
+    </div>
+
+    <div class="tl">
+      <div class="tl-item"><span class="tl-d">2015.05</span><b>애드온</b><small>바이럴마케팅</small></div>
+      <div class="tl-item"><span class="tl-d">2016.05</span><b>KTcs</b><small>현장 영업</small></div>
+      <div class="tl-item"><span class="tl-d">2017.05</span><b>KTcs</b><small>파트장 · 20명</small></div>
+      <div class="tl-item"><span class="tl-d">2020.01</span><b>맘스터치</b><small>전남 가맹점 SV</small></div>
+      <div class="tl-item"><span class="tl-d">2020.10</span><b>벌크커피</b><small>영광점 점주</small></div>
+      <div class="tl-item"><span class="tl-d">2021.12</span><b>쿠팡이츠</b><small>B2B AM</small></div>
+      <div class="tl-item"><span class="tl-d">2022.07</span><b>노나다㈜</b><small>가맹본부 총괄</small></div>
+      <div class="tl-item"><span class="tl-d">2024.05</span><b>KTcs</b><small>채널영업 → B2G</small></div>
+    </div>
+
+    <div class="recs">
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2024.05 — 현재</span>
+          <span class="rec-title"><b>KTcs</b><em>대리, 파트장</em><small><i>전)</i>채널유통사업단 채널영업팀 &nbsp;<i class="on">현)</i>고객서비스사업단 교육사업팀(전북AX교육센터)</small></span>
+          <span class="rec-tags">채널영업·채널 영업관리 · B2G 사업운영</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block">
+            <h4>맡은 일 <span>2024.05 — 2025.05 · 채널유통사업단 채널영업팀</span></h4>
+            <ul>
+              <li>삼성스토어·LG베스트샵·하이마트·전자랜드 등 약 35개 매장의 KT 인터넷·모바일 판매 관리</li>
+              <li>권역·매장별 KPI와 판매실적·상권 분석, 부진 매장 개선안 수립·현장 적용</li>
+              <li>현장 키맨 약 50명 실적 점검, 세일즈 교육과 현장 코칭</li>
+              <li>가전 구매 고객 대상 통신상품 연계 판매 점검, 프로모션 기획·운영</li>
+              <li>대형유통사 관계자 협업, 매장 요청사항과 채널 운영 이슈 조율</li>
+            </ul>
+          </div>
+          <div class="rec-block">
+            <h4>맡은 일 <span>2025.05 — 현재 · 고객서비스사업단 교육사업팀</span></h4>
+            <ul>
+              <li>과학기술정보통신부 주관 AI디지털배움터 교육사업 운영 — 사업 규모 약 35억 원</li>
+              <li>지자체·공공기관 대상 B2G 교육 수요처 발굴과 직접 제안</li>
+              <li>약 8명 교육수요발굴조직 운영, 기관별 접촉·제안·후속 조치·교육 전환 관리</li>
+              <li>교육 홍보·마케팅, 강사 일정 조율, 기자재 발주·관리, 현장 모니터링</li>
+              <li>기관 MOU·ESG·지역축제 부스 기획과 언론보도 연계</li>
+            </ul>
+          </div>
+          <div class="rec-mark"><b>남긴 기록</b>
+            <ul><li>부진점 25개 중 21개 실적 개선, 해당 점포 평균 판매실적 약 40% 상승</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2022.07 — 2023.09</span>
+          <span class="rec-title"><b>노나다㈜(아우르다)</b><em>총괄팀장</em><small>주류 프랜차이즈 가맹본부 운영 · 직영점 총괄</small></span>
+          <span class="rec-tags">가맹본부 운영 · 출점 · 손익</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>가맹본부 운영 총괄 — 가맹사업 요건 정비와 본부·매장 인력관리</li>
+              <li>프랜차이즈 정보공개서 수립, 법인설립인가 대행</li>
+              <li>거래처 발굴·선정·계약, 원재료·물류 공급조건 협의</li>
+              <li>직영점 2곳 개설·운영 총괄 — 상권·입지 분석, 점포 개발, 입점 조건 협의</li>
+              <li>인테리어 공정 점검과 오픈 일정 관리, 공정별 기술자 약 40% 직접 섭외</li>
+              <li>구인·면접·채용·교육, 근태와 점포별 인력 운영</li>
+              <li>레시피·운영기준 수립, QSC 점검, 매장 마케팅·프로모션</li>
+              <li>매출·손익·원가·자금 관리, 발주·재고, 물류·공급 단가 협상</li>
+            </ul>
+          </div>
+          <div class="rec-block">
+            <h4>남긴 기록</h4>
+            <ul>
+              <li>가맹본부 요건 정비 — 프랜차이즈 정보공개서 수립, 법인설립인가 대행</li>
+              <li>직영점 2곳 오픈·안정화 — 월매출 약 6,500만 원(40% 성장), 7,800만 원(60% 성장)</li>
+              <li>매출·손익 분석을 근거로 물류·공급 단가 협상 진행</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2021.12 — 2022.06</span>
+          <span class="rec-title"><b>쿠팡(쿠팡이츠)</b><em>B2B Account Manager</em><small>O2O 플랫폼 · 프랜차이즈 입점 영업</small></span>
+          <span class="rec-tags">O2O 플랫폼 입점영업 · B2B</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>프랜차이즈 가맹본부·가맹점 대상 신규 파트너 발굴과 입점 제안</li>
+              <li>콜드콜·현장 방문 병행, 본부 협의와 계약 진행 지원</li>
+              <li>점포별 준비 상태와 입점 지연 사유 확인, 관련 부서 조율</li>
+              <li>영업 파이프라인과 후속 연락 일정 관리, 온보딩·컴플레인 대응</li>
+            </ul>
+          </div>
+          <div class="rec-block">
+            <h4>남긴 기록</h4>
+            <ul><li>2022년 1~2월 상위 매출 프랜차이즈 입점·계약 확보, 입사 초기 팀 내 최상위 실적</li></ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+  <div class="pg-foot"><span><b>03 경력</b> · 2024.05 — 현재 · 최근 3개 기록</span><span>05 / 07</span></div>
+</section>
+
+<!-- ============================ 5 / 6 · 경력 2/2 ============================ -->
+<section class="page" data-part="03 경력 · 2">
+  <div class="run"><span class="run-name">서준혁 · 영업 올라운드 아카이브</span><span class="run-part">03 경력 — 2/2</span></div>
+  <div class="pg-body">
+    <div class="sec-head">
+      <div class="sec-no"><b>03</b>경력</div>
+      <div>
+        <h2>2020.10 — 2015.05</h2>
+        <p>카페 창업·점주, 맘스터치 가맹점 SV, KTcs 현장영업·파트장, 바이럴마케팅 지원 — 지금의 영업을 만든 구간입니다. 맡은 일과 남긴 기록을 순서대로 정리했습니다.</p>
+      </div>
+    </div>
+    <div class="recs">
+
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2020.10 — 2023.05</span>
+          <span class="rec-title"><b>벌크커피 영광점</b><em>창업 · 운영</em><small>프랜차이즈 카페 · 점주</small></span>
+          <span class="rec-tags">B2C 점주 · 매장운영</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block wide">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>상권·입지 조사, 카페 창업과 매장 운영 전반</li>
+              <li>본사 지정 업체 감리 아래 직시공 주도 — 공정별 업체 섭외, 실측·AutoCAD 도면 확인, 자재 견적·납품 관리</li>
+              <li>매출·손익·원가, 직원 채용·교육·근무 관리</li>
+              <li>식자재·소모품 발주, 재고·로스 관리, QSC·위생 점검</li>
+              <li>배달의민족·요기요·먹깨비·위메프오 운영, 메뉴 노출·프로모션·운영시간 조정</li>
+              <li>배달대행업체 소통, 주문 접수부터 픽업까지 관리</li>
+              <li>매장 SNS 채널 운영</li>
+            </ul>
+          </div>
+          <div class="rec-block wide notes">
+            <h4>참고</h4>
+            <p class="rec-note sub">2021.03.10 — 2021.10 · 코리엔탈깻잎치킨 창업·운영 후 양도양수</p>
+            <p class="rec-note">다른 회사 재직기간과 일부 병행 운영했습니다. 2023년 5월 매장을 양도했습니다.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2020.01 — 2020.12</span>
+          <span class="rec-title"><b>맘스터치 전남지사</b><em>주임 · 슈퍼바이저</em><small>관리부 · 가맹점 운영관리</small></span>
+          <span class="rec-tags">가맹점 관리(SV) · QSC</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>전남 지역 가맹점 정기 순회, 매출·발주·물류 현황 점검</li>
+              <li>QSC·위생·서비스 점검, 점주와 개선 항목 협의</li>
+              <li>점포별 개선 항목 정리, 후속 방문으로 조치 이행 확인</li>
+              <li>신규 가맹점 오픈 준비·초기 운영 지원, 매출 활성화 행사</li>
+              <li>점주·매장 직원 요청사항 대응, 파트타이머 근무 관리</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2016.05 — 2019.12</span>
+          <span class="rec-title"><b>KTcs</b><em>사원, 파트장</em><small>마케팅부 대형유통파트 · 광주·전남</small></span>
+          <span class="rec-tags">B2C 영업조직 리딩 → 채널 영업관리</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block">
+            <h4>맡은 일 <span>2016.05 — 2017.05 · 현장 영업</span></h4>
+            <ul>
+              <li>하이마트·LG베스트샵 매장에서 KT 인터넷·모바일 상품 직접 판매</li>
+              <li>방문 고객 상담, 신규 고객 유치, 가입 안내와 사후 응대</li>
+              <li>매장 관계자 협업, 가전 구매 고객 대상 통신상품 연계 영업</li>
+            </ul>
+          </div>
+          <div class="rec-block">
+            <h4>맡은 일 <span>2017.05 — 2019.12 · 파트장</span></h4>
+            <ul>
+              <li>약 20명 규모 현장 영업조직 운영, 매장·담당자별 목표 배분</li>
+              <li>권역 KPI 계획 수립, 판매실적 점검·데이터 분석·보고</li>
+              <li>상권·고객층 분석을 통한 부진 매장 개선안 수립·실행</li>
+              <li>세일즈 교육·현장 코칭, 매장별 프로모션 기획·운영</li>
+              <li>대형유통사 관계자 협업, 판매 운영 이슈 조율</li>
+            </ul>
+          </div>
+          <div class="rec-mark"><b>남긴 기록</b>
+            <ul>
+              <li>2019년 연간 목표 달성률 170% 이상, 전 지역 1위</li>
+              <li>프로모션 계획 예산 1,000만 원 중 300만 원 집행으로 목표 달성</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="rec">
+        <div class="rec-head">
+          <span class="rec-period">2015.05 — 2016.05</span>
+          <span class="rec-title"><b>애드온</b><em>사원</em><small>N사 바이럴마케팅팀</small></span>
+          <span class="rec-tags">콘텐츠 · 마케팅 지원</span>
+        </div>
+        <div class="rec-body">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>포털 블로그 콘텐츠 등록·게시물 관리</li>
+              <li>바이럴 마케팅 운영 지원, SNS 마케팅 업무 지원</li>
+              <li>게시물별 성과 확인과 기초 보고</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+  <div class="pg-foot"><span><b>03 경력</b> · 2015.05 — 2020.10 · 4개 기록</span><span>06 / 07</span></div>
+</section>
+
+<!-- ============================ 6 / 6 · 현장 · 도구 · 기본 정보 ============================ -->
+<section class="page" data-part="04 현장 · 05 도구 · 06 기본 정보">
+  <div class="run"><span class="run-name">서준혁 · 영업 올라운드 아카이브</span><span class="run-part">04 현장 · 05 도구 · 06 기본 정보</span></div>
+  <div class="pg-body">
+    <div class="sec-head">
+      <div class="sec-no"><b>04</b>현장</div>
+      <div>
+        <h2>기획이 현장과 보도로 남은 기록</h2>
+        <p>ESG 사회공헌, 지역 축제, 기관 협약, 소상공인 교육 — 행사 참여와 부스 기획으로 맡은 자리들이 지역 언론에 남았습니다.</p>
+      </div>
+    </div>
+    <div class="press-grid">
+      <div class="press"><span class="pthumb"><img src="../기업ESG추진2.JPG" alt=""></span><span><span class="cat">ESG · 지역행사</span><h4>ESG 행사 참여 및 부스 기획 — 무주</h4></span></div>
+      <div class="press"><span class="pthumb"><img src="../기업ESG추진.JPG" alt=""></span><span><span class="cat">ESG · 지역행사</span><h4>ESG 행사 참여 및 부스 기획 — 순창</h4></span></div>
+      <div class="press"><span class="pthumb"><img src="../행사 부스 참여기획.JPG" alt=""></span><span><span class="cat">지역행사</span><h4>중장년 대상 AI 체험 부스 연계</h4></span></div>
+      <div class="press"><span class="pthumb"><img src="../축제 부스 참여기획.JPG" alt=""></span><span><span class="cat">지역축제</span><h4>지역 축제 체험 부스 참여 기획</h4></span></div>
+      <div class="press"><span class="pthumb"><img src="../소상공인 교육기획.JPG" alt=""></span><span><span class="cat">교육</span><h4>소상공인 AI 마케팅 교육 운영</h4></span></div>
+      <div class="press"><span class="pthumb"><img src="../기업MOU기획.JPG" alt=""></span><span><span class="cat">MOU</span><h4>기관 업무협약 연계 AI 교육 확대</h4></span></div>
+    </div>
+
+    <div class="sec-head" style="margin-top:4.6mm">
+      <div class="sec-no"><b>05</b>도구</div>
+      <div>
+        <h2>영업을 하면서 만든 도구</h2>
+        <p>현장에서 반복되던 확인·취합 업무를 줄이려고 필요한 화면을 직접 기획하고 만들었습니다. 실적 취합, 기자재 대여·반납, 강사 일정, 기사 스크랩을 한 화면에서 확인하도록 만들었습니다.</p>
+      </div>
+    </div>
+    <div class="tools-feat">
+      <article class="tool"><span class="cat">영업관리</span><h4>영업 CRM과 파이프라인</h4><p>기관 발굴부터 접촉 이력, 진행 단계, 다음 연락일까지 연결했습니다.</p></article>
+      <article class="tool"><span class="cat">데이터</span><h4>교육 운영 실적 대시보드</h4><p>기간·지역별 교육 현황과 목표 대비 진행 상황을 한 화면에 모았습니다.</p></article>
+      <article class="tool"><span class="cat">운영</span><h4>교육사업 통합 운영 허브</h4><p>영업등록·교육 신청·팀 일정·기자재의 진입점을 한 화면에 모았습니다.</p></article>
+    </div>
+    <p class="tools-cap">그 외 만든 화면</p>
+    <ul class="tools-list">
+      <li><b>기자재 대여·반납 관리</b><small>운영관리</small></li>
+      <li><b>강사 스케줄과 교육수당 관리</b><small>운영관리</small></li>
+      <li><b>프로모션 운영 포털</b><small>운영관리</small></li>
+      <li><b>축제·행사 운영 정보 공유</b><small>현장운영</small></li>
+      <li><b>Windows 개인정보 후보 검출</b><small>업무자동화</small></li>
+      <li><b>부서 언론보도 자동 스크랩</b><small>업무자동화</small></li>
+    </ul>
+
+    <div class="sec-head" style="margin-top:4.6mm">
+      <div class="sec-no"><b>06</b>기본 정보</div>
+      <div>
+        <h2>학력 · 자격 · 실무 기술</h2>
+        <p>이력서에 기재한 학력·자격과, 실무에서 쓰는 도구입니다.</p>
+      </div>
+    </div>
+    <div class="facts">
+      <article class="fact">
+        <h3>학력</h3>
+        <ul class="fact-list">
+          <li><b>대입 검정고시 합격</b><span>2014.08</span></li>
+        </ul>
+      </article>
+      <article class="fact">
+        <h3>자격</h3>
+        <ul class="fact-list">
+          <li><b>1종 보통 운전면허</b><span>2016.01</span></li>
+          <li><b>ITQ 아래한글 B등급</b><span>2009.05</span></li>
+          <li><b>E-TEST Professionals 1급</b><span>2009.03</span></li>
+          <li><b>워드프로세서 3급</b><span>2009.02</span></li>
+          <li><b>문서실무사 4급</b><span>2007.09</span></li>
+        </ul>
+      </article>
+      <article class="fact">
+        <h3>실무 기술</h3>
+        <div class="skills">
+          <span>MS Excel</span><span>MS PowerPoint</span><span>Google Workspace</span><span>Google Apps Script</span><span>AutoCAD 도면 확인</span><span>기초 HTML</span><span>Docker</span><span>생성형 AI 도구 활용</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="contact-block">
+      <span class="kick">Contact</span>
+      <h2>기록으로 보여드렸습니다.<br><em>이야기는 직접 하겠습니다.</em></h2>
+      <div class="clinks">
+        <span style="color:var(--ink);font-weight:750;font-size:8.2pt">kjgaoncompany@naver.com</span>
+        <span style="color:var(--ink);font-weight:750;font-size:8.2pt">010-2171-0695</span>
+        <span>junhyeok.site</span>
+      </div>
+    </div>
+  </div>
+  <div class="pg-foot"><span><b>04 현장 · 05 도구 · 06 기본 정보</b> · 유통사 · 통신 · 프랜차이즈 · O2O 서비스 · 국가사업(B2G)</span><span>07 / 07</span></div>
+</section>
+
+</body>
+</html>
