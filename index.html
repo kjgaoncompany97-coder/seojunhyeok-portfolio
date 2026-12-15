@@ -60,10 +60,22 @@ p,li,dd{overflow-wrap:break-word}
 .links a{padding:7px 11px;font-size:15px;font-weight:700;color:var(--ink2);border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
 .links a:hover{color:var(--blue)}
 .links a.active{color:var(--blue);border-color:var(--blue)}
-.nav-cta{margin-left:auto;font-size:14.5px;font-weight:800;color:var(--blue);border:1px solid var(--line2);
+.nav-acts{margin-left:auto;display:flex;align-items:center;gap:8px}
+@media(min-width:960px){.nav-acts{margin-left:14px}}
+.nav-cta{font-size:14.5px;font-weight:800;color:var(--blue);border:1px solid var(--line2);
   border-radius:999px;padding:7px 15px;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
 .nav-cta:hover{background:var(--blue);border-color:var(--blue);color:#fff}
-@media(min-width:960px){.nav-cta{margin-left:14px}}
+.nav-pdf{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:800;color:#fff;
+  background:var(--blue);border:1px solid var(--blue);border-radius:999px;padding:7px 14px;white-space:nowrap;
+  transition:background .2s,border-color .2s}
+.nav-pdf:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.nav-pdf svg{flex:none}
+@media(max-width:430px){
+  .nav-in{gap:10px}
+  .nav-pdf{gap:5px;padding:7px 12px;font-size:13.5px}
+  .nav-pdf .t-long{display:none}
+  .nav-cta{padding:7px 12px;font-size:14px}
+}
 #bar{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:0 50%;
   background:var(--blue);z-index:90;will-change:transform}
 
@@ -93,7 +105,6 @@ p,li,dd{overflow-wrap:break-word}
 .btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn.primary:hover{background:var(--blue-d)}
 .btn.ghost{background:transparent}
-.pdf-note{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--muted);font-weight:600;letter-spacing:-.01em}
 
 @media(max-width:999px){
   .ledger{order:2}
@@ -491,7 +502,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
   @page{size:A4;margin:11mm 12mm 13mm}
   html,body{background:#fff!important}
   body{background:#fff!important;color:#111!important;font-size:9.5pt;line-height:1.55;zoom:.78}
-  .nav,.hero-cta,.pdf-note,.c-cta,.plus,#bar,.skip,footer .fw a,
+  .nav,.hero-cta,.c-cta,.plus,#bar,.skip,footer .fw a,
   .film-band,.film,.film-media,video,iframe,dialog{display:none!important}
   .hero{background:#fff!important}
   .hero h1 .hl,.kicker,.sec-no,.case-no,.dom-code,.core-item b{color:#0f428f!important}
@@ -531,7 +542,10 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
     <nav class="links" aria-label="기록 이동">
       <a href="#record">성과</a><a href="#way">영업</a><a href="#career">경력</a><a href="#field">현장</a><a href="#tools">도구</a><a href="#profile">기본 정보</a>
     </nav>
-    <a class="nav-cta" href="#contact">연락</a>
+    <div class="nav-acts">
+      <a class="nav-pdf" href="./Seo_Junhyeok_Career_Archive.pdf" download="서준혁_커리어_아카이브.pdf" title="A4 7쪽 커리어 아카이브 PDF 내려받기"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>PDF<span class="t-long"> 다운로드</span></a>
+      <a class="nav-cta" href="#contact">연락</a>
+    </div>
   </div>
 </header>
 
@@ -547,11 +561,9 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div class="axis"><span class="axis-k">방식</span><span class="axis-v"><b>DATA</b>실적·상권·고객 분석</span><span class="axis-v"><b>PRIORITY</b>부진점·판촉·동선</span><span class="axis-v"><b>FIELD</b>현장 직접 적용·확인</span></div>
       </div>
       <div class="hero-cta">
-        <a class="btn primary" href="./Seo_Junhyeok_Career_Archive.pdf" download="서준혁_커리어_아카이브.pdf"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg>PDF 다운로드</a>
         <a class="btn ghost" href="#record">성과 기록 보기</a>
         <a class="btn ghost" href="#career">경력 기록</a>
       </div>
-      <p class="pdf-note">A4 7쪽 · 영상 미포함 · 파트마다 페이지가 딱 끊기는 인쇄용 아카이브</p>
     </div>
 
     <aside class="id-card rv" aria-label="기록 표지">
