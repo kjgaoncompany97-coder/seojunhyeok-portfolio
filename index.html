@@ -327,7 +327,12 @@ p,li,dd{overflow-wrap:break-word}
 .method-head + .method{margin-top:12px}
 
 /* career records */
-.recs{border-top:1px solid var(--line2)}
+.recs{border-top:0}
+.rec-group + .rec-group{margin-top:44px}
+.rec-group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:14px 0 12px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line2)}
+.rec-group-head .rg-no{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--blue);font-variant-numeric:tabular-nums}
+.rec-group-head h3{font-size:17px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.rec-group-head p{margin:0;font-size:13px;font-weight:650;color:var(--muted);letter-spacing:-.01em}
 .rec{border-bottom:1px solid var(--line2);transition:background .3s}
 .rec.open{background:linear-gradient(180deg,#fbfcfe,#ffffff)}
 .rec-head{display:grid;grid-template-columns:minmax(0,1fr) 30px;grid-template-areas:"period plus" "title plus" "tags plus";
@@ -512,6 +517,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
   .hero{break-after:page;page-break-after:always}
   #record,#way,#career,#field,#tools,#profile,#contact{break-before:page;page-break-before:always}
   .sec-head{break-after:avoid;page-break-after:avoid}
+  .rec-group-head{break-after:avoid;page-break-after:avoid}
   .rec-pad{padding-left:0!important;padding-right:0!important}
   .rec-body{grid-template-columns:1fr!important}
   .rec-block li{break-inside:avoid}
@@ -574,7 +580,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <div><dt>현재</dt><dd><b>KTcs</b> · 대리, 파트장<span class="dept"><i>전)</i> 채널유통사업단 <br class="mbr">채널영업팀</span><span class="dept on"><i>현)</i> 고객서비스사업단 <br class="mbr">교육사업팀(전북AX교육센터)</span></dd></div>
         <div><dt>기간</dt><dd><b>2015.05 — 현재</b></dd></div>
         <div><dt>범위</dt><dd><span class="nw">B2C 현장영업·영업관리</span> · <span class="nw">채널영업</span> · <span class="nw">B2B 가맹영업(프랜차이즈)</span> · <span class="nw">B2B·O2O 플랫폼 영업</span> · <span class="nw">B2G 사업운영</span></dd></div>
-        <div><dt>강점</dt><dd>실적·데이터로 문제 진단 · 현장 코칭과 실행 · 본사·유통사·가맹점 조율</dd></div>
+        <div><dt>강점</dt><dd>직영업·영업목표 달성 및 관리 · 실적 데이터 문제 진단 및 개선 · 현장 코칭·이해관계 조율</dd></div>
         <div><dt>근거</dt><dd>KPI 170%↑·1위 · 부진점 21/25(+40%) · 직영 월 7,800만 · B2G 35억</dd></div>
         <div><dt>담당 권역</dt><dd>광주 · 호남 · 제주</dd></div>
       </dl>
@@ -832,7 +838,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <p class="inds-k">경험한 산업 <b>5</b></p>
       <div class="inds">
         <div><b>유통사</b><span>삼성스토어 · LG베스트샵 · 하이마트 · 전자랜드 약 35개 매장</span></div>
-        <div><b>통신</b><span>KT 인터넷·모바일 현장 판매 → 채널 영업관리</span></div>
+        <div><b>통신</b><span>KT 인터넷·모바일 현장 판매 → 세일즈조직 리딩 → B2B채널 영업관리</span></div>
         <div><b>프랜차이즈</b><span>쿠팡이츠 본부 입점 · 맘스터치 SV · 노나다 본부·직영점</span></div>
         <div><b>O2O 서비스</b><span>쿠팡이츠 B2B AM — O2O 플랫폼 입점 영업(프랜차이즈 본부·가맹점)</span></div>
         <div><b>국가사업</b><span>과기정통부 AI디지털배움터 · 사업 규모 약 35억 원 · 기관 MOU·부스 기획·8명 교육수요발굴조직</span></div>
@@ -853,16 +859,23 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <div class="sec-no"><b>03</b>경력</div>
       <div>
         <h2 id="career-title">2015.05 — 현재</h2>
-        <p>현장 판매 → 파트장 → 가맹점 SV → 창업 → O2O 입점 영업 → 가맹본부 → 대형유통 영업관리 → B2G 사업 운영. 각 기록을 누르면 맡은 일과 남긴 기록이 펼쳐집니다.</p>
+        <p>현장 판매 → 파트장 → 가맹점 SV → 창업 → O2O 입점 영업 → 가맹본부 → 대형유통 영업관리 → B2G 사업 운영. 직장 경력과 창업·운영 경력으로 나눠 정리했습니다. 각 기록을 누르면 맡은 일과 남긴 기록이 펼쳐집니다.</p>
       </div>
     </div>
 
     <div class="recs" data-stagger="35">
+      <div class="rec-group">
+        <div class="rec-group-head rv">
+          <span class="rg-no">A</span>
+          <h3>직장 경력</h3>
+          <p>재직 6건 · 2015.05 — 현재</p>
+        </div>
+
       <article class="rec open now rv">
         <button class="rec-head" aria-expanded="true" aria-controls="rec-01">
           <span class="rec-period">2024.05 — 현재</span>
           <span class="rec-title"><b>KTcs</b><em>대리, 파트장</em><small><i>전)</i> 채널유통사업단 채널영업팀<br><i class="on">현)</i> 고객서비스사업단 교육사업팀(전북AX교육센터)</small></span>
-          <span class="rec-tags">채널영업·채널 영업관리 · B2G 사업운영</span>
+          <span class="rec-tags">B2B 채널영업·채널 영업관리 · B2G 사업운영</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="rec-body" id="rec-01"><div class="rec-inner"><div class="rec-pad">
@@ -945,31 +958,6 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       </article>
 
       <article class="rec rv">
-        <button class="rec-head" aria-expanded="false" aria-controls="rec-04">
-          <span class="rec-period">2020.10 — 2023.05</span>
-          <span class="rec-title"><b>벌크커피 영광점</b><em>창업 · 운영</em><small>프랜차이즈 카페 · 점주</small></span>
-          <span class="rec-tags">B2C 점주 · 매장운영</span>
-          <span class="plus" aria-hidden="true"></span>
-        </button>
-        <div class="rec-body" id="rec-04"><div class="rec-inner"><div class="rec-pad">
-          <div class="rec-block">
-            <h4>맡은 일</h4>
-            <ul>
-              <li>상권·입지 조사, 카페 창업과 매장 운영 전반</li>
-              <li>본사 지정 업체 감리 아래 직시공 주도 — 공정별 업체 섭외, 실측·AutoCAD 도면 확인, 자재 견적·납품 관리</li>
-              <li>매출·손익·원가, 직원 채용·교육·근무 관리</li>
-              <li>식자재·소모품 발주, 재고·로스 관리, QSC·위생 점검</li>
-              <li>배달의민족·요기요·먹깨비·위메프오 운영, 메뉴 노출·프로모션·운영시간 조정</li>
-              <li>배달대행업체 소통, 주문 접수부터 픽업까지 관리</li>
-                            <li>매장 SNS 채널 운영</li>
-            </ul>
-          </div>
-          <p class="rec-note sub">2021.03.10 — 2021.10 · 코리엔탈깻잎치킨 창업·운영 후 양도양수</p>
-          <p class="rec-note">다른 회사 재직기간과 일부 병행 운영했습니다. 2023년 5월 매장을 양도했습니다.</p>
-        </div></div></div>
-      </article>
-
-      <article class="rec rv">
         <button class="rec-head" aria-expanded="false" aria-controls="rec-05">
           <span class="rec-period">2020.01 — 2020.12</span>
           <span class="rec-title"><b>맘스터치 전남지사</b><em>주임 · 슈퍼바이저</em><small>관리부 · 가맹점 운영관리</small></span>
@@ -994,7 +982,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
         <button class="rec-head" aria-expanded="false" aria-controls="rec-06">
           <span class="rec-period">2016.05 — 2019.12</span>
           <span class="rec-title"><b>KTcs</b><em>사원, 파트장</em><small>마케팅부 대형유통파트 · 광주·전남</small></span>
-          <span class="rec-tags">B2C 영업조직 리딩 → <span class="nw">채널 영업관리</span></span>
+          <span class="rec-tags">현장영업 → 세일즈조직 리딩</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="rec-body" id="rec-06"><div class="rec-inner"><div class="rec-pad">
@@ -1041,6 +1029,56 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
           </div>
         </div></div></div>
       </article>
+      </div>
+
+      <div class="rec-group">
+        <div class="rec-group-head rv">
+          <span class="rg-no">B</span>
+          <h3>창업 · 운영</h3>
+          <p>개인 창업 2건 · 일부는 직장 재직 기간과 병행</p>
+        </div>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-04">
+          <span class="rec-period">2020.10 — 2023.05</span>
+          <span class="rec-title"><b>벌크커피 영광점</b><em>창업 · 운영</em><small>프랜차이즈 카페 · 점주</small></span>
+          <span class="rec-tags">B2C 점주 · 매장운영</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-04"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>상권·입지 조사, 카페 창업과 매장 운영 전반</li>
+              <li>본사 지정 업체 감리 아래 직시공 주도 — 공정별 업체 섭외, 실측·AutoCAD 도면 확인, 자재 견적·납품 관리</li>
+              <li>매출·손익·원가, 직원 채용·교육·근무 관리</li>
+              <li>식자재·소모품 발주, 재고·로스 관리, QSC·위생 점검</li>
+              <li>배달의민족·요기요·먹깨비·위메프오 운영, 메뉴 노출·프로모션·운영시간 조정</li>
+              <li>배달대행업체 소통, 주문 접수부터 픽업까지 관리</li>
+              <li>매장 SNS 채널 운영</li>
+            </ul>
+          </div>
+          <p class="rec-note">다른 회사 재직기간과 일부 병행 운영했습니다. 2023년 5월 매장을 양도했습니다.</p>
+        </div></div></div>
+      </article>
+
+      <article class="rec rv">
+        <button class="rec-head" aria-expanded="false" aria-controls="rec-08">
+          <span class="rec-period">2021.03.10 — 2021.10</span>
+          <span class="rec-title"><b>코리엔탈깻잎치킨</b><em>창업 · 운영 후 양도양수</em><small>개인 창업 · 운영</small></span>
+          <span class="rec-tags">창업 후 양도양수</span>
+          <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="rec-body" id="rec-08"><div class="rec-inner"><div class="rec-pad">
+          <div class="rec-block">
+            <h4>맡은 일</h4>
+            <ul>
+              <li>2021.03.10 창업 후 운영, 2021.10 양도양수</li>
+            </ul>
+          </div>
+        </div></div></div>
+      </article>
+      </div>
     </div>
   </div>
 </section>
@@ -1151,7 +1189,7 @@ dialog::backdrop{background:#0f1c3099;backdrop-filter:blur(3px)}
       <article class="fact wide rv">
         <h3>실무 기술</h3>
         <div class="skills">
-          <span>MS Excel</span><span>MS PowerPoint</span><span>Google Workspace</span><span>Google Apps Script</span><span>AutoCAD 도면 확인</span><span>기초 HTML</span><span>Docker</span><span>생성형 AI 도구 활용</span>
+          <span>MS Excel</span><span>MS PowerPoint</span><span>Google Workspace</span><span>Google Apps Script</span><span>AutoCAD 도면 확인</span><span>기초 코딩</span><span>기초 HTML</span><span>GitHub</span><span>Docker</span><span>생성형 AI 도구 활용</span>
         </div>
       </article>
     </div>
